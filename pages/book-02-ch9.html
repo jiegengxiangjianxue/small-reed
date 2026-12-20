@@ -1,6 +1,278 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第9章 双线性配对、对偶测量与辛形式 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-02-ch9" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details open><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a aria-current="page" href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-02" data-title="数学中册 线性与空间"><article class="chapter" id="book-02-ch9" data-title="第9章 双线性配对、对偶测量与辛形式"><header class="chapter-head"><div class="kicker">数学中册 线性与空间</div><h2 id="book-02-l734" data-searchable="">第9章 双线性配对、对偶测量与辛形式</h2><div class="reading-actions20"><a href="book-02-ch9.html#math20-02-9">本章动手练习</a><a href="book-02-ch9.html#example20-02-756">本章例题</a></div></header><section class="prerequisite24" id="book-02-ch9-prerequisite24"><h3 id="book-02-ch9-anchor25-1">回顾前章与本章问题</h3><p id="book-02-ch9-prerequisite24-p1">第8章研究一个向量输入、一个向量输出的线性作用。把新基向量的旧坐标排成可逆矩阵P，旧坐标与新坐标满足x＝Pz；沿新基逐列读出作用，矩阵变为P⁻¹AP。第8章用AP＝PC逐列核对循环换基，说明换基公式必须由输入、输出各是什么来推导。本章仍用这种代入核对法，但将改看两个向量共同产生一个实数，不能先假定仍用相似公式。<span id="book-02-ch9-prerequisite24-p4"></span></p><p id="book-02-ch9-prerequisite24-p2">第8章还用线性函数提取链向量的坐标，再构造不变投影；一次测量的值由它在一组基上的值决定。例如第8章的v₁＝(1,−1)、v₂＝(1,0)满足Nv₁＝0、Nv₂＝v₁。任意(x,y)＝(−y)v₁＋(x＋y)v₂，所以两次坐标测量分别是−y与x＋y。本章把所有这样的线性测量组成对偶空间，并求出测量的系数怎样随基改变。这里只用这组基和线性性，不要求先重做Jordan存在证明。</p><p id="book-02-ch9-prerequisite24-p3">第8章的互素分解还说明：要把空间写成直和，既要证明各部分合起来覆盖全空间，也要证明交集只有零向量。本章讨论与某个子空间全部配零的方向时，仍须逐项检查这两点，不能只凭“正交补”三个字下结论。本章默认V是有限维实向量空间，R表示实数；先掌握线性测量、对偶基、分别线性的配对、合同换基，以及非退化与正定的区别，作为联系此前矩阵、内积和二次型的学习主线。辛形式、辛基及维特延拓保留为延伸阅读；此分层是学习安排，不是未经核实的专升本必考范围声明。</p><!--V27:BEGIN plot-book-02-ch9-point-6-->
+<body class="site" data-page-id="book-02-ch9" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details open><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a aria-current="page" href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-02-9" data-chapter="book-02-ch9" aria-labelledby="d29-02-9-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-02-9-title">第9章 对偶、双线性与辛形式</h2>
+    <p>一个向量可以接受许多不同的线性测量；两个向量也可以共同产生一个数。坐标测量怎样组成空间？两个输入都换基时，为什么出现合同而不是相似？有向面积对每个向量的自身配对都为零，为什么仍然不退化？本章把这些问题连成一条线，最后构造辛基，并说明保持配对与保持长度的区别。</p>
+    <p>第3章的基扩充与维数公式用于研究测量是否独立；第4章的换基约定是“新基＝旧基乘P”，所以旧坐标x＝Pz；第5章的内积要求对称、正定；第6章的二次型将在这里重新解释为双线性形式的自身配对。第8章用链基整理线性作用，本章继续逐列核对换基，但研究的对象不再是一个向量输入、一个向量输出。</p>
+    <p>以下默认V是n维实向量空间，n有限，标量属于实数域R。学习主线是对偶基、双线性矩阵、合同、对称性与非退化性；辛基、辛标准形与延拓另标为理论延伸，不作为进入下册微积分的前置门槛。这是学习层次的安排，不是考试范围声明。</p>
+  </header>
+
+  <section id="d29-02-9-s1">
+    <h3>一、对偶空间：把线性测量也当作向量</h3>
+    <p>先看一次测量。规则φ(x,y)＝2x−y把平面向量送到一个实数，而且φ(au＋bv)＝aφ(u)＋bφ(v)。一般地，把V中的向量送到R、并保持加法与数乘的映射φ:V→R，称为<strong>线性泛函</strong>，也称线性函数。这里的φ是一个函数，不是函数在某个向量上的数值。比如φ本身是一条测量规则，φ(1,3)＝−1才是一次测量结果。</p>
+    <p>V上全部线性泛函组成的集合记作V<sup>∨</sup>，称为<strong>对偶空间</strong>。它的加法与数乘逐点定义：(φ＋ψ)(v)＝φ(v)＋ψ(v)，(aφ)(v)＝aφ(v)。这两种运算仍给出线性泛函，零元素是把每个向量都送到0的函数。因此V<sup>∨</sup>确实也是实向量空间，但其元素是函数，不能不加说明就与V的元素混为一类。</p>
+    <p>给定V的一组有序基E＝(e<sub>1</sub>,…,e<sub>n</sub>)，每个v唯一写成Σx<sub>i</sub>e<sub>i</sub>。定义ε<sup>i</sup>(v)＝x<sub>i</sub>，即第i次测量只提取第i个基坐标。这些函数满足ε<sup>i</sup>(e<sub>j</sub>)＝δ<sub>ij</sub>，其中δ<sub>ij</sub>在i＝j时为1，否则为0；上标i在这里是编号，不表示幂。(ε<sup>1</sup>,…,ε<sup>n</sup>)称为E的<strong>对偶基</strong>。</p>
+    <p>为何它们是一组基？任意φ在v上的值为φ(v)＝Σx<sub>i</sub>φ(e<sub>i</sub>)，所以作为函数有φ＝Σφ(e<sub>i</sub>)ε<sup>i</sup>，这证明张成。若Σc<sub>i</sub>ε<sup>i</sup>是零函数，分别代入e<sub>j</sub>便得c<sub>j</sub>＝0，这证明无关。因此dim V<sup>∨</sup>＝n，而φ在对偶基中的坐标列正是它在原基向量上的取值。</p>
+    <p>这个结论不要求V的元素是普通坐标列。例如次数不超过2的实多项式组成三维空间，取基(1,t,t²)，提取常数项、一次项、二次项的三条规则就是对偶基。规则p↦p(0)是第一条测量；规则p↦p(1)是三条测量之和。</p>
+
+    <section class="lesson-example" id="d29-02-9-e1">
+      <h4>例题1：由一组斜基求对偶基与测量坐标</h4>
+      <p>在R²中取b<sub>1</sub>＝(1,1)、b<sub>2</sub>＝(2,3)，求其对偶基，并把φ(x,y)＝2x−y写成对偶基的线性组合。</p>
+      <p>择法：对偶基负责提取新坐标，所以先解向量的基展开，不把b<sub>i</sub>的坐标直接抄成函数系数。</p>
+      <ol>
+        <li>设(x,y)＝z<sub>1</sub>b<sub>1</sub>＋z<sub>2</sub>b<sub>2</sub>，则x＝z<sub>1</sub>＋2z<sub>2</sub>，y＝z<sub>1</sub>＋3z<sub>2</sub>。相减得到z<sub>2</sub>＝y−x，再代回得到z<sub>1</sub>＝3x−2y。</li>
+        <li>所以β<sup>1</sup>(x,y)＝3x−2y，β<sup>2</sup>(x,y)＝y−x。逐项检验：β<sup>1</sup>(b<sub>1</sub>)＝1、β<sup>1</sup>(b<sub>2</sub>)＝0，β<sup>2</sup>(b<sub>1</sub>)＝0、β<sup>2</sup>(b<sub>2</sub>)＝1。</li>
+        <li>φ(b<sub>1</sub>)＝1，φ(b<sub>2</sub>)＝1，所以φ＝β<sup>1</sup>＋β<sup>2</sup>。展开右边为3x−2y＋y−x＝2x−y。</li>
+      </ol>
+      <p>回检：v＝(3,4)的新坐标为(1,1)，φ(v)既等于6−4＝2，也等于1＋1＝2。常见错因是把对偶坐标误写成旧表达的(2,−1)；它们属于不同的基。</p>
+    </section>
+  </section>
+
+  <section id="d29-02-9-s2">
+    <h3>二、对偶换基、零化子与反向传递的测量</h3>
+    <p>沿用第4章约定：新基B＝EP，P的列是新基向量的旧坐标。若向量旧坐标为x、新坐标为z，则x＝Pz。把固定泛函写成φ(v)＝aᵀx，其中a是它在旧对偶基中的系数列，转置符号ᵀ把列变为行。代入得到aᵀPz＝(Pᵀa)ᵀz。因此<strong>同一个泛函的新系数列是Pᵀa</strong>。</p>
+    <p>另一件事是新对偶基本身如何用旧对偶基表示。新坐标z＝P⁻¹x，所以β<sup>i</sup>＝Σ<sub>j</sub>(P⁻¹)<sub>ij</sub>ε<sup>j</sup>，即P⁻¹的第i行给出第i条新坐标测量；若把每条函数的系数竖排成列，新对偶基的过渡矩阵才是P⁻ᵀ＝(P⁻¹)ᵀ。“基函数怎样变”和“固定函数的坐标怎样变”互相配套，不能只记一个转置逆矩阵。</p>
+    <p>例题1的P两行分别为(1,2)、(1,3)，P⁻¹两行分别为(3,−2)、(−1,1)，正好给出两条β；另一方面Pᵀ(2,−1)ᵀ＝(1,1)ᵀ，给出固定φ的新系数。两种说法都来自同一个数φ(v)不变。</p>
+    <h4>零化子：不借助内积表达“这些测量都消失”</h4>
+    <p>若U是V的子空间，希望收集所有在U上恒为0的测量，就定义它的<strong>零化子</strong>U<sup>0</sup>＝{φ∈V<sup>∨</sup>：对每个u∈U，φ(u)＝0}。这里U<sup>0</sup>在对偶空间内，上标0不是零次幂，也不是V中的正交补。</p>
+    <p>取U的一组基e<sub>1</sub>,…,e<sub>k</sub>，补成V的一组基。泛函属于U<sup>0</sup>当且仅当它的前k个对偶坐标全为0，故U<sup>0</sup>由ε<sup>k+1</sup>,…,ε<sup>n</sup>组成一组基，dim U<sup>0</sup>＝n−k。检验一条泛函是否在零化子中，只需在U的一组生成向量上检验，但不能只选U中的某一个向量检验。</p>
+    <h4>对偶映射：先作用，再测量</h4>
+    <p>设T:V→W线性。给W上的测量ψ，先把v经T送到W，再求ψ，便得到V上的测量。这个规则称为<strong>对偶映射</strong>，记T<sup>∨</sup>:W<sup>∨</sup>→V<sup>∨</sup>，定义为(T<sup>∨</sup>ψ)(v)＝ψ(Tv)。它的输入是一条泛函，方向与T相反。</p>
+    <p>若T在所选基下的矩阵是A，ψ的系数列是c，那么ψ(Tv)＝cᵀAx＝(Aᵀc)ᵀx，所以T<sup>∨</sup>在对应对偶基下的矩阵是Aᵀ。并且Ker T<sup>∨</sup>＝(Im T)<sup>0</sup>：经T后恒测得0，恰好等于这条测量在T的全部像上为0。这里Ker表示核，Im表示像。</p>
+    <p>若再有S:W→Z，则(ST)<sup>∨</sup>＝T<sup>∨</sup>S<sup>∨</sup>。证明要对函数求值：对ψ∈Z<sup>∨</sup>及v∈V，两边都等于ψ(S(Tv))。复合次序反转来自定义域与陪域的配合，不是转置符号的形式游戏。</p>
+
+    <section class="lesson-example" id="d29-02-9-e2">
+      <h4>例题2：拉回测量，并找出核上消失的全部测量</h4>
+      <p>给T:R³→R²，T(x,y,z)＝(x＋2y,y＋z)，以及ψ(a,b)＝3a−2b。求T<sup>∨</sup>ψ、Ker T及(Ker T)<sup>0</sup>。</p>
+      <p>择法：拉回用函数复合；核用齐次方程；零化子用“在核的基上为0”，三步分别处理不同对象。</p>
+      <ol>
+        <li>(T<sup>∨</sup>ψ)(x,y,z)＝3(x＋2y)−2(y＋z)＝3x＋4y−2z。T的矩阵两行为(1,2,0)、(0,1,1)，其转置乘(3,−2)ᵀ也得到(3,4,−2)ᵀ。</li>
+        <li>解x＋2y＝0、y＋z＝0，得(x,y,z)＝y(−2,1,−1)。因此Ker T＝span{(−2,1,−1)}，span表示所有线性组合组成的张成空间。</li>
+        <li>设φ(x,y,z)＝αx＋βy＋γz。它在核上恒为0等价于−2α＋β−γ＝0，即β＝2α＋γ，所以φ＝α(x＋2y)＋γ(y＋z)。两条函数x＋2y、y＋z无关，构成(Ker T)<sup>0</sup>的一组基。</li>
+      </ol>
+      <p>回检：输入(1,2,3)时，T先给(5,5)，ψ测得5；直接算3＋8−6也为5。零化子的维数为2＝3−1。不要把Ker T这条向量直线与它的零化子这个二维函数空间当成同一个集合。</p>
+    </section>
+    <p>对偶还可以再取一次。给v∈V，定义ι(v):V<sup>∨</sup>→R为ι(v)(φ)＝φ(v)，就把v变成一条“对测量取值”的线性规则。若v≠0，把v补成一组基，相应第一条对偶函数在v上取1，所以ι(v)不是零规则；ι因此单射。有限维时V与V<sup>∨∨</sup>同为n维，ι又是满射，给出不依赖基的自然同构。它不是把V与V<sup>∨</sup>直接认同，且此处的满射证明不能照搬到无限维空间。</p>
+  </section>
+
+  <section id="d29-02-9-s3">
+    <h3>三、双线性矩阵与合同：两个输入都要换基</h3>
+    <p>为了记录两次输入之间的配对，考虑规则B:V×V→R。若固定任意第二输入后，对第一输入线性；固定任意第一输入后，对第二输入也线性，就称B为<strong>双线性形式</strong>。准确地说，B(au＋bu′,v)＝aB(u,v)＋bB(u′,v)，且B(u,av＋bv′)＝aB(u,v)＋bB(u,v′)，对所有相应向量与实数a、b都成立。</p>
+    <p>平面上的ω(u,v)＝u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>是有向面积，满足两次分配律。两个输入分别乘2、3时，结果乘6；把两个输入同时乘c时结果乘c²。因此双线性不等于把有序对(u,v)看成单个输入后的线性。</p>
+    <p>在基E中写u＝Σx<sub>i</sub>e<sub>i</sub>、v＝Σy<sub>j</sub>e<sub>j</sub>，先展开第一输入，再展开第二输入，得到B(u,v)＝Σ<sub>i,j</sub>x<sub>i</sub>y<sub>j</sub>B(e<sub>i</sub>,e<sub>j</sub>)。令A<sub>ij</sub>＝B(e<sub>i</sub>,e<sub>j</sub>)，便有<strong>B(u,v)＝xᵀAy</strong>。第i行第j列记录第一个基方向与第二个基方向的有序配对，顺序不可擅换。</p>
+    <p>新基B＝EP，两个旧坐标分别满足x＝Pz、y＝Pw，故B(u,v)＝(Pz)ᵀA(Pw)＝zᵀ(PᵀAP)w。同一个形式的新矩阵是<strong>PᵀAP</strong>；若两个矩阵由某个可逆P这样联系，称它们<strong>合同</strong>。输出是实数，没有输出向量坐标需要再乘P⁻¹。</p>
+    <p>相似P⁻¹AP则处理线性算子：先把新输入坐标变旧，作用A，再把旧输出坐标变新。若一个配对的两个输入来自两个分别选基的空间，各用过渡矩阵P、Q，新矩阵是PᵀAQ；这也说明，允许左右独立换基与同一空间使用同一新基不是同一种分类问题。</p>
+
+    <section class="lesson-example" id="d29-02-9-e3">
+      <h4>例题3：同样的旧单位阵，为何换出两种答案</h4>
+      <p>R²上给定普通点积，取新基b<sub>1</sub>＝(2,0)、b<sub>2</sub>＝(1,1)。求点积的新矩阵，并与恒等算子的换基作比较。</p>
+      <p>择法：先认清单位阵代表的是配对还是算子，再选择合同或相似。</p>
+      <ol>
+        <li>P的两行为(2,1)、(0,1)。点积旧矩阵为I，新矩阵G＝PᵀP，其两行为(4,2)、(2,2)。也可直接用G<sub>ij</sub>＝b<sub>i</sub>·b<sub>j</sub>得到同一结果；这种记录基向量内积的矩阵称为Gram矩阵。</li>
+        <li>取u、v的新坐标分别为z＝(1,−1)ᵀ、w＝(2,1)ᵀ。还原得u＝(1,−1)、v＝(5,1)，旧坐标点积为5−1＝4。</li>
+        <li>新公式中Gw＝(10,6)ᵀ，zᵀGw＝10−6＝4。若直接算zᵀw，则得到1，已把原内积换成了另一份内积。</li>
+        <li>恒等算子把每个向量仍送给自己，所以任何基下矩阵都是I；相似计算P⁻¹IP＝I正好反映这个事实。</li>
+      </ol>
+      <p>回检：新坐标(1,1)代表旧向量(3,1)，长度平方为10；用G计算也得4＋2＋2＋2＝10。常见错因不是乘法失误，而是把任意基误当成标准正交基。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：看起来含点积，不代表仍然双线性</h4>
+      <p>C(u,v)＝(u·v)²不是双线性。取u＝v＝(1,0)，C(u,v)＝1，而C(2u,v)＝4，不等于2C(u,v)。这个反例反驳“由内积公式组成的表达式必双线性”，不反驳点积本身的双线性。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-9-s4">
+    <h3>四、对称、反对称与二次值丢失的信息</h3>
+    <p>若B(v,u)＝B(u,v)对所有u、v成立，称B<strong>对称</strong>；在任意基下等价于Aᵀ＝A。若B(v,u)＝−B(u,v)，称B<strong>反对称</strong>，等价于Aᵀ＝−A。这些等价关系可在基向量对上逐项检查，再用双线性扩展到全部向量。</p>
+    <p>若每个u都满足B(u,u)＝0，称B<strong>交替</strong>。实数域上，反对称给出2B(u,u)＝0，从而交替；反过来，展开0＝B(u＋v,u＋v)＝B(u,v)＋B(v,u)，便得反对称。这里除以2使用了实数域的性质；在满足1＋1＝0的数域上，不能把反对称自动当成交替。</p>
+    <p>只让两个输入取同一向量，得到Q(u)＝B(u,u)，称为B的<strong>二次值</strong>。若B对称，则Q(u＋v)＝Q(u)＋2B(u,v)＋Q(v)，所以</p>
+    <p>B(u,v)＝[Q(u＋v)−Q(u)−Q(v)]/2。</p>
+    <p>这叫实对称形式的极化恢复公式。它说明对称双线性形式与二次型能够相互确定。若B不对称，展开只能得到B(u,v)＋B(v,u)，不能分开恢复两项。</p>
+    <p>矩阵层面，任意实矩阵唯一分解为A＝H＋K，其中H＝(A＋Aᵀ)/2对称，K＝(A−Aᵀ)/2反对称。标量xᵀKx等于其转置xᵀKᵀx＝−xᵀKx，因此为0。于是Q只看见H，完全看不见K。可先求H再研究二次型，但不能因此在原双输入问题中删去K。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：自身配对全零，不等于整个形式为零</h4>
+      <p>标准面积ω(u,v)＝u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>与零形式，都满足Q(u)＝0对每个u成立；但ω((1,0),(0,1))＝1，零形式在这对输入上为0。它反驳“任意双线性形式都由二次值唯一确定”，不反驳有对称前提的极化公式：非零面积形式恰好不是对称形式。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-9-s5">
+    <h3>五、非退化、左右根空间与实对称标准形</h3>
+    <p>一条非零方向是否可能完全测不出来？定义<strong>左根空间</strong>R<sub>L</sub>＝{u：对所有v∈V，B(u,v)＝0}，<strong>右根空间</strong>R<sub>R</sub>＝{v：对所有u∈V，B(u,v)＝0}。它们都是子空间。坐标中分别是Ker Aᵀ与Ker A，因为第一条条件为xᵀA＝0，第二条为Ay＝0。</p>
+    <p>称B<strong>非退化</strong>，是指左根空间只有零向量。在本章同一有限维空间的两个输入下，A为方阵，故这等价于rank A＝n、det A≠0，也等价于右根空间只有零向量。一般形式的左右根空间未必相同，但维数都为n−rank A；对称或反对称时，两者相同，统称根空间或根基。</p>
+    <p>例如B(u,v)＝u<sub>1</sub>v<sub>2</sub>的左根空间是span{(0,1)}，右根空间是span{(1,0)}。再如固定u形成泛函L<sub>B</sub>(u)＝B(u,·)，就得到V→V<sup>∨</sup>的线性映射，其矩阵为Aᵀ；非退化恰好说这条映射是同构。这个由B决定的同构，不是没有条件就存在的自然识别。</p>
+    <p>实内积是<strong>对称、正定</strong>的双线性形式，正定要求每个非零u都满足B(u,u)＞0。若u在根空间中，它也与自身配零，所以正定必非退化；反向不成立。非退化排除的是“与所有人配零”，不是“与自己配零”。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：非退化不能替代正定</h4>
+      <p>B(u,v)＝u<sub>1</sub>v<sub>1</sub>−u<sub>2</sub>v<sub>2</sub>的矩阵diag(1,−1)可逆，因而非退化。但B((0,1),(0,1))＝−1，不是实内积；非零u＝(1,1)还满足B(u,u)＝0，却有B(u,(1,0))＝1，故它不是根空间方向。这个反例不否认正定形式的非退化性，只否认逆命题与量词替换。</p>
+    </aside>
+    <h4>实对称形式的标准形与惯性</h4>
+    <p><strong>定理。</strong>实有限维空间上的对称双线性形式，总能选基使矩阵成为diag(I<sub>p</sub>,−I<sub>q</sub>,0<sub>r</sub>)，其中p＋q＋r＝n，三个非负整数由形式唯一决定。I<sub>p</sub>是p阶单位阵，0<sub>r</sub>是r阶零阵；p、q分别称正、负惯性指数，r是根空间维数。分类依据是惯性三元组(p,q,r)，不是具体特征值。</p>
+    <p>存在性的证明可以直接做。若限制形式不是零形式，由极化公式必有v满足B(v,v)≠0；否则全部二次值为0将迫使形式为0。把v除以√|B(v,v)|得到w，使B(w,w)为1或−1。任意x写为</p>
+    <p>x＝[B(x,w)/B(w,w)]w＋x<sub>0</sub>，其中x<sub>0</sub>＝x−[B(x,w)/B(w,w)]w。</p>
+    <p>直接代入得到B(x<sub>0</sub>,w)＝0。w的张成空间与这些x<sub>0</sub>组成的子空间交为0，因而拆出一个±1的一维块；在维数减1的子空间继续。若剩余形式恒为0，就留下零块。这个过程允许原形式退化，不需要先假设可逆。</p>
+    <p>唯一性也有可检验的含义：p是使Q在其上正定的子空间的最大可能维数。在上述对角坐标中，前p个方向的张成空间实现这个维数；任何维数大于p的子空间，都会与“前p个坐标全为0”的n−p维子空间有非零交，而交中向量满足Q≤0，不可能正定。故最大维数恰为p，与坐标无关。对−Q作同样论证得到q，剩余r＝n−p−q也固定。这就是惯性不变的理由。</p>
+    <p>合同保持秩，因为左右乘可逆矩阵不改秩；它也保持对称性与非退化性。由det(PᵀAP)＝(det P)²det A，实数域中非零行列式的符号保持，大小未必保持。合同一般不保特征值：I在P＝diag(2,1)下合同成diag(4,1)。因此不能用“特征值变了”否认合同。</p>
+    <p>域不能省略。若改在复数域仍研究双线性形式，换基用的仍是转置，不是共轭转置；非零对角系数可借复数平方根缩放成1，正负不再构成分类，秩才决定复对称形式的合同标准形。复内积则有共轭线性的一侧，是另一类对象，本章不混用。</p>
+
+    <section class="lesson-example" id="d29-02-9-e4">
+      <h4>例题4：完成平方，读出标准形与退化方向</h4>
+      <p>实对称形式的矩阵A三行依次为(2,2,0)、(2,1,0)、(0,0,0)。求合同标准形、惯性与根空间。</p>
+      <p>择法：第三方向已不参与配对；前两个变量含交叉项，完成平方能够同时给出标准形和实际过渡矩阵。</p>
+      <ol>
+        <li>二次值Q(x,y,z)＝2x²＋4xy＋y²＝2(x＋y)²−y²。令r＝√2(x＋y)、s＝y、t＝z，得到Q＝r²−s²。</li>
+        <li>解回旧坐标：x＝r/√2−s，y＝s，z＝t。因此新基在旧坐标中的列为(1/√2,0,0)ᵀ、(−1,1,0)ᵀ、(0,0,1)ᵀ；这三列无关，确实给出可逆P。</li>
+        <li>直接配对：第一新基向量的自身值为1，第二个为2−4＋1＝−1，两者配对为(1/√2)(−2＋2)＝0；第三个与全部向量配零。因此PᵀAP＝diag(1,−1,0)。</li>
+        <li>惯性为(1,1,1)，秩为2，形式既非正定又退化。解Ax＝0，前两式给x＝y＝0，z自由，所以根空间为span{(0,0,1)}。</li>
+      </ol>
+      <p>回检：旧向量(2,−1,3)的Q为8−8＋1＝1；新坐标为(√2,−1,3)，得到2−1＝1。注意这里r、s、t是本题的新坐标，不是惯性定理里零块大小的同名参数。</p>
+    </section>
+  </section>
+
+  <section id="d29-02-9-s6">
+    <h3>六、理论延伸：逐对构造辛基与交替标准形</h3>
+    <p>本节使用子空间、直和、反对称性与非退化性，不使用长度。有限维实空间上，<strong>非退化的交替双线性形式</strong>称为辛形式，常记ω；指定了它的空间(V,ω)称为辛空间。实数域中也可说“非退化反对称形式”。标准平面面积就是最小的非零维例子：若对所有v有u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>＝0，分别取v＝(0,1)、(1,0)得到u<sub>1</sub>＝u<sub>2</sub>＝0，所以非退化。</p>
+    <p>一组按(p<sub>1</sub>,…,p<sub>m</sub>,q<sub>1</sub>,…,q<sub>m</sub>)排列的基，若满足ω(p<sub>i</sub>,q<sub>j</sub>)＝δ<sub>ij</sub>，ω(p<sub>i</sub>,p<sub>j</sub>)＝ω(q<sub>i</sub>,q<sub>j</sub>)＝0，就称为<strong>辛基</strong>。反向混配由反对称性为−δ<sub>ij</sub>。在这个次序下，矩阵是</p>
+    <math display="block" aria-label="标准辛矩阵，上右块为单位阵，下左块为负单位阵">
+      <mrow><msub><mi>J</mi><mi>m</mi></msub><mo>=</mo><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>I</mi><mi>m</mi></msub></mtd></mtr><mtr><mtd><mo>−</mo><msub><mi>I</mi><mi>m</mi></msub></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>)</mo></mrow>
+    </math>
+    <p>每块都是m阶，I<sub>m</sub>为单位阵。若改按(p<sub>1</sub>,q<sub>1</sub>,p<sub>2</sub>,q<sub>2</sub>,…)排列，同一矩阵改写成若干个二阶块J<sub>1</sub>＝[(0,1)；(−1,0)]的块对角阵；方括号内分号在此分隔矩阵的行。两种写法只差基次序。</p>
+    <h4>辛基存在性：关键是构造补空间，而非猜标准形</h4>
+    <p>取p≠0。非退化保证有q<sub>0</sub>使ω(p,q<sub>0</sub>)≠0，令q＝q<sub>0</sub>/ω(p,q<sub>0</sub>)，便有ω(p,q)＝1。p、q必无关：若q是p的倍数，交替性将使配对为0。E＝span{p,q}上的限制非退化，因为ap＋bq与p配零给−b＝0，与q配零再给a＝0。</p>
+    <p>为继续构造，记E<sup>ω</sup>＝{v：对全部e∈E，ω(v,e)＝0}。对任意v，置</p>
+    <p>v<sub>0</sub>＝v−ω(v,q)p＋ω(v,p)q。</p>
+    <p>配p时，ω(v<sub>0</sub>,p)＝ω(v,p)＋ω(v,p)(−1)＝0；配q时，ω(v<sub>0</sub>,q)＝ω(v,q)−ω(v,q)＝0。因此v<sub>0</sub>∈E<sup>ω</sup>，且v＝ω(v,q)p−ω(v,p)q＋v<sub>0</sub>。这证明两部分覆盖V。交为0已由E的非退化性证明，所以V＝E⊕E<sup>ω</sup>。</p>
+    <p>E<sup>ω</sup>上的限制仍非退化：若w在其中与全部E<sup>ω</sup>配零，它又按定义与E配零，便与V中的全部向量配零，原形式非退化迫使w＝0。于是维数减2后继续同一构造，最后得到辛基，并证明n必为偶数2m。每次标准化的是ω(p,q)的数值，不是p或q的长度。</p>
+    <p>另一个快速检验是：奇数阶反对称矩阵A满足det A＝det Aᵀ＝det(−A)＝−det A，因此det A＝0。这能排除奇数维非退化形式，却不能单独替代上面的辛基存在性构造。</p>
+    <h4>允许退化时：秩必须为偶数</h4>
+    <p>若交替形式可能退化，不能随意选非零p，但只要形式还不是零形式，就能选到一对配对非零的p、q。把它们归一为配对1，仍能用刚才的公式拆出E与E<sup>ω</sup>，不需要原空间非退化。继续到剩余限制恒为0，便得到合同标准形diag(J<sub>1</sub>,…,J<sub>1</sub>,0<sub>k</sub>)。若有r个J<sub>1</sub>块，则rank A＝2r，n＝2r＋k，末尾k个方向恰是根空间。</p>
+    <p>所以实交替形式在固定维数下由秩完全分类；非退化时k＝0，只剩统一的辛标准形。不要把这个结论推广给任意双线性形式：若一个矩阵可合同成对角阵，它本身就必须对称，因为对称性在可逆合同下保持；非对称形式不能全部靠对角阵分类。</p>
+
+    <section class="lesson-example" id="d29-02-9-e5">
+      <h4>例题5：四个方向互相耦合时，实际造出辛基</h4>
+      <p>在R⁴上给出ω(u,v)＝2(u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>)＋(u<sub>1</sub>v<sub>3</sub>−u<sub>3</sub>v<sub>1</sub>)＋(u<sub>2</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>2</sub>)＋3(u<sub>3</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>3</sub>)。构造辛基，并计算u＝(1,2,3,4)、v＝(2,1,0,3)的配对。</p>
+      <p>择法：先确认非退化，再选一对配对方向、求其辛正交补。原式有交叉耦合，不能只把每个标准基向量各缩放一次就结束。</p>
+      <ol>
+        <li>形式的矩阵A四行依次为(0,2,1,0)、(−2,0,0,1)、(−1,0,0,3)、(0,−1,−3,0)，故反对称。若Az＝0，第二式给z<sub>4</sub>＝2z<sub>1</sub>，第三式再给5z<sub>1</sub>＝0；第一式给z<sub>3</sub>＝−2z<sub>2</sub>，第四式再给5z<sub>2</sub>＝0。所有坐标为0，故非退化。</li>
+        <li>取p<sub>1</sub>＝e<sub>1</sub>、q<sub>1</sub>＝e<sub>2</sub>/2，配对为1。向量z与它们都配零等价于−2z<sub>2</sub>−z<sub>3</sub>＝0、z<sub>1</sub>−z<sub>4</sub>/2＝0，所以补空间由r＝e<sub>3</sub>−e<sub>2</sub>/2、s＝e<sub>4</sub>＋e<sub>1</sub>/2张成。</li>
+        <li>ω(r,s)＝3−1/2−1/2＋1/2＝5/2。取p<sub>2</sub>＝r、q<sub>2</sub>＝2s/5＝e<sub>1</sub>/5＋2e<sub>4</sub>/5，便有ω(p<sub>2</sub>,q<sub>2</sub>)＝1。它们已在第一对的补空间内，所有跨对配对为0，因此按(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)排列就是辛基。</li>
+        <li>若新坐标记为(a<sub>1</sub>,a<sub>2</sub>,b<sub>1</sub>,b<sub>2</sub>)，旧向量等于(a<sub>1</sub>＋b<sub>2</sub>/5,−a<sub>2</sub>/2＋b<sub>1</sub>/2,a<sub>2</sub>,2b<sub>2</sub>/5)。反解得到u的新坐标为(−1,3,7,10)，v的新坐标为(1/2,0,2,15/2)。</li>
+        <li>标准式只让对应的两类方向配对，故ω(u,v)＝(−1)·2＋3·(15/2)−7·(1/2)−10·0＝17。</li>
+      </ol>
+      <p>回检：原矩阵直接给Av＝(2,−1,7,−1)ᵀ，uᵀAv＝2−2＋21−4＝17。若把新坐标按(p<sub>1</sub>,q<sub>1</sub>,p<sub>2</sub>,q<sub>2</sub>)误读，就会错配乘积；基次序是公式的一部分。</p>
+    </section>
+  </section>
+
+  <section id="d29-02-9-s7">
+    <h3>七、理论延伸：辛变换保持哪些量</h3>
+    <p>在固定辛空间(V,ω)中，若线性映射S:V→V满足ω(Su,Sv)＝ω(u,v)对所有u、v成立，称它保持辛形式。它自动单射：若Su＝0，则ω(u,v)＝ω(0,Sv)＝0对全部v成立，非退化使u＝0；有限维同空间中便是双射，称为<strong>辛变换</strong>。</p>
+    <p>在辛基下，若S的矩阵为M，保持条件等价于<strong>MᵀJ<sub>m</sub>M＝J<sub>m</sub></strong>，因为左右分别计算全部x、y上的xᵀMᵀJ<sub>m</sub>My与xᵀJ<sub>m</sub>y。只需在基向量对上检查相应矩阵元素，不需逐个检查无限多向量。辛变换的复合仍辛，逆也辛；前者由连续两次保持配对得到，后者把u、v分别写成S的像得到。</p>
+    <p>这里有两个问题要分清：被动换基时PᵀAP描述同一个形式的新系数；主动作用S时MᵀAM与A比较是否相等。若两组基都是辛基，基过渡矩阵也满足PᵀJ<sub>m</sub>P＝J<sub>m</sub>，所以同一个等式可以出现在两个问题里，但所述对象不同。</p>
+
+    <section class="lesson-example" id="d29-02-9-e6">
+      <h4>例题6：二维辛变换判别与不保长度的剪切</h4>
+      <p>在标准平面面积下，设S(x,y)＝(ax＋by,cx＋dy)。求保持面积配对的充要条件，并检验S(x,y)＝(x＋2y,y)。</p>
+      <p>择法：保配对是关于两个任意输入的恒等式，展开后比较系数，不能只看一个向量的自身配对。</p>
+      <ol>
+        <li>对u、v展开ω(Su,Sv)：第一项为(au<sub>1</sub>＋bu<sub>2</sub>)(cv<sub>1</sub>＋dv<sub>2</sub>)，减去(cu<sub>1</sub>＋du<sub>2</sub>)(av<sub>1</sub>＋bv<sub>2</sub>)。</li>
+        <li>u<sub>1</sub>v<sub>1</sub>的系数ac−ca与u<sub>2</sub>v<sub>2</sub>的系数bd−db均为0；其余两项合为(ad−bc)(u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>)。因此保持条件充分且必要地等于ad−bc＝1；必要性也可取u＝e<sub>1</sub>、v＝e<sub>2</sub>直接读出。</li>
+        <li>剪切矩阵两行为(1,2)、(0,1)，行列式为1，故为辛变换。但e<sub>2</sub>被送到(2,1)，普通欧氏长度从1变为√5，所以它不是正交变换。</li>
+      </ol>
+      <p>回检：u＝(1,1)、v＝(2,3)原配对为1，像为(3,1)、(8,3)，新配对9−8也为1。只查ω(Su,Su)＝0毫无判别力，因为任何线性S都满足这条自身恒等式。</p>
+    </section>
+    <p>一个高维常用构造是：把p类方向按任意可逆m阶矩阵P作用，把q类方向按P⁻ᵀ作用。所得块对角矩阵M＝diag(P,P⁻ᵀ)满足混配矩阵PᵀP⁻ᵀ＝I，同类配对仍全0，故是辛矩阵。对应两侧必须配套变化，不能只改一边。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：四维行列式为1仍不足以保辛</h4>
+      <p>在基(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)下，M＝diag(2,1,1,1/2)的行列式为1，但ω(Mp<sub>1</sub>,Mq<sub>1</sub>)＝2，原值是1，所以它不辛。这个反例只否认把二维的充分判据推广到高维，不否认二维计算。</p>
+      <p>保内积与保辛也没有一般等价关系。刚才的剪切辛而不正交；二维反射diag(1,−1)保持普通点积，却把有向面积变号，所以正交而不辛。实内积标准化的是长度与角度，辛形式标准化的是有序配对，不能把后者开平方当作距离。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-9-s8">
+    <h3>八、理论延伸：辛正交补与退化子空间的延拓</h3>
+    <p>对子空间U⊆V，把ω的两个输入都限制在U，得到<strong>限制形式</strong>；其非退化性要在U内部寻找配对伙伴，不能只依据全空间非退化。定义<strong>辛正交补</strong>U<sup>ω</sup>＝{v∈V：对每个u∈U，ω(v,u)＝0}。它位于V中，与位于V<sup>∨</sup>中的零化子U<sup>0</sup>是不同对象。</p>
+    <p>非退化使L<sub>ω</sub>:V→V<sup>∨</sup>，v↦ω(v,·)成为同构，而且U<sup>ω</sup>＝L<sub>ω</sub>⁻¹(U<sup>0</sup>)。因此对<strong>任意</strong>子空间U都有dim U<sup>ω</sup>＝n−dim U，不要求U的限制形式非退化。又由反对称性有U⊆(U<sup>ω</sup>)<sup>ω</sup>，两者维数相同，故双补等于U。</p>
+    <p>但是<strong>V＝U⊕U<sup>ω</sup>当且仅当U上的限制非退化</strong>。因为U∩U<sup>ω</sup>正是限制形式的根空间；非退化使交为0，加上维数相加为n便得到直和。反之若直和成立，交为0，就排除了U内与全部U配零的非零向量。此时U<sup>ω</sup>的限制也非退化：其中若有向量与整个补空间配零，它已经与U配零，因而与全空间配零，只能为0。</p>
+    <p>标准二维中，L＝span{p}是一条非零直线。所有倍数ap都与p配零，且dim L<sup>ω</sup>＝1，所以L<sup>ω</sup>＝L。这给出直接反例：维数公式仍成立，但L与L<sup>ω</sup>并不直和。欧氏内积下任何子空间都有正交直和，是因为正定使每个限制都非退化；辛形式没有这条正定条件。</p>
+    <h4>维特延拓：局部保持配对，怎样补成全空间保持</h4>
+    <p><strong>辛形式的维特延拓定理。</strong>在同一个有限维实辛空间中，设U、U′是子空间，f:U→U′是线性双射，并且ω(fu,fv)＝ω(u,v)对全部u、v∈U成立，则f可以延拓为V上的辛变换。U上的限制允许退化。延拓是指全空间变换在每个u∈U上都等于原来的f，不是另找一个只保维数的映射。</p>
+    <p>证明的难点在于给退化方向补配对伙伴。先在U内按上一节抽取非退化的二维配对块，直到剩余限制为0，得到U＝H⊕R；H非退化，R在U上与全部方向配零，正是U∩U<sup>ω</sup>。f把H送到非退化的H′，把R送到U′的根空间R′，并把已经造好的辛对原样对应过去。</p>
+    <p>现在在非退化空间H<sup>ω</sup>中取R的一组基r<sub>1</sub>,…,r<sub>k</sub>。函数ℓ<sub>i</sub>(v)＝ω(r<sub>i</sub>,v)在H<sup>ω</sup>上无关：若其零组合恒成立，Σc<sub>i</sub>r<sub>i</sub>与整个H<sup>ω</sup>配零，非退化使该向量为0，再由r<sub>i</sub>无关使系数全0。独立测量可以同时指定值，因为联合映射v↦(ℓ<sub>1</sub>(v),…,ℓ<sub>k</sub>(v))若不满射，R<sup>k</sup>上就有一条非零泛函在它的像上恒0，形成这些ℓ的非平凡零组合，矛盾。那条泛函的存在可用像基补成全空间基后定义，正是零化子的构造。</p>
+    <p>于是可以取s<sub>j</sub>使ω(r<sub>i</sub>,s<sub>j</sub>)＝δ<sub>ij</sub>，但这些s之间还未必互相配零。记C<sub>ij</sub>＝ω(s<sub>i</sub>,s<sub>j</sub>)，令s′<sub>i</sub>＝s<sub>i</sub>＋Σ<sub>a</sub>(C<sub>ai</sub>/2)r<sub>a</sub>。因为r之间全配零，原有混配不变；两条新s的配对为C<sub>ij</sub>＋C<sub>ji</sub>/2−C<sub>ij</sub>/2＝0，这里C<sub>ji</sub>＝−C<sub>ij</sub>。这样R与新伙伴组成非退化的标准辛对。</p>
+    <p>将这些辛对及H的辛基合起来，再在其辛正交补上补完辛基。在U′侧从f对应的H′、R′出发做同样构造；两边剩余维数相同，可将剩下的辛对逐对对应。把两组完整辛基逐个相送，定义一个线性双射，所有基配对一致，所以它保持ω，并在U上等于f。这完成了退化子空间也允许的证明。若R＝0，补伙伴的步骤为空，证明就退化为非退化子空间的简单情形。</p>
+
+    <section class="lesson-example" id="d29-02-9-e7">
+      <h4>例题7：一条退化直线上的映射，怎样补成辛变换</h4>
+      <p>在标准四维辛基(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)下，令U＝span{p<sub>1</sub>}，规定f(p<sub>1</sub>)＝p<sub>1</sub>＋2p<sub>2</sub>。构造全空间辛延拓。</p>
+      <p>择法：U与像都是一条直线，限制配对恒0，f又把非零基向量送到非零向量，故确是保配对双射。用p组作用与q组逆转置配套的构造，可以亲手补全。</p>
+      <ol>
+        <li>取T(p<sub>2</sub>)＝p<sub>2</sub>，p组矩阵P的两行为(1,0)、(2,1)，其逆转置两行为(1,−2)、(0,1)。故令T(q<sub>1</sub>)＝q<sub>1</sub>，T(q<sub>2</sub>)＝−2q<sub>1</sub>＋q<sub>2</sub>。</li>
+        <li>核对四个混配：ω(p<sub>1</sub>＋2p<sub>2</sub>,q<sub>1</sub>)＝1；ω(p<sub>1</sub>＋2p<sub>2</sub>,−2q<sub>1</sub>＋q<sub>2</sub>)＝−2＋2＝0；ω(p<sub>2</sub>,q<sub>1</sub>)＝0；ω(p<sub>2</sub>,−2q<sub>1</sub>＋q<sub>2</sub>)＝1。</li>
+        <li>两个p像之间、两个q像之间的配对仍为0；反向配对由反对称性确定。两个对角块P、P⁻ᵀ都可逆，四个像组成一组基，所以T是全空间辛变换，且T在U上等于f。</li>
+      </ol>
+      <p>回检：若把其余三个旧基向量全固定，ω(Tp<sub>1</sub>,Tq<sub>2</sub>)会变为2，原值为0。局部保配对只保证存在合适延拓，不保证任意补法都成功；q<sub>2</sub>的修正正是本题不可省略之处。</p>
+    </section>
+  </section>
+
+  <section class="lesson-exercises" id="d29-02-9-q">
+    <h3>独立练习</h3>
+    <p>以下为自拟题。先写清所用基、配对与量词，再展开解答核对；四题依次训练对偶计算、带参数分类、退化标准形与辛正交分解。</p>
+    <ol>
+      <li>
+        <p>在R³中取b<sub>1</sub>＝(1,0,1)、b<sub>2</sub>＝(0,1,1)、b<sub>3</sub>＝(0,0,1)。求对偶基，将φ(x,y,z)＝2x−y＋3z写成其线性组合，并求U＝span{b<sub>1</sub>,b<sub>2</sub>}的零化子。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>从坐标提取入手。若(x,y,z)＝a b<sub>1</sub>＋b b<sub>2</sub>＋c b<sub>3</sub>，则x＝a、y＝b、z＝a＋b＋c。因此β<sup>1</sup>＝x、β<sup>2</sup>＝y、β<sup>3</sup>＝z−x−y。依次代入三个基向量，函数值组成单位阵，核实了对偶条件。</p>
+          <p>φ在三个基向量上的值分别为5、2、3，所以φ＝5β<sup>1</sup>＋2β<sup>2</sup>＋3β<sup>3</sup>。展开为5x＋2y＋3z−3x−3y＝2x−y＋3z，回到原式。</p>
+          <p>属于U<sup>0</sup>的泛函必须在b<sub>1</sub>、b<sub>2</sub>上都为0，因此前两个对偶系数为0，U<sup>0</sup>＝span{β<sup>3</sup>}。维数1＝3−2。这里生成元是一条函数z−x−y，不是坐标向量(−1,−1,1)本身；后者只在指定标准对偶基后记录函数系数。</p>
+        </details>
+      </li>
+      <li>
+        <p>实对称形式B<sub>t</sub>的矩阵两行为(1,t)、(t,1)，参数t∈R。求所有t对应的惯性、非退化条件与正定条件；退化时求根空间。不得只代入若干参数取值作结论。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>二次值Q<sub>t</sub>(x,y)＝x²＋2txy＋y²＝(x＋ty)²＋(1−t²)y²。变量替换r＝x＋ty、s＝y总可逆，因为可解回x＝r−ts、y＝s。</p>
+          <p>当|t|&lt;1时，两系数均正，惯性为(2,0,0)，故正定且非退化。理由是非零(x,y)对应非零(r,s)，两个非负平方项不可能同时为0。</p>
+          <p>当|t|＞1时，第二系数为负，进一步缩放s可得到diag(1,−1)，惯性为(1,1,0)，非退化但不正定。比如取x＝−t、y＝1，Q<sub>t</sub>＝1−t²＜0，而(1,0)的二次值为1。</p>
+          <p>当t＝1或−1时，Q<sub>t</sub>＝(x＋ty)²，惯性为(1,0,1)，根空间为span{(−t,1)}。矩阵行列式1−t²也说明非退化恰在t≠±1。正定比非退化更强，不能只查行列式不为0。</p>
+        </details>
+      </li>
+      <li>
+        <p>在R³中给ω(u,v)＝u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>＋2(u<sub>2</sub>v<sub>3</sub>−u<sub>3</sub>v<sub>2</sub>)。求根空间与交替标准形，并判断它是不是辛形式。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>每一项均为交替双线性形式，故ω也交替。矩阵A三行依次为(0,1,0)、(−1,0,2)、(0,−2,0)。解Ax＝0：第一式给x<sub>2</sub>＝0，第二式给x<sub>1</sub>＝2x<sub>3</sub>，第三式重复第一式，所以根空间为span{r}，r＝(2,0,1)。</p>
+          <p>取p＝e<sub>1</sub>、q＝e<sub>2</sub>，有ω(p,q)＝1。r与所有向量配零；p、q、r无关，因为第三坐标先使r的系数为0，再由前两坐标使其余系数为0。故在基(p,q,r)下，矩阵为diag(J<sub>1</sub>,0)，秩为2。</p>
+          <p>它不是辛形式，因为根空间有非零向量；交替性自身不保证非退化。奇数维反对称矩阵必退化也与此相符，但实际求出根空间比只报奇偶性多给了具体丢失的方向。</p>
+        </details>
+      </li>
+      <li>
+        <p>在标准四维辛基(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)下，令U＝span{p<sub>1</sub>,q<sub>1</sub>＋p<sub>2</sub>}。求U<sup>ω</sup>，说明V是否为两者的直和，并将v＝2p<sub>1</sub>＋3p<sub>2</sub>−q<sub>1</sub>＋4q<sub>2</sub>按此直和分解。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>先看限制形式：ω(p<sub>1</sub>,q<sub>1</sub>＋p<sub>2</sub>)＝1，所以U的这两个基方向构成一个非退化辛对，可以应用直和结论。</p>
+          <p>设w＝a<sub>1</sub>p<sub>1</sub>＋a<sub>2</sub>p<sub>2</sub>＋b<sub>1</sub>q<sub>1</sub>＋b<sub>2</sub>q<sub>2</sub>。要求ω(w,p<sub>1</sub>)＝−b<sub>1</sub>＝0，以及ω(w,q<sub>1</sub>＋p<sub>2</sub>)＝a<sub>1</sub>−b<sub>2</sub>＝0，故U<sup>ω</sup>＝span{p<sub>2</sub>,p<sub>1</sub>＋q<sub>2</sub>}。这两个方向配对为1，补空间也非退化。</p>
+          <p>U上的分量用第一对辛方向的投影公式：v<sub>U</sub>＝ω(v,q<sub>1</sub>＋p<sub>2</sub>)p<sub>1</sub>−ω(v,p<sub>1</sub>)(q<sub>1</sub>＋p<sub>2</sub>)。这里两个数分别为2−4＝−2与1，因此v<sub>U</sub>＝−2p<sub>1</sub>−p<sub>2</sub>−q<sub>1</sub>。</p>
+          <p>剩余为v−v<sub>U</sub>＝4p<sub>1</sub>＋4p<sub>2</sub>＋4q<sub>2</sub>＝4p<sub>2</sub>＋4(p<sub>1</sub>＋q<sub>2</sub>)，属于U<sup>ω</sup>。两项相加还原v；交为0由U限制非退化保证，所以分解唯一。若把辛配对误作普通点积，投影系数与正负号都会改变。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <section id="d29-02-9-s9">
+    <h3>九、适用条件核对与下册衔接</h3>
+    <p>处理题目时，先问对象是什么，再问坐标怎样变。线性算子使用相似；同一空间的双线性配对使用合同；固定泛函的新系数为Pᵀa，新对偶基本身由P⁻¹的各行给出。把这几条都从x＝Pz代入一次，比混记符号可靠。</p>
+    <ul>
+      <li>用极化恢复全部配对，须先有实对称条件；一般二次值只决定对称部分。</li>
+      <li>判非退化，须排除与所有向量配零的非零方向；一个自身配零的向量不足以判退化。</li>
+      <li>实对称标准形由正、负、零三个数分类；实交替标准形由偶数秩分类，两者不能互换。</li>
+      <li>辛基须在非退化交替空间中构造；维数为偶数只是一项必要条件，不是对某个给定形式非退化的保证。</li>
+      <li>辛正交补的维数公式不要求子空间非退化，直和分解要求；高维辛保持须检查全部配对，不能只查行列式。</li>
+    </ul>
+    <p>本册至此把“方向、坐标、作用、测量、配对”分开，又用基把它们联系起来。下册多元微积分中的导数是线性映射，全微分是作用在增量上的线性泛函；Hessian在二阶可微且混合偏导满足相应条件时给出对称二次项，Jacobian则记录导数的矩阵。使用这些对象时，应先辨输入与输出，再决定怎样换坐标。Jordan链、辛分类与维特延拓保留为理论深化，不必先重做全部证明才开始多元微积分。</p>
+  </section>
+<figure class="math-lab" id="lab-book-02-ch9" data-model="symplectic" aria-labelledby="lab-title-book-02-ch9"><figcaption id="lab-title-book-02-ch9"><strong>辛变换保持面积配对</strong>：改变伸缩参数，检查行列式与面积配对是否保持。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="辛变换保持面积配对静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 140 220 L 300 80 L 440 220 Z M 140 220 L 440 220" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">辛变换保持面积配对</text></svg><div class="plot27" data-model="symplectic" aria-label="辛变换保持面积配对互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：非退化交错形式的条件不可由图形省略。</p></figure></section><section class="book" id="book-02" data-title="数学中册 线性与空间"><article class="chapter" id="book-02-ch9" data-title="第9章 双线性配对、对偶测量与辛形式"><header class="chapter-head"><div class="kicker">数学中册 线性与空间</div><h2 id="book-02-l734" data-searchable="">第9章 双线性配对、对偶测量与辛形式</h2><div class="reading-actions20"><a href="book-02-ch9.html#math20-02-9">本章动手练习</a><a href="book-02-ch9.html#example20-02-756">本章例题</a></div></header><section class="prerequisite24" id="book-02-ch9-prerequisite24"><h3 id="book-02-ch9-anchor25-1">回顾前章与本章问题</h3><p id="book-02-ch9-prerequisite24-p1">第8章研究一个向量输入、一个向量输出的线性作用。把新基向量的旧坐标排成可逆矩阵P，旧坐标与新坐标满足x＝Pz；沿新基逐列读出作用，矩阵变为P⁻¹AP。第8章用AP＝PC逐列核对循环换基，说明换基公式必须由输入、输出各是什么来推导。本章仍用这种代入核对法，但将改看两个向量共同产生一个实数，不能先假定仍用相似公式。<span id="book-02-ch9-prerequisite24-p4"></span></p><p id="book-02-ch9-prerequisite24-p2">第8章还用线性函数提取链向量的坐标，再构造不变投影；一次测量的值由它在一组基上的值决定。例如第8章的v₁＝(1,−1)、v₂＝(1,0)满足Nv₁＝0、Nv₂＝v₁。任意(x,y)＝(−y)v₁＋(x＋y)v₂，所以两次坐标测量分别是−y与x＋y。本章把所有这样的线性测量组成对偶空间，并求出测量的系数怎样随基改变。这里只用这组基和线性性，不要求先重做Jordan存在证明。</p><p id="book-02-ch9-prerequisite24-p3">第8章的互素分解还说明：要把空间写成直和，既要证明各部分合起来覆盖全空间，也要证明交集只有零向量。本章讨论与某个子空间全部配零的方向时，仍须逐项检查这两点，不能只凭“正交补”三个字下结论。本章默认V是有限维实向量空间，R表示实数；先掌握线性测量、对偶基、分别线性的配对、合同换基，以及非退化与正定的区别，作为联系此前矩阵、内积和二次型的学习主线。辛形式、辛基及维特延拓保留为延伸阅读；此分层是学习安排，不是未经核实的专升本必考范围声明。</p><!--V27:BEGIN plot-book-02-ch9-point-6-->
 <figure class="plot27-figure" id="plot27-book-02-ch9-point-6"><figcaption>动态算例：辛形式与辛基（模型只展示本例）</figcaption><div class="plot27" data-model="symplectic" aria-label="辛形式与辛基动态算例"></div></figure>
 <!--V27:END plot-book-02-ch9-point-6--><!--V27:BEGIN point-book-02-ch9-point-1-->
 <section class="visual26" id="v26-book-02-ch9-point-1" data-kind="concept" aria-labelledby="v26-title-book-02-ch9-point-1"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-02-ch9-point-1">线性测量与对偶基</h4><p class="v26-intro" data-searchable id="v26-intro-book-02-ch9-point-1">线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="线性测量与对偶基"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>b₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-02-ch9","kind":"concept","after":"book-02-ch9-prerequisite24-p3","title":"线性测量与对偶基","intro":"线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"线性测量与对偶基\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003eb₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"b₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。","nodes":[{"label":"概念","note":"线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。"},{"label":"例子","note":"b₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。"},{"label":"条件","note":"泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"b₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。","nodes":[{"label":"概念","note":"线性泛函把向量送到实数；全体泛函构成对偶空间。基坐标提取函数组成对偶基。"},{"label":"例子","note":"b₁=(1,1)、b₂=(0,1)，则(x,y)=x b₁+(y−x)b₂；φ=2x−y=β¹−β²。"},{"label":"条件","note":"判断时先核对：泛函本身是函数而非原向量；只在一个输入取零不能说明泛函为零。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>

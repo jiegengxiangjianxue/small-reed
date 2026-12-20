@@ -1,6 +1,299 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第1章 多条路径、全微分与高阶近似 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-03-ch1" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a aria-current="page" href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch1" data-title="第1章 多条路径、全微分与高阶近似"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l6" data-searchable="">第1章 多条路径、全微分与高阶近似</h2><div class="reading-actions20"><a href="book-03-ch1.html#math20-03-1">本章动手练习</a><a href="book-03-ch1.html#example20-03-36">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch1-prerequisite24"><h3 id="book-03-ch1-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch1-prerequisite24-p1">本章从上册的一元微积分和中册的线性工具接续。上册第1章用“先给输出误差，再选输入距离”定义极限；第4章把可导改写为“实际增量＝固定的一次项＋除以输入增量后趋于0的余项”；第5章用中值定理控制整段变化，用Taylor公式及余项控制高阶近似。本章把一个实数输入改成一个位置，把左右靠近改成从平面各方向靠近，仍以同一份误差保证为准。</p><!--V27:BEGIN point-book-03-ch1-point-6-->
+<body class="site" data-page-id="book-03-ch1" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a aria-current="page" href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-03-1" data-chapter="book-03-ch1" aria-labelledby="d29-03-1-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-03-1-title">从所有靠近方式到同一个线性模型</h2>
+    <p>一张曲面的两个坐标截面都很平，能否据此认定整张曲面在该点很平？本章围绕这个问题，区分极限、连续、偏导、方向导数与可微，再用已经成立的线性模型处理复合变化和隐方程。</p>
+    <p>先修来自上册：第1章极限的误差定义，第4章“增量等于一次项加高阶余项”，第5章中值定理与一元 Taylor 公式。中册所需工具是向量长度、内积及矩阵乘法；矩阵只在多个输出和多层复合时集中使用，不把 Jordan 链或辛形式作为起点。先复算：(1+h)²−1=2h+h²，余项 h² 除以 |h| 后趋于0。多元可微要保留这一结构，但分母须换成整个位移的长度。</p>
+    <p>专升本学习先抓极限与连续、偏导与全微分、方向导数和链式法则。有限维紧性、向量值微分及高阶展开在本章保留其条件与推导，作为理论延伸；这一区分不是对官方考纲覆盖的声明。</p>
+  </header>
+
+  <section id="d29-03-1-s1">
+    <h3>一、输入是一个点，邻近由整个位移衡量</h3>
+    <p>一个平面输入要由有序数对 (x,y) 确定，(1,2) 与 (2,1) 是不同的点。R 表示实数集合，R² 表示全部实数数对，Rⁿ 表示含 n 个实坐标的有序数组，其中 n 是固定的正整数。实值函数 f:D→R 把定义域 D 中的每个点对应到唯一的实数；符号 D⊆Rⁿ 表示允许的点都在这个空间内。</p>
+    <p>定义域必须先于求导。f(x,y)=√(4−x²−y²) 只允许 x²+y²≤4；g(x,y)=ln(y−x²) 只允许 y&gt;x²。前者包含边界圆周，后者不含边界抛物线。固定 y 得到的一元函数只是截面，不是全部原函数。</p>
+    <p>从 p=(a,b) 移到 p+v，其中 v=(h,k)，h、k 分别记录横、纵位移。长度记为 ‖v‖=√(h²+k²)，本章常简记为 r。它是非负数，只有 v=(0,0) 时才等于0。例如 (1,−1) 的分量和是0，长度却是 √2，所以不能拿 h+k 代替距离。</p>
+    <p>在 n 维，‖v‖=√(v₁²+⋯+vₙ²)。两点距离定义为 ‖q−p‖。每个 |vᵢ|≤‖v‖，又有 ‖v‖≤√n maxᵢ|vᵢ|；maxᵢ 表示有限个坐标绝对值的最大值。因此固定有限维中，点列趋于一个点等价于每个坐标都趋于相应坐标。最后一步要把有限个坐标给出的项号门槛取最大值，不能把这一操作照搬到无穷多个坐标。</p>
+    <p>为把“附近所有点”说清，定义以 p 为中心、半径 δ&gt;0 的开球 B(p,δ)={q:‖q−p‖&lt;δ}。平面中的开球就是不含圆周的圆盘，包含中心；删去中心叫去心邻域。例如 (1/2,0) 属于 B((0,0),1)，而 (1,0) 不属于。</p>
+    <p>若有一个开球完全落在 D 内，p 叫 D 的内点；若每个开球都碰到 D 及其外部，p 叫边界点。若每个去心邻域都含有 D 中的点，p 叫 D 的聚点。极限需要聚点，可微在本章按开集内点的通常定义讨论；边界极限则只使用域内的合法输入。</p>
+  </section>
+
+  <section id="d29-03-1-s2">
+    <h3>二、极限需要一个门槛控制所有路径</h3>
+    <p>设 p 是 D 的聚点。说 f(q) 在 q→p 时趋于 L，记 lim<sub>q→p</sub>f(q)=L，是说：任给 ε&gt;0，都存在 δ&gt;0，使每个满足 q∈D 且 0&lt;‖q−p‖&lt;δ 的点都有 |f(q)−L|&lt;ε。ε 是任意要求的输出误差，δ 是据此选择的输入门槛。δ 可以依赖 ε 与中心 p，却不能在选定后再随路径、角度或具体输入改变。</p>
+    <p>一条趋近路径可写成 γ(t)，要求 γ(t) 是合法输入，t 接近指定值时 γ(t)→p，并在取极限的过程中避开 p。例如 (t,t) 沿直线趋近原点，(t,t²) 沿抛物线趋近原点。若总极限存在，把其定义限制在任何这样的路径上，输出仍须趋于同一个 L。因此找到两条路径给出不同极限，就能否定总极限；找到若干条相同的路径极限，却尚未管住未检查的位置。</p>
+    <section class="lesson-example" id="d29-03-1-e1">
+      <h4>例题1：用距离估计证明一个真正的二元极限</h4>
+      <p>对 (x,y)≠(0,0)，令 K(x,y)=xy/√(x²+y²)。证明 K 在原点的极限为0，并判断能否连续补值。</p>
+      <p>择法：分母本身是距离；应把分子统一估成距离的幂，而不是逐条试路径。</p>
+      <ol>
+        <li>由 (|x|−|y|)²≥0，得 2|xy|≤x²+y²。令 r=√(x²+y²)&gt;0，就有 |K(x,y)|≤r/2。</li>
+        <li>给定 ε&gt;0，取 δ=2ε。每个满足 0&lt;r&lt;δ 的点都满足 |K−0|≤r/2&lt;ε。这同一个 δ 控制整个去心圆盘，故极限确为0。</li>
+        <li>补定义 K(0,0)=0，极限与点值相同，得到原点连续。若补成1，去心极限仍为0，中心却不连续。</li>
+      </ol>
+      <p>回检：沿 y=x&gt;0，K=x/√2，确实随距离缩小而趋0；但这条路径只作核对，不承担存在性证明。错因通常是把“几条路都趋0”误写成“全部输入都趋0”。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例1：全部直线同趋0，仍不能证明总极限</h4>
+      <p>令 H(x,y)=x²y/(x⁴+y²)，只在原点外定义。沿直线 y=mx，若 m≠0，则 H=mx/(x²+m²)→0；m=0 时恒为0，竖直线 x=0 上也恒为0。因此通过原点的所有直线都给出极限0。</p>
+      <p>但沿 y=x²、x≠0，H=x⁴/(2x⁴)=1/2。横轴与这条抛物线给出不同值，故总极限不存在。反例否定的是“只验所有直线就够了”，不否定“总极限存在则每条合法路径极限相同”。给原点补任何值都无法改变此结论。</p>
+    </aside>
+    <p>累次极限也改变了问题。对 P(x,y)=xy/(x²+y²)，先固定 y 再令 x→0，得到0，随后令 y→0 仍是0；反向次序也得到0。可是沿 y=x，函数恒为1/2，所以二元极限不存在。固定一个变量会排除两变量同时配合变化的方式。</p>
+    <p>极坐标 x=r cosθ、y=r sinθ 只是把同一批点改写，其中 r&gt;0 是距离，θ 是方向角。r→0 时 θ 可以跟着 r 变化。若能得到 |f(r cosθ,r sinθ)−L|≤Cr，且固定常数 C 对所有合法 θ 都有效，就完成统一估计；若只是固定 θ 后分别算极限，仍可能遗漏弯路。</p>
+    <p>读图任务：在同一平面标出 y=0、y=x、y=x²，再在曲面高度上标出上述 P、H 对应的数值。图像能帮助发现该试哪条路径，但有限像素与有限取样不能证明任意小距离上的全称断言。</p>
+  </section>
+
+  <section id="d29-03-1-s3">
+    <h3>三、连续是点值与邻近变化的一致</h3>
+    <p>若 p∈D，对任意 ε&gt;0，存在 δ&gt;0，使域内每个 ‖q−p‖&lt;δ 的点都满足 |f(q)−f(p)|&lt;ε，就称 f 在 p 连续。若 p 还是聚点，这等价于 lim<sub>q→p</sub>f(q)=f(p)。极限可以不问中心值，连续必须先有中心值；在边界仍只比较域内点。</p>
+    <p>例如 √(4−x²−y²) 在边界点 (2,0) 的连续性只涉及圆盘内的点，不能用圆盘外无定义的代值反驳。多项式在整个空间连续；分式只在分母不为0处可直接调用连续函数的商法则。原点附近分母变小的分式，应回到整体估计。</p>
+    <p>连续也有点列判据：f 在 p 连续，当且仅当每个域内点列 qⱼ→p 都满足 f(qⱼ)→f(p)。正向直接代入 ε、δ 定义。反向若不连续，就存在固定 ε₀&gt;0，使每个半径 1/j 内都能选到 qⱼ，满足 |f(qⱼ)−f(p)|≥ε₀；此时 qⱼ→p 却没有输出收敛，形成矛盾。</p>
+    <h4>理论延伸：有限维紧性把局部保证变成整体保证</h4>
+    <p>集合有界，指它能装进某个有限半径的球；集合闭，指它包含自身点列的一切空间内极限。在有限维欧氏空间，闭等价于补集开。紧集可用序列形式定义：集合中每个点列都有收敛子列，且子列极限仍在集合中。子列须按递增原编号抽取。</p>
+    <p>闭且有界的集合为何紧？有界点列的第一坐标有收敛子列，再从这条子列按第二坐标抽取，有限重复至第 n 坐标，便得到全部坐标同时收敛的子列；这里使用上册的一元有界数列子列定理。闭性把极限留在集合内。反向，若紧集无界，可选 ‖qⱼ‖&gt;j 的点列，它不可能有收敛子列；若遗漏一个域内点列的极限，紧性给出的子列极限又与原列唯一极限矛盾。故在本章固定有限维中，紧等价于闭且有界。</p>
+    <p>连续实函数在非空紧集上有界且取到最大、最小值。若不有界，选 |f(qⱼ)|&gt;j，抽输入收敛子列，连续性却使相应输出收敛，矛盾。有界后，令 M 为函数值的上确界，选 f(qⱼ)&gt;M−1/j，再抽子列趋于 p；连续性给 f(p)=M。最小值对 −f 使用同样论证。</p>
+    <p>一致连续要求任给 ε&gt;0，都能选一个 δ&gt;0，对集合中任意两点 p、q 同时保证 ‖p−q‖&lt;δ 时 |f(p)−f(q)|&lt;ε，δ 不再随中心变。紧集上的连续函数一致连续：否则存在两列点，距离趋0而输出差至少为固定 ε₀；抽第一列的收敛子列，两列相应项便趋于同一个域内点，连续性迫使输出差趋0。开单位圆盘不紧，点列 (1−1/j,0) 逃向遗漏的圆周点，不能直接套这些紧集结论。</p>
+    <p>紧性还有开覆盖形式：任意一族合起来盖住集合的开集，都能从原族选有限项仍盖住它。对闭盒可逐边二分证明：若不能有限覆盖，每层保留一个仍不能有限覆盖的闭子盒；盒的直径趋0，逐坐标闭区间套给公共点。某个原开集包含该点及一个小球，最终整个子盒落入此球，与不能有限覆盖矛盾。闭有界子集可装进闭盒，把其开补集加入原覆盖，再删去这一项，即得结论。这里的有限维条件不可省略。</p>
+  </section>
+
+  <section id="d29-03-1-s4">
+    <h3>四、偏导看坐标截面，方向导数看固定直线</h3>
+    <p>要比较改变不同输入的效果，先固定其他变量。设 p=(a,b) 是定义域内点。若有限极限 [f(a+h,b)−f(a,b)]/h 在 h→0 时存在，就称它为对 x 的偏导数，记 f<sub>x</sub>(a,b) 或 ∂f/∂x(a,b)。对 y 的偏导数固定 x=a 后定义。下标表示求导变量，不是相乘；∂ 是偏导记号，不是此处可独立约去的数。</p>
+    <p>例如 f(x,y)=x²y，固定 y 后就是常数 y 乘 x²，所以 f<sub>x</sub>=2xy；固定 x 后对 y 求导得 f<sub>y</sub>=x²。固定不等于设成0。应先在变量仍能变化时求导，再代入指定点；若先把点全部代入，只剩一个常数，原来的变化率已被抹去。</p>
+    <p>为了沿其他方向测量，给非零向量 v，先取单位向量 u=v/‖v‖。沿 p+tu 移动时，位移长度为 |t|。若有限极限 [f(p+tu)−f(p)]/t 在 t→0 时存在，称它为沿单位方向 u 的方向导数，记 D<sub>u</sub>f(p)。本章采用 t 从正、负两侧趋0的约定；若别处只用 t→0 的正侧，须先辨明约定再比较结论。</p>
+    <p>偏导正是 u=(1,0)、(0,1) 时的方向导数。所有固定方向都只各看一条直线；能否把这些变化率汇成同一个线性预测，还需要下一节的可微条件。</p>
+    <section class="lesson-example" id="d29-03-1-e2">
+      <h4>例题2：不预用梯度公式，直接算一个方向变化率</h4>
+      <p>设 f(x,y)=x²y，在 p=(1,2) 求两偏导及沿 v=(3,4) 的单位方向导数。</p>
+      <p>择法：题目要求每单位距离的变化率，先把方向单位化，再直接写沿线差商。</p>
+      <ol>
+        <li>固定 y=2，有 f(1+h,2)−f(1,2)=4h+2h²，除 h 取极限得到 f<sub>x</sub>(1,2)=4。固定 x=1，增量为 k，所以 f<sub>y</sub>(1,2)=1。</li>
+        <li>‖v‖=5，故 u=(3/5,4/5)。沿线输入为 (1+3t/5,2+4t/5)，直接展开得 f=2+(16/5)t+(42/25)t²+(36/125)t³。</li>
+        <li>减去 f(p)=2，除以 t，再令 t→0，得到 D<sub>u</sub>f(p)=16/5。正负 t 的余项都趋0，符合本章两侧定义。</li>
+      </ol>
+      <p>回检：若直接沿 p+t(3,4)，所得每参数单位变化率为16，因为每个参数单位移动5个长度单位。16/5 与16回答不同问题。以后可微成立时，才可用 4·(3/5)+1·(4/5) 快速复核。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-1-s5">
+    <h3>五、可微要求整片邻域共享一个线性主部</h3>
+    <p>线性预测的作用，是只用中心处固定的系数，预测任意小位移造成的变化。对 v=(h,k)，线性函数只能写成 L(v)=Ah+Bk，其中 A、B 与位移大小、方向无关。它把相加的位移送到相加的预测，把倍数位移送到相同倍数的预测；h²+k² 不满足这样的线性关系。</p>
+    <p>设 f 在 p 的某个开邻域有定义。若存在这样的 L，使 f(p+v)−f(p)=L(v)+E(v)，并且 |E(v)|/‖v‖→0，就称 f 在 p 可微，也称全可微。记 E(v)=o(‖v‖)，意思是余项除以正的位移长度后趋0，不是余项恒等于0。r² 是 o(r)，3r 不是；O(r) 则只表示余项绝对值至多为固定常数乘 r，不能代替小 o。</p>
+    <p>可微先给出两个必要结论。第一，|Ah+Bk|≤(|A|+|B|)r，而 E→0，所以增量趋0，f 在 p 连续。第二，沿 k=0 时，|E(h,0)/h|=|E(h,0)|/|h|→0，因此 A=f<sub>x</sub>(p)；沿 h=0 得 B=f<sub>y</sub>(p)。于是如果线性主部存在，它只能是 f<sub>x</sub>(p)h+f<sub>y</sub>(p)k，且唯一。</p>
+    <p>已经证明可微后，把这个线性函数记为全微分 df=f<sub>x</sub>dx+f<sub>y</sub>dy。这里 dx=h、dy=k 是输入位移的记号；实际变化 Δf 还等于 df 加余项。只因两偏导算得出来，形式上能写两项，并不等于已经证明全微分存在。</p>
+    <p>在 n 维，同样要求 f(p+v)−f(p)=A₁v₁+⋯+Aₙvₙ+o(‖v‖)，各系数由相应偏导唯一确定。输入维数的增加没有改变定义，改变的是要同时控制的位移更多。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件反例2：连续且所有方向导数存在，仍不可微</h4>
+      <p>令 g(0,0)=0，原点外令 g(x,y)=x²y/(x²+y²)。因 |g(x,y)|≤|y|≤r，它在原点连续。沿两坐标轴函数恒为0，所以 g<sub>x</sub>(0,0)=g<sub>y</sub>(0,0)=0，若可微，唯一候选主部只能为0。</p>
+      <p>任取单位向量 u=(a,b)，a²+b²=1。对 t≠0，g(ta,tb)=t a²b，所以每个方向导数都存在，且 D<sub>u</sub>g(0,0)=a²b。这个对方向的依赖不是同一个线性函数：两轴给0，沿 (1,1)/√2 却给 1/(2√2)。</p>
+      <p>用定义直接否定可微：沿 h=k&gt;0，g(h,h)=h/2，r=√2h，故 |g(h,h)−0|/r=1/(2√2)，不趋0。这个反例同时保有连续与所有方向导数，因此不能把失败归给不连续。它反驳的是由方向导数的存在推可微，不反驳可微推出所有方向导数存在。</p>
+    </aside>
+    <p>实际判题可分两步：先用偏导找到唯一候选 L，再检查统一余项。若某个方向已与 L 不符，可以立刻否定；若几个方向都符合，还必须回到全邻域的余项比值。</p>
+  </section>
+
+  <section id="d29-03-1-s6">
+    <h3>六、偏导连续为何是可微的充分条件</h3>
+    <p>可微的定义最根本，但逐次展开未必方便。一个常用充分条件是：f 在内点 p=(a,b) 的某个开邻域中具有两偏导，而且这两个偏导在 p 连续，则 f 在 p 可微。注意“附近存在”与“中心连续”是两项条件，不能改成只在中心有两个偏导。</p>
+    <p>证明仍把多元问题拆回合法的一元问题。先取完全留在定义域的小矩形。对充分小的 (h,k)，把总增量拆为两段：</p>
+    <p>f(a+h,b+k)−f(a,b)=[f(a+h,b+k)−f(a,b+k)]+[f(a,b+k)−f(a,b)]。</p>
+    <p>第一段固定 y=b+k，第二段固定 x=a。若 h、k 都非零，对两段分别用一元中值定理，增量等于 h f<sub>x</sub>(a+θh,b+k)+k f<sub>y</sub>(a,b+ηk)，其中 0&lt;θ,η&lt;1，两者不必相等。若某个位移为0，对应那段原本就是0，直接删去，不作除0运算。</p>
+    <p>减去候选 f<sub>x</sub>(p)h+f<sub>y</sub>(p)k，得到 E=h[f<sub>x</sub>(a+θh,b+k)−f<sub>x</sub>(p)]+k[f<sub>y</sub>(a,b+ηk)−f<sub>y</sub>(p)]。两个中间点距 p 均不超过 r。给 ε&gt;0，偏导在 p 连续，使 r 足够小时两个方括号的绝对值都小于 ε/3。</p>
+    <p>因 |h|≤r、|k|≤r，就有 |E|/r≤(|h|/r)(ε/3)+(|k|/r)(ε/3)≤2ε/3&lt;ε。门槛不随方向改变，因此得到可微。n 维按坐标走 n 段，再把每个偏导差压到 ε/(n+1)，证明相同的统一结论。</p>
+    <p>记号 C¹ 表示函数及其一阶偏导在所讨论的开集连续。多项式属于 C¹；分式在分母不为0的开集也属于 C¹。使用这个条件时，必须确认中心周围有一整片合法输入。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件反例3：偏导连续不是可微的必要条件</h4>
+      <p>令 w(x,y)=x²sin(1/x) 当 x≠0，令 w(0,y)=0。在原点，候选主部为0，且 |w(x,y)|/r≤x²/r≤r→0，所以 w 在原点可微。</p>
+      <p>对 x≠0，有 w<sub>x</sub>=2x sin(1/x)−cos(1/x)，而 w<sub>x</sub>(0,0)=0。取 xⱼ=1/(2πj)，则 w<sub>x</sub>(xⱼ,0)=−1；取另一些点又会产生不同趋势，故偏导在原点不连续。w<sub>y</sub> 恒为0。</p>
+      <p>这个例子不否定充分条件，只说明其逆命题不成立。偏导不连续时，定理不能使用，应回到余项定义，而不能据此直接判不可微。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-1-s7">
+    <h3>七、梯度、方向变化率与切平面来自同一微分</h3>
+    <p>把各偏导收成一个向量，记 ∇f(p)=(f<sub>x</sub>(p),f<sub>y</sub>(p))，称为梯度。∇ 是这一记号的组成部分。欧氏内积定义为 (A,B)·(h,k)=Ah+Bk，所以在可微条件下，线性主部就是 ∇f(p)·v。</p>
+    <p>设 u 为单位向量，把 v=tu 代入已经成立的可微式，得 f(p+tu)−f(p)=t∇f(p)·u+o(|t|)。除以 t 后，余项的绝对值仍趋0，于是 D<sub>u</sub>f(p)=∇f(p)·u。这是由可微推出的公式，不能拿它去替前节反例的所有方向导数强行指定数值。</p>
+    <p>内积不等式给 |∇f·u|≤‖∇f‖。若梯度非零，沿 u=∇f/‖∇f‖ 取得最大单位变化率 ‖∇f‖，反向取得最小值 −‖∇f‖。梯度为0时，所有单位方向的一阶变化率都是0，但函数未必局部不变，也未必有极值，例如 x²−y² 在原点沿两坐标方向一增一减。</p>
+    <p>当 f 在 (a,b) 可微时，平面 z=f(a,b)+f<sub>x</sub>(a,b)(x−a)+f<sub>y</sub>(a,b)(y−b) 称为图形的切平面。曲面与此平面的竖直高度误差除以水平位移长度后趋0，这是切平面的近似含义，不只是把两偏导排成一个方程。</p>
+    <section class="lesson-example" id="d29-03-1-e3">
+      <h4>例题3：从精确增量到梯度预测，再核误差</h4>
+      <p>设 f(x,y)=x²+xy+2y²。在 p=(1,1) 证明可微，求切平面、沿 (3,4) 的单位方向导数，并近似 f(1.01,0.98)。</p>
+      <p>择法：多项式可直接展开，既能找到一次项，也能看清它到底舍去了什么。</p>
+      <ol>
+        <li>点值 f(1,1)=4。代入 (1+h,1+k) 并按次数整理，得 Δf=3h+5k+h²+hk+2k²，所以候选主部为3h+5k。</li>
+        <li>由 |hk|≤(h²+k²)/2，余项 E 满足 |E|≤h²+|hk|+2k²≤(5/2)r²。于是 |E|/r≤5r/2→0，可微得到证明，∇f(p)=(3,5)。</li>
+        <li>切平面为 z−4=3(x−1)+5(y−1)。方向单位化为 (3/5,4/5)，故方向导数为9/5+20/5=29/5。最大单位方向导数是 √34，在 (3,5)/√34 方向取得。</li>
+        <li>这里 h=0.01、k=−0.02，一次预测为4+0.03−0.10=3.93。真实舍去项为0.0001−0.0002+0.0008=0.0007，故精确值为3.9307。</li>
+      </ol>
+      <p>回检：r²=0.0005，统一误差上界为 (5/2)·0.0005=0.00125，实际误差0.0007没有超界。估计值3.93不是精确等号；“位移很小”也不能代替计算所需精度。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-1-s8">
+    <h3>八、多个输出时，把微分排成 Jacobian 矩阵</h3>
+    <p>若每次输入同时产生 m 个输出，就写向量函数 F:D⊆Rⁿ→Rᵐ，分量为 F₁,…,Fₘ。其极限、连续仍用输入与输出各自的欧氏长度定义。例如 F(x,y)=(x²+y,xy) 一次返回两个数，不是一个数的两种写法。</p>
+    <p>F 在内点 p 可微，是指存在固定的 m 行 n 列矩阵 A，使 F(p+v)−F(p)=Av+E(v)，且 ‖E(v)‖/‖v‖→0。输入位移按列书写，乘完后有 m 个输出分量。与标量情形一样，沿各坐标轴代入可知 A 的第 i 行、第 j 列只能为 ∂Fᵢ/∂xⱼ(p)。该矩阵记 DF(p) 或 J<sub>F</sub>(p)，称导数矩阵或 Jacobian 矩阵。</p>
+    <p>各分量可微等价于向量函数可微。一个方向由 |Eᵢ|≤‖E‖ 得到；反方向把有限个 |Eᵢ|/‖v‖ 的门槛合并，再用 ‖E‖≤√m maxᵢ|Eᵢ|。因此“把偏导排出来”同样只给候选；要把它认作微分，仍须有可微条件或余项证明。</p>
+    <p>何时需要矩阵？一个标量输出时，df 的分量式或梯度内积已经够用；有多个输出，或多层映射的输入输出要接续时，矩阵能同时记录全部线性关系。对标量 f:Rⁿ→R，Df 是一行 n 列，而通常写成列的梯度是它的转置。只有 m=n 的方阵才有行列式；Jacobian 矩阵不是 Jacobian 行列式，不能对长方矩阵硬求行列式。</p>
+    <section class="lesson-example" id="d29-03-1-e4">
+      <h4>例题4：两个输出都变化，不等于导数矩阵可逆</h4>
+      <p>对 F(x,y)=(x²+y,xy)，在 p=(1,2) 求微分，并用精确增量说明其含义。</p>
+      <p>择法：先分输出求候选矩阵，再把两个余项合成输出向量的长度估计。</p>
+      <ol>
+        <li>第一输出的两偏导为2x、1，第二输出为y、x，所以 DF(1,2) 的两行依次为 (2,1)、(2,1)。它作用在位移列 (h,k) 上，得到 (2h+k,2h+k)。</li>
+        <li>F(1,2)=(3,2)，精确增量为 (2h+k+h²,2h+k+hk)。余项是 (h²,hk)，其长度≤h²+|hk|≤(3/2)r²，除 r 后趋0，故候选矩阵确是微分。</li>
+        <li>两行相同，矩阵的秩为1，行列式为0。在线性主部中，非零位移 (1,−2) 被送到 (0,0)，因此这个线性映射不可逆。</li>
+      </ol>
+      <p>回检：沿小位移 (h,k)=(t,−2t)，实际增量是 (t²,−2t²)，并非恒为0，只是一次项为0。矩阵的核描述一阶模型遗漏的方向，不能抹掉高阶项。一般映射即使某点导数奇异，也不能单凭这一点否定局部一一对应，例如 (x,y)↦(x³,y)。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-1-s9">
+    <h3>九、链式法则是两个线性模型的接续</h3>
+    <p>复合先计算内层，再把其输出交给外层。设 G:Rⁿ→Rᵏ 在 p 可微，F:Rᵏ→Rᵐ 在 G(p) 可微，且 p 附近的 G 值都在 F 的定义域内。复合写 F∘G，圆圈表示函数复合，不是普通乘号。</p>
+    <p>令 v 是小输入位移，w=G(p+v)−G(p)=DG(p)v+e(v)，其中 ‖e(v)‖/‖v‖→0。固定矩阵乘法有常数界 ‖DG(p)v‖≤C‖v‖：逐行用内积不等式，再把有限行平方相加即可。所以 ‖w‖≤(C+1)‖v‖ 对充分小 v 成立。</p>
+    <p>外层给 F(G(p)+w)−F(G(p))=DF(G(p))w+R(w)。代入上式，一次项是 DF(G(p))DG(p)v，余项是 DF(G(p))e(v)+R(w)。第一项除以 ‖v‖ 趋0；第二项在 w≠0 时用 ‖R(w)‖/‖w‖ 乘 ‖w‖/‖v‖ 控制，前因子趋0，后因子有界。w=0 时其余项就是0。由此真正证明了复合可微，而非只把符号拼接。</p>
+    <p>结论是 D(F∘G)(p)=DF(G(p))DG(p)。尺寸依次为 (m×k)(k×n)=m×n，顺序与先内后外的作用相符；右侧 DG 在 p 求值，左侧 DF 在实际中间点 G(p) 求值。</p>
+    <p>标量外层 z=f(u,v)，内层 u=u(t)、v=v(t) 时，公式变成 z′=f<sub>u</sub>u′+f<sub>v</sub>v′。若内层依赖 x、y，求 z<sub>x</sub> 时固定 y，得到 z<sub>x</sub>=f<sub>u</sub>u<sub>x</sub>+f<sub>v</sub>v<sub>x</sub>。外层须在相应中间点全可微，只知道有两个偏导不足以使用这个法则。</p>
+    <section class="lesson-example" id="d29-03-1-e5">
+      <h4>例题5：用尺寸、取值点与直接代入三重核对链式计算</h4>
+      <p>设 z=u²+uv，u=x+y²，v=xy。求 (x,y)=(1,1) 处的 z<sub>x</sub>、z<sub>y</sub>，再求沿路径 x=1+t、y=1−t 的参数变化率。</p>
+      <p>择法：内外层都是多项式，具有连续偏导，可微条件已满足。先保留中间变量，能减少展开，也能检查是否漏掉一条依赖。</p>
+      <ol>
+        <li>在 (1,1) 处，(u,v)=(2,1)。外层导数行是 (2u+v,u)，须在 (2,1) 取值得到 (5,2)，不是在 (1,1) 取值。</li>
+        <li>内层 Jacobian 两行为 (u<sub>x</sub>,u<sub>y</sub>)=(1,2)、(v<sub>x</sub>,v<sub>y</sub>)=(1,1)。一行两列乘两行两列，得到 (5,2)DG=(7,12)，故 z<sub>x</sub>=7、z<sub>y</sub>=12。</li>
+        <li>路径速度为 (1,−1)，故参数变化率是7·1+12·(−1)=−5。此处求的是每单位参数 t 的变化率，路径速率为 √2，并不是单位方向导数。</li>
+        <li>直接代入原式得 z=(x+y²)²+xy(x+y²)，展开为 x²+2xy²+y⁴+x²y+xy³。分别求偏导并代 (1,1)，同样得到7、12。再代路径，精确式是 z=6−5t+4t²−t³，常数与一次项都吻合。</li>
+      </ol>
+      <p>回检：结果应有两个输入偏导而非两个中间偏导。常见错误是漏掉 v 对 x 的依赖，或把外层导数的取值点仍写成原输入点。</p>
+    </section>
+    <p>条件为何不能弱化？前节反例 g 有两偏导且原点都为0。取 G(t)=(t,t)，内层可微，但 (g∘G)(t)=t/2，所以复合在0的导数为1/2。若只凭外层两偏导便套链式法则，将错误地得到0。失败的是外层没有全可微，不是矩阵乘法规则。</p>
+  </section>
+
+  <section id="d29-03-1-s10">
+    <h3>十、隐方程求导前，先确认能在局部解出函数</h3>
+    <p>方程 F(x,y)=0 先规定一条关系，并未承诺每个 x 只有一个 y。隐函数是指在指定点附近，这条关系能够唯一写成 y=φ(x)。例如 x²+y²=25 在整个圆上不能写成单值的 y(x)，但在 (3,4) 附近可以只取上半圆分支。这里的“局部”同时限制输入范围和所选输出范围。</p>
+    <p>一个足够条件是：F 在 (a,b) 的开邻域属于 C¹，F(a,b)=0，且 F<sub>y</sub>(a,b)≠0。于是存在 a 附近的开区间和 b 附近的一条带，使方程在带内唯一确定 C¹ 函数 y=φ(x)，并有 φ′(x)=−F<sub>x</sub>(x,φ(x))/F<sub>y</sub>(x,φ(x))。分母是对待解变量的偏导，两个偏导须在曲线上的同一个实际点取值。</p>
+    <h4>用一元工具说明存在、唯一与求导</h4>
+    <p>若中心 F<sub>y</sub>&lt;0，可把 F 换成 −F，所以只证 c=F<sub>y</sub>(a,b)&gt;0。由偏导连续，取足够小的矩形，使其中 F<sub>y</sub>≥c/2&gt;0。固定 x 后，一元中值定理说明 F(x,y) 随 y 严格递增，因此每条竖线在矩形中至多有一个根。</p>
+    <p>取矩形内 b−η、b+η 两个高度。在 x=a 的竖线上，中值定理和 F(a,b)=0 给 F(a,b−η)&lt;0&lt;F(a,b+η)。利用 F 对 x 的连续性，缩小 x 的范围后，两端符号对所有这些 x 保持不变。介值定理就在每条竖线上给出一个根；严格递增保证唯一，记为 φ(x)。</p>
+    <p>φ 也连续。固定一条竖线 x=x₀，其根为 y₀。任取足够小的 ε&gt;0，使 y₀±ε 仍在条带内；严格递增给两端一负一正。再由 F 连续，这组符号在 x₀ 附近保持，新的唯一根只能落在 (y₀−ε,y₀+ε) 内。这正是 φ 在 x₀ 连续的定义。</p>
+    <p>现在才证明可导，而不是先假定可导再微分。令 h≠0，k=φ(x₀+h)−φ(x₀)。把方程两次的差拆成横、竖两段，分别用中值定理，得 0=h F<sub>x</sub>(x₀+θh,y₀+k)+k F<sub>y</sub>(x₀,y₀+λk)，其中 0&lt;θ,λ&lt;1。k=0 时竖段为0，可把该项的系数取为 F<sub>y</sub>(x₀,y₀)，无需对零长度线段使用中值定理。</p>
+    <p>分母始终不为0，故 k/h=−F<sub>x</sub>(x₀+θh,y₀+k)/F<sub>y</sub>(x₀,y₀+λk)。由刚证的连续性，h→0 时 k→0；再用偏导连续，右侧趋于 −F<sub>x</sub>(x₀,y₀)/F<sub>y</sub>(x₀,y₀)，求导公式成立。这个商随 x 连续，又得到 φ 属于 C¹。</p>
+    <p>若有多个独立参数，例如 F(x,y,z)=0 而求 z=φ(x,y)，相同的单调性、介值与连续性论证仍适用，只把参数区间改成小邻域。固定另一个参数分别求导，得 φ<sub>x</sub>=−F<sub>x</sub>/F<sub>z</sub>、φ<sub>y</sub>=−F<sub>y</sub>/F<sub>z</sub>，前提是中心 F<sub>z</sub>≠0；右侧连续又保证 φ 可微。若同时解出多个未知量，分母将由相应方阵的可逆性取代，这一系统版本留待下一章。</p>
+    <section class="lesson-example" id="d29-03-1-e6">
+      <h4>例题6：圆上的求导公式为什么只能局部使用</h4>
+      <p>在圆 x²+y²=25 的点 (3,4) 附近求 y 关于 x 的导数与一次近似，并说明 (5,0) 处为何不能照抄。</p>
+      <p>择法：先把约束写成 F=0，检查待解变量的偏导，再求导，不能先默认整条曲线都是函数图形。</p>
+      <ol>
+        <li>取 F=x²+y²−25。它属于 C¹，F(3,4)=0，F<sub>y</sub>(3,4)=8≠0，所以附近存在唯一的上侧分支 y=φ(x)。</li>
+        <li>公式给 y′=−2x/(2y)=−x/y，在 (3,4) 处为 −3/4。因此 x=3+h 时，y=4−3h/4+o(|h|)。</li>
+        <li>直接代数核对：在 y&gt;0 的邻域有 y=√(25−x²)，一元求导得到 −x/√(25−x²)，在曲线上正是 −x/y。当 x=3.01 时，一次预测为3.9925，精确表达是 √15.9399，二者不可写成恒等。</li>
+        <li>在 (5,0) 有 F<sub>y</sub>=0。靠近5且小于5的 x 同时对应正、负两个很小的 y，大于5又没有实数 y，故不存在以5为内点的单值 y(x) 描述整个局部圆弧。反而 F<sub>x</sub>(5,0)=10≠0，可以在这里解成 x=√(25−y²)。</li>
+      </ol>
+      <p>回检：把 y′=−x/y 写到 y=0 处会直接除0。此处不是“把无穷大当导数”便完成题目，而是须换用能描述该曲线的局部自变量。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例4：待解变量偏导为0时，不能由公式作结论</h4>
+      <p>F(x,y)=y³−x³ 在原点满足 F<sub>y</sub>=0，但实数域中方程唯一给 y=x，仍是可微函数；形式商 −F<sub>x</sub>/F<sub>y</sub> 在原点是未定义的0/0，不能用它求斜率。</p>
+      <p>对照 F(x,y)=y³−x，同样有中心 F<sub>y</sub>=0，唯一根却是 y=∛x，其中 ∛x 是立方等于 x 的唯一实数。其原点差商为 |h|<sup>−2/3</sup>，无有限极限。因此 F<sub>y</sub>≠0 是保证局部 C¹ 解的充分条件，不是所有可微隐函数的必要条件；当它失败时，既不能直接宣布没有函数，也不能保证仍可微。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-1-s11">
+    <h3>十一、一次模型之外：二阶与高阶近似如何统一误差</h3>
+    <p>偏导本身还可继续求导。记 f<sub>xy</sub>=(f<sub>x</sub>)<sub>y</sub>，表示先对 x、再对 y 求导；f<sub>yx</sub> 则交换次序。C² 表示直到二阶的偏导都在所讨论的开邻域连续。在 C² 条件下混合偏导相等，但仅仅在一个点都存在，还不够交换次序。</p>
+    <p>关键证明考察小矩形四角差 Δ=f(a+h,b+k)−f(a+h,b)−f(a,b+k)+f(a,b)，其中 hk≠0。先把横向差作为 y 的函数，再对它用中值定理，Δ/k=f<sub>y</sub>(a+h,b+ηk)−f<sub>y</sub>(a,b+ηk)，再沿 x 用中值定理得 Δ/(hk)=f<sub>yx</sub>(a+θh,b+ηk)。交换横、竖操作，则同一比值等于另一近点的 f<sub>xy</sub>。当 h、k→0，连续性使两者分别趋于中心值，因此中心的混合偏导相等。</p>
+    <p>把二阶偏导排成 Hessian 矩阵 H，在二维其两行为 (f<sub>xx</sub>,f<sub>xy</sub>)、(f<sub>yx</sub>,f<sub>yy</sub>)。在 C² 条件下它对称。v 按列写，vᵀ 是转置行，于是 vᵀH(p)v 是一个数。二维等于 f<sub>xx</sub>h²+2f<sub>xy</sub>hk+f<sub>yy</sub>k²，不要漏掉混合项前的2。</p>
+    <p>设 f 在 p 的球邻域为 C²，位移 v 足够小。令 q(t)=f(p+tv)，0≤t≤1，整段都留在此邻域。链式法则给 q′(0)=Df(p)v，q″(t)=vᵀH(p+tv)v。对一元函数分部积分有 ∫₀¹(1−t)q″(t)dt=q(1)−q(0)−q′(0)，因此</p>
+    <p>f(p+v)=f(p)+Df(p)v+∫₀¹(1−t)vᵀH(p+tv)v dt。</p>
+    <p>把 H(p) 从积分中分离出来，常量部分的积分为 (1/2)vᵀH(p)v。为控制其余部分，令 ω(r) 是距 p 不超过 r 时所有 Hessian 系数与中心系数之差的绝对值上界。有限个二阶偏导在 p 连续，使 ω(r)→0。在 n 维，二次型差的绝对值≤ω(r)(|v₁|+⋯+|vₙ|)²≤nω(r)r²，积分后至多为 nω(r)r²/2。故统一得到</p>
+    <p>f(p+v)=f(p)+Df(p)v+(1/2)vᵀH(p)v+o(‖v‖²)。</p>
+    <p>这里不是对每条直线各留一个不相干的误差门槛。正是系数在中心连续，才使同一个 ω(r) 同时控制全部小位移。Hessian 正定是指对每个 v≠0 都有 vᵀHv&gt;0；它只描述二次项，讨论中心极小还须先检查一次项是否消失。</p>
+    <h4>理论延伸：任意阶展开中的组合系数</h4>
+    <p>用 α=(α₁,…,αₙ) 记录每个坐标分别求导几次，称为多重指标，各 αᵢ 是非负整数。定义 |α|=α₁+⋯+αₙ 为总阶，α!=α₁!⋯αₙ!，v<sup>α</sup>=v₁<sup>α₁</sup>⋯vₙ<sup>αₙ</sup>，D<sup>α</sup>f 是相应的混合偏导；0!=1，零阶项为 f 本身。这里 |α| 是总次数，不是长度。例如二维 α=(2,1) 的总阶为3、α!=2、v<sup>α</sup>=h²k。</p>
+    <p>C<sup>m</sup> 表示直到 m 阶的偏导连续。设 f 为 C<sup>m+1</sup>，仍取 q(t)=f(p+tv)。每求一次导都要选择一个坐标并乘该坐标的位移；总共求 j 次导时，同一 α 的次序有 j!/α! 种。对较低阶偏导反复应用二阶混合偏导结论，才可把这些次序合并为同一项。例如两次 x 一次 y，有 xxy、xyx、yxx 三种，合并系数是3而不是1。因此 q<sup>(j)</sup>(t)=∑<sub>|α|=j</sub>(j!/α!)D<sup>α</sup>f(p+tv)v<sup>α</sup>，括号上标 (j) 表示第 j 阶导数。</p>
+    <p>代入一元 Taylor 公式便得 f(p+v)=∑<sub>|α|≤m</sub>D<sup>α</sup>f(p)v<sup>α</sup>/α!+R。Lagrange 余项为 R=∑<sub>|α|=m+1</sub>D<sup>α</sup>f(p+θv)v<sup>α</sup>/α!，某个 0&lt;θ&lt;1 来自同一个 q 的余项。若所有相应阶偏导的绝对值≤M，则由多项式展开有 |R|≤M(∑|vᵢ|)<sup>m+1</sup>/(m+1)!≤M n<sup>(m+1)/2</sup>‖v‖<sup>m+1</sup>/(m+1)!，从而得到不依赖方向的误差界。</p>
+    <p>若只假设 C<sup>m</sup>，仍有 m 阶 Peano 余项 o(‖v‖<sup>m</sup>)。对 q 使用 m−1 阶积分余项，将每个 m 阶偏导写成中心值加差值；把所有差值统一界为 ω(r)→0，积分核的积分为1/m!，故差余项≤ω(r)(∑|vᵢ|)<sup>m</sup>/m!。除以 r<sup>m</sup> 后仍趋0。这一步补上了由逐线展开到多元统一余项的保证。</p>
+    <section class="lesson-example" id="d29-03-1-e7">
+      <h4>例题7：先合成一个线性变量，再作三阶近似</h4>
+      <p>求 f(x,y)=e<sup>x+2y</sup> 在原点的三阶式，并在 |h|+2|k|≤1 时给统一误差界。</p>
+      <p>择法：指数只通过一个线性组合接收输入，先令 w=h+2k，比逐个求三阶混合偏导更短，也不损失误差控制。</p>
+      <ol>
+        <li>一元公式给 e<sup>w</sup>=1+w+w²/2+w³/6+R，且 R=e<sup>θw</sup>w⁴/24，其中 0&lt;θ&lt;1。</li>
+        <li>展开可得一次项 h+2k，二次项 h²/2+2hk+2k²，三次项 h³/6+h²k+2hk²+4k³/3。混合项来自二项式系数，不能都乘1/6后漏算重复次序。</li>
+        <li>条件给 |w|≤|h|+2|k|≤1，所以 e<sup>θw</sup>≤e，因而 |R|≤e(|h|+2|k|)⁴/24。再由 |h|+2|k|≤√5r，可写成 |R|≤25e r⁴/24。</li>
+        <li>取 h=k=0.01，w=0.03，三阶预测为1+0.03+0.00045+0.0000045=1.0304545；误差不超过 e·0.03⁴/24。</li>
+      </ol>
+      <p>回检：把展开的各项重新合并，应回到 w+w²/2+w³/6。三次混合系数的核对可防止漏项；统一误差界才说明这不是仅对某条固定方向有效的近似。</p>
+    </section>
+  </section>
+
+  <section class="lesson-exercises" id="d29-03-1-q">
+    <h3>独立练习</h3>
+    <p>以下为自拟题。先独立写出条件、择法与计算，再展开解答。不能只凭题目长得像例题就调用结论。</p>
+    <ol>
+      <li>
+        <p>设 A(0,0)=0，原点外 A(x,y)=x²y²/(x²+y⁴)。证明 A 在原点连续且可微，求其全微分。说明为何分母含 y⁴ 不妨碍你的估计。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>先检查分母：x²+y⁴ 只在原点等于0，所以分段定义合法。分子非负，且 x²/(x²+y⁴)≤1，故 0≤A(x,y)≤y²≤r²。这个不等式不需要分母与 r² 同阶，避开了错误地把分母直接换成 r²。</p>
+          <p>给 ε&gt;0，取 δ=√ε，0&lt;r&lt;δ 时 |A−0|≤r²&lt;ε，故连续。沿两轴 A=0，两偏导都为0，候选线性主部是0。再用同一估计得到 |A−0|/r≤r→0，所以可微，dA=0。</p>
+          <p>dA=0 只表示原点的一次变化项为0，并非 A 在附近恒为0。例如 x=y≠0 时 A=y²/(1+y²)&gt;0。能否从分式中找出统一上界，比检查若干路径更重要。</p>
+        </details>
+      </li>
+      <li>
+        <p>令 B(x,y)=|xy|。证明它在原点可微，但任意原点邻域中都有不存在某个偏导的点。这与“偏导连续足以保证可微”是否矛盾？</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>择法：原点用余项定义；其他点直接看绝对值的一元截面。由 |xy|≤r²/2，且 B 在两轴上为0，候选主部为0，并有 |B|/r≤r/2→0。因此原点可微，dB=0。对任意单位 u=(a,b)，沿线 B(ta,tb)=t²|ab|，差商趋0，也与已经证明的微分一致。</p>
+          <p>任意小邻域都含有 (0,b)，其中 b≠0。在这个点固定 y=b，对 x 的差商为 |hb|/h=|b||h|/h，正侧极限为 |b|，负侧为 −|b|，所以 B<sub>x</sub>(0,b) 不存在。</p>
+          <p>充分条件需要在一个完整邻域内偏导存在，B 不满足它，却仍可在中心可微。这不矛盾：充分条件给一条可靠的证明途径，不声称所有可微函数必须走这条途径。错误做法是由无法使用定理反推结论为假。</p>
+        </details>
+      </li>
+      <li>
+        <p>令 G(s,t)=(s²+t,st)，f(u,v)=u²+3v，Z=f∘G。用矩阵链式法则求 DZ(1,2)，再求此点沿 (1,2) 的单位方向导数，并直接代入复核。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>内外层都是多项式，均可微。中间点 G(1,2)=(3,2)，因此 Df(3,2)=(6,3)。DG(1,2) 的两行是 (2,1)、(2,1)。一行两列乘两行两列，得 DZ(1,2)=(18,9)。</p>
+          <p>方向 (1,2) 的长度为 √5，单位方向为 (1,2)/√5。由可微后的梯度公式，单位方向导数为 (18+18)/√5=36/√5，不是36。</p>
+          <p>直接代入 Z=(s²+t)²+3st，得 Z<sub>s</sub>=4s(s²+t)+3t，代点为18；Z<sub>t</sub>=2(s²+t)+3s，代点为9。两种方法一致。若误把外层导数在 (1,2) 取值，会从第一步起用错中心。</p>
+        </details>
+      </li>
+      <li>
+        <p>方程 x²+yz+e<sup>z</sup>−2=0 经过点 (1,0,0)。判断能否在该点附近解成 z=φ(x,y)，并写出 φ 在 (1,0) 的全微分及一次近似。不得先假设 φ 可微。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>先令 F(x,y,z)=x²+yz+e<sup>z</sup>−2。F 属于 C¹，F(1,0,0)=1+0+1−2=0，对待解变量的偏导 F<sub>z</sub>=y+e<sup>z</sup>，在该点为1≠0。所以本章的单个待解变量结论给出局部唯一的 C¹ 函数，而非先默认其存在。</p>
+          <p>F<sub>x</sub>=2x，F<sub>y</sub>=z。因此 φ<sub>x</sub>=−2x/(y+e<sup>z</sup>)，φ<sub>y</sub>=−z/(y+e<sup>z</sup>)，右侧须在 z=φ(x,y) 处取值。中心得到 φ<sub>x</sub>(1,0)=−2、φ<sub>y</sub>(1,0)=0，所以 dφ=−2dx。</p>
+          <p>写 x=1+h、y=k，有 φ(1+h,k)=−2h+o(√(h²+k²))。这里是局部近似，不表示 z=−2(x−1) 精确满足原方程，也没有证明任意远处都存在唯一根。将线性预测代入，常数项与全部一次项确实抵消，可作符号回检。</p>
+        </details>
+      </li>
+      <li>
+        <p>令 C(0,0)=0，原点外 C(x,y)=xy(x²−y²)/(x²+y²)。按本章下标约定分别求 C<sub>xy</sub>(0,0)、C<sub>yx</sub>(0,0)，说明“两个混合偏导在一点存在”是否足够交换次序。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>择法：只求原点的混合偏导，不必把一般点的二阶分式全部展开。先求坐标轴上相应的一阶偏导函数，再对该轴变量求导。</p>
+          <p>固定 y≠0，C(h,y)/h=y(h²−y²)/(h²+y²)→−y，所以 C<sub>x</sub>(0,y)=−y；y=0 时偏导为0，同一个公式仍成立。因此 C<sub>xy</sub>(0,0)=lim<sub>k→0</sub>[−k−0]/k=−1。</p>
+          <p>固定 x≠0，C(x,k)/k=x(x²−k²)/(x²+k²)→x，所以 C<sub>y</sub>(x,0)=x；x=0 时也是0。因此 C<sub>yx</sub>(0,0)=lim<sub>h→0</sub>[h−0]/h=1。</p>
+          <p>两个值都存在却不同，所以一点存在不足以交换次序。又因 |C|≤|xy|≤r²/2，C 在原点甚至可微且微分为0；一阶可微同样不能代替二阶连续条件。若有人调用 C² 的混合偏导定理，就必须检查其邻域连续假设，本函数不可能满足它。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <section id="d29-03-1-s12">
+    <h3>十二、把条件与所求结论逐项配对</h3>
+    <ul>
+      <li>证明极限存在：先检查聚点与合法定义域，再找对全部小位移共同有效的估计；路径与累次极限主要用于辨析或反证。</li>
+      <li>证明可微：两偏导只确定候选系数，仍需余项除长度趋0，或满足已证的偏导连续充分条件。所有方向导数存在，甚至再加连续，都不能替代这一步。</li>
+      <li>使用梯度与链式法则：先核全可微、方向单位化、内外层实际取值点与矩阵尺寸。df 是一次预测，不是实际增量的无误差等式。</li>
+      <li>使用隐方程求导：先有方程经过该点、邻域 C¹ 及待解变量偏导非零，才能由本章定理取得局部函数并求导；条件失败时回查具体方程，不以形式除法代替存在性判断。</li>
+      <li>使用高阶近似：确认所需阶数的邻域光滑性，保留组合系数，并说明余项是否对全部方向统一。二次项讨论极值前，还要检查一次项。</li>
+    </ul>
+    <p>本章把局部变化落实为线性映射 Df 或 DF，并说明剩余误差为何受控。下一章进一步问：当线性映射可逆时，怎样控制非线性误差，从而保证局部恢复输入或解出一组未知量？本章单个隐变量的一元证明提供起点，下一章的压缩迭代将处理系统；随后再把梯度、Hessian 用于无约束和约束极值。</p>
+  </section>
+<figure class="math-lab" id="lab-book-03-ch1" data-model="continuity" aria-labelledby="lab-title-book-03-ch1"><figcaption id="lab-title-book-03-ch1"><strong>多元极限与路径</strong>：改变点值，比较指定路径上的靠近行为与点值。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="多元极限与路径静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 80 245 L 300 70 L 480 245" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">多元极限与路径</text></svg><div class="plot27" data-model="continuity" aria-label="多元极限与路径互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：有限路径不能证明多元极限存在或不存在。</p></figure></section><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch1" data-title="第1章 多条路径、全微分与高阶近似"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l6" data-searchable="">第1章 多条路径、全微分与高阶近似</h2><div class="reading-actions20"><a href="book-03-ch1.html#math20-03-1">本章动手练习</a><a href="book-03-ch1.html#example20-03-36">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch1-prerequisite24"><h3 id="book-03-ch1-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch1-prerequisite24-p1">本章从上册的一元微积分和中册的线性工具接续。上册第1章用“先给输出误差，再选输入距离”定义极限；第4章把可导改写为“实际增量＝固定的一次项＋除以输入增量后趋于0的余项”；第5章用中值定理控制整段变化，用Taylor公式及余项控制高阶近似。本章把一个实数输入改成一个位置，把左右靠近改成从平面各方向靠近，仍以同一份误差保证为准。</p><!--V27:BEGIN point-book-03-ch1-point-6-->
 <section class="visual26" id="v26-book-03-ch1-point-6" data-kind="concept" aria-labelledby="v26-title-book-03-ch1-point-6"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch1-point-6">Hessian与Taylor近似</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch1-point-6">Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="Hessian与Taylor近似"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>f=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch1","kind":"concept","after":"book-03-ch1-prerequisite24-p1","title":"Hessian与Taylor近似","intro":"Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"Hessian与Taylor近似\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003eHessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003ef=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"f=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。","nodes":[{"label":"概念","note":"Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。"},{"label":"例子","note":"f=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。"},{"label":"条件","note":"二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"f=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。","nodes":[{"label":"概念","note":"Hessian记录一阶系数怎样变化。二阶Taylor式含一次项与二次型；余项控制决定有限展开能否延伸为更高阶结论。"},{"label":"例子","note":"f=x²+xy+y²在0处精确等于二次型x²+xy+y²，Hessian为[[2,1],[1,2]]。"},{"label":"条件","note":"判断时先核对：二阶展开通常要求二阶可微；仅有二阶偏导不能省略余项条件。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>
 <!--V27:END point-book-03-ch1-point-6--><p id="book-03-ch1-prerequisite24-p2">中册第9章已经说明：线性函数把一个向量变成一个数，双线性形式则对两个输入分别线性。该章的例子φ(x,y)＝2x−y满足φ(1,2)＝0、φ(2,1)＝3；本章将用这样的线性测量预测一次小位移造成的输出变化。同章还证明两个输入一起换基时，配对矩阵变为PᵀAP；这解释本章二次近似为何写成“位移的行、二阶系数矩阵、位移的列”相乘。中册也以新坐标(1,1)对应原向量(3,1)算出长度平方10，提醒我们长度取决于内积。本章统一采用通常直角坐标及欧几里得长度，不拿辛配对衡量距离。</p><p id="book-03-ch1-recap25-3">先复算上册的一元模型：在1处给x²增加h，实际增量为2h＋h²；余项h²除以非零h得到h，趋于0。现在若温度有两个位置输入，我们要寻找对所有小位移共同有效的一次预测，继而研究多个输出和二次近似。专升本主线先掌握定义域、距离与邻域、多元极限和连续、偏导与全微分的区别、方向导数、链式法则及二阶Taylor式。有限维紧性的证明和任意阶多重指标展开保留大学层级，可在主线熟练后回读；中册Jordan链、辛基与维特延拓的全部证明不是本章起步条件。</p><!--V27:BEGIN point-book-03-ch1-point-1-->
 <section class="visual26" id="v26-book-03-ch1-point-1" data-kind="concept" aria-labelledby="v26-title-book-03-ch1-point-1"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch1-point-1">多元极限与邻域</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch1-point-1">点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="多元极限与邻域"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>有限条路径取值相同不能证明极限；反例路径足以否定。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>有限条路径取值相同不能证明极限；反例路径足以否定。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch1","kind":"concept","after":"book-03-ch1-recap25-3","title":"多元极限与邻域","intro":"点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"有限条路径取值相同不能证明极限；反例路径足以否定。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"多元极限与邻域\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003e检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e有限条路径取值相同不能证明极限；反例路径足以否定。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"有限条路径取值相同不能证明极限；反例路径足以否定。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。","nodes":[{"label":"概念","note":"点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。"},{"label":"例子","note":"检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。"},{"label":"条件","note":"有限条路径取值相同不能证明极限；反例路径足以否定。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。","nodes":[{"label":"概念","note":"点(a,b)的邻域由距离√((x−a)²+(y−b)²)小于δ定义。极限要求每个足够近的点都满足误差，不只沿几条路。"},{"label":"例子","note":"检验xy除以(x²+y²)：沿y=0得0，沿y=x得1除以2，故原点极限不存在。"},{"label":"条件","note":"判断时先核对：有限条路径取值相同不能证明极限；反例路径足以否定。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>

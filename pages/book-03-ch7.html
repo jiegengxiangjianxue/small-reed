@@ -1,6 +1,380 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第7章 幂级数、端点与傅里叶表示 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-03-ch7" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a aria-current="page" href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch7" data-title="第7章 幂级数、端点与傅里叶表示"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l443" data-searchable="">第7章 幂级数、端点与傅里叶表示</h2><div class="reading-actions20"><a href="book-03-ch7.html#math20-03-7">本章动手练习</a><a href="book-03-ch7.html#example20-03-471">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch7-prerequisite24"><h3 id="book-03-ch7-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch7-prerequisite24-p1">上一章把函数项级数的收敛归结为部分和函数的极限，并用一致误差区分逐点收敛和一致收敛。一致收敛要求同一个项数门槛控制整个指定集合；M判别法则用一个与位置无关的收敛数项级数控制所有尾部。这是本章研究一整段展开式的基础，不能只检验几个代入点。</p><p id="book-03-ch7-prerequisite24-p2">短算一次：在|x|≤1/2上，几何级数Σ_{n=0}^∞x^n取到N次幂后的尾部绝对值不超过Σ_{n=N+1}^∞(1/2)^n=2^(−N)。所以整段可以共用误差界。上一章还证明，在有限闭区间上，可积函数列一致收敛时，积分误差至多为区间长度乘一致误差；连续函数的一致极限仍连续。这些结论将让本章在远离收敛边界的闭区间上逐项积分，并讨论和函数的连续性。</p><p id="book-03-ch7-recap25-3">求导的条件更强：上一章要求导数列一致收敛，再加原函数列在一点收敛。例如sin(nx)/n虽以1/n的一致误差趋0，导数在0却恒为1；不能据原式一致就交换求导。本章将为幂级数的导数建立共同上界，分别求半径与端点，再用余项检验泰勒级数是否真正等于函数；傅里叶表示则先由有限正交投影求系数，再证明点值收敛。专升本主线先掌握这些实函数方法，复指数、复系数和矩阵级数保留为选读延伸，不作为实展开的先修条件。</p><!--V27:BEGIN point-book-03-ch7-point-1-->
+<body class="site" data-page-id="book-03-ch7" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a aria-current="page" href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-03-7" data-chapter="book-03-ch7" aria-labelledby="d29-03-7-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-03-7-title">幂级数、端点与傅里叶表示：从可控尾部到函数展开</h2>
+    <p>本章回答两个不同的问题：怎样把函数写成中心附近的无穷多项式，怎样把一个周期的函数写成不同频率的叠加？前者的关键是收敛半径、端点和 Taylor 余项，后者的关键是正交投影、归一化与收敛定理。写出系数只是起点，不能代替证明级数表示原函数。</p>
+    <p>专升本学习主线是实幂级数的收敛域与求和、基本展开、实 Fourier 系数及点值判断。Parseval 的平方平均证明、广义二项式的完整端点分类以及复指数、矩阵指数为理论深化；它们保留在本章，但不作为开始学习实展开的先修条件。</p>
+  </header>
+
+  <section id="d29-03-7-s1">
+    <h3>一、先修桥梁：固定一点的收敛与控制整段的误差</h3>
+    <p>第5章把数项级数的收敛定义为部分和有极限，并给出根值、比值、交错及比较判别。第6章研究函数列：逐点收敛允许项数门槛随位置变化，一致收敛要求整个指定集合共用同一个门槛。本章会反复使用第6章的三个结论：连续函数的一致极限连续；有限闭区间上一致收敛可以交换积分与极限；交换求导则需要导数列一致收敛，并补原函数列在一点收敛。</p>
+    <p>记 S<sub>N</sub>(x) 为第 N 个部分和。S<sub>N</sub> 在集合 E 上逐点趋于 S，意思是每个固定 x∈E 都有 S<sub>N</sub>(x)→S(x)。一致趋于 S 则要求：任给 ε&gt;0，存在只依赖 ε 的 N<sub>0</sub>，使 N≥N<sub>0</sub> 时对所有 x∈E 都有 |S<sub>N</sub>(x)−S(x)|&lt;ε。等价地，sup<sub>x∈E</sub>|S<sub>N</sub>(x)−S(x)|→0。sup 是上确界，不要求误差在某点取得最大值。</p>
+    <p>例如几何级数的有限恒等式给出，|x|&lt;1 时，1/(1−x)−Σ<sub>n=0</sub><sup>N</sup>x<sup>n</sup>=x<sup>N+1</sup>/(1−x)。若固定 0&lt;r&lt;1，在 |x|≤r 上，误差不超过 r<sup>N+1</sup>/(1−r)，所以一致收敛。若改在整个 (−1,1) 上，这个误差对每个 N 都在 x↑1 时无界，因此不一致收敛。两处都是逐点收敛，区别在于有没有共同误差界。</p>
+    <p>一般幂级数写作 Σ<sub>n=0</sub><sup>∞</sup>c<sub>n</sub>(x−a)<sup>n</sup>。实数 a 是固定的展开中心，c<sub>n</sub> 是固定的实系数，x 是变量，n 是非负整数。其部分和是有限多项式；在部分和有极限的点，极限记为和函数 S(x)。所有这样的实数 x 组成实收敛域。这里约定第0次幂为常数1，因此 x=a 时和总是 c<sub>0</sub>。例子 Σ(x−2)<sup>n</sup> 的中心是2，不是0。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：一致收敛仍不能直接交换求导</h4>
+      <p>取 f<sub>n</sub>(x)=sin(nx)/n，定义域为整个实轴。因 |f<sub>n</sub>(x)|≤1/n，它一致趋于0；但 f<sub>n</sub>′(0)=1，而极限函数的导数是0。这个反例反驳“原函数列一致收敛就能逐项求导”，不反驳第6章带有导数列一致收敛条件的定理。幂级数的求导合法性也必须另证。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-7-s2">
+    <h3>二、Abel 内部定理与 Cauchy–Hadamard 半径公式</h3>
+    <h4>从一个收敛点取得内部共同上界</h4>
+    <p>设级数在某个 x<sub>0</sub>≠a 处收敛，记 ρ=|x<sub>0</sub>−a|&gt;0。收敛级数的通项趋于0，故存在 C&gt;0，对所有 n 都有 |c<sub>n</sub>|ρ<sup>n</sup>≤C。任取 0≤r&lt;ρ，当 |x−a|≤r 时，</p>
+    <p>|c<sub>n</sub>(x−a)<sup>n</sup>|≤C(r/ρ)<sup>n</sup>。</p>
+    <p>右侧是与 x 无关的可求和几何控制。因此 Σ|c<sub>n</sub>(x−a)<sup>n</sup>| 在该闭区间上一致收敛，原级数也绝对且一致收敛。这就是 Abel 内部定理的核心。若级数在 x<sub>1</sub> 发散，那么任何距离中心比 |x<sub>1</sub>−a| 更大的点都不能收敛，否则刚证的结论会迫使 x<sub>1</sub> 收敛。</p>
+    <p>把收敛点到中心的距离取上确界，得到收敛半径 R，允许 R=0 或 R=∞。由上面的内部控制，|x−a|&lt;R 时绝对收敛，|x−a|&gt;R 时发散；任意 0≤r&lt;R 上的闭区间 [a−r,a+r] 都一致收敛。这称<strong>内闭一致收敛</strong>，也可以说在每个内部紧区间上一致收敛，并不等于整个开区间上一致收敛。</p>
+    <p>0&lt;R&lt;∞ 时，只剩 a−R、a+R 两点未定，必须分别代回原级数。R=0 时只有中心收敛；R=∞ 时所有实数都收敛，不存在有限端点。收敛域可能是开区间、闭区间或只含一端的半开区间，所以“半径关于中心对称”不表示“实收敛域必关于中心对称”。</p>
+    <h4>上极限为什么能处理零系数</h4>
+    <p>对非负数列 d<sub>n</sub>，上极限 limsup d<sub>n</sub> 定义为 lim<sub>N→∞</sub>sup<sub>n≥N</sub>d<sub>n</sub>，允许值为∞。尾部上确界随 N 不增，因此这个广义极限存在。它不是只挑有利的有限几项，而是记录任意靠后仍可能出现的最高水平。例如 d<sub>2k</sub>=1、d<sub>2k+1</sub>=0 时，极限不存在，但上极限为1。</p>
+    <p><strong>Cauchy–Hadamard 公式：</strong>令 L=limsup<sub>n→∞</sub>|c<sub>n</sub>|<sup>1/n</sup>，其中 n≥1，零系数的 n 次根取0。则 R=1/L；约定 L=0 时 R=∞，L=∞ 时 R=0。</p>
+    <p>证明先取 x≠a。若 L|x−a|&lt;1，选 q 满足 L|x−a|&lt;q&lt;1，则充分大 n 有 |c<sub>n</sub>(x−a)<sup>n</sup>|≤q<sup>n</sup>，故绝对收敛。若 L|x−a|&gt;1，选 1&lt;q&lt;L|x−a|，便有无穷多个 n 使该通项的 n 次根大于 q，通项连趋0都不能成立。L=0 时第一段对每个有限距离适用；L=∞ 时第二段对每个非零距离适用。中心另算，不能写没有意义的 0·∞。边界 L|x−a|=1 时，两段均不判。</p>
+    <p>若系数最终非零，且 q=lim|c<sub>n+1</sub>/c<sub>n</sub>| 存在，比值判别也给 R=1/q，含 q=0、∞ 的相应约定。缺项时不能强行用这个比。例如 Σ<sub>k=0</sub><sup>∞</sup>x<sup>2k</sup> 的奇数次系数为0，偶数次为1，根的上极限仍为1，故 R=1。若写成 Σx<sup>k²</sup>/2<sup>k</sup>，非零项对应的次数是 k²，必须取 (2<sup>−k</sup>)<sup>1/k²</sup>→1，而不是取 k 次根后误报 R=2。</p>
+    <p>两个极端例子也可直接核对。Σn!(x−a)<sup>n</sup> 在 x≠a 时，相邻通项绝对值比为 (n+1)|x−a|→∞，故 R=0。Σ(x−a)<sup>n</sup>/n! 的比为 |x−a|/(n+1)→0，故 R=∞。有限多项式尾部系数全为0，也应归为 R=∞。</p>
+    <section class="lesson-example" id="d29-03-7-e1">
+      <h4>例题1：半径相同，端点为什么可以不同</h4>
+      <p>求 Σ<sub>n=1</sub><sup>∞</sup>(x−2)<sup>n</sup>/(n3<sup>n</sup>) 的收敛域，并与分母换成 n²3<sup>n</sup>、3<sup>n</sup> 的情形比较。</p>
+      <p>择法：相邻系数非零，比值容易算；比值只解决内部和外部，端点需回到数项级数。</p>
+      <ol>
+        <li>原系数的相邻绝对比为 n/[3(n+1)]→1/3，故 R=3，中心为2，内部是 −1&lt;x&lt;5。</li>
+        <li>x=5 时成为 Σ1/n，由调和级数发散；x=−1 时成为 Σ(−1)<sup>n</sup>/n，交错收敛但不绝对收敛。因此原收敛域为 [−1,5)。</li>
+        <li>分母换成 n²3<sup>n</sup> 后，半径仍为3，两个端点的绝对值级数都是 Σ1/n²，故收敛域为 [−1,5]。</li>
+        <li>分母只留3<sup>n</sup> 时，端点通项分别是1和 (−1)<sup>n</sup>，均不趋0，故收敛域为 (−1,5)。</li>
+      </ol>
+      <p>回检：三个内部相同，端点类型却不同。把 R=3 直接翻译成闭区间，会漏掉判题中最关键的一步。第一种情形也给出了收敛域不对称的具体反例。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-7-s3">
+    <h3>三、逐项求导、积分与代数运算：为什么要留缓冲层</h3>
+    <p>设 R&gt;0，S(x)=Σc<sub>n</sub>(x−a)<sup>n</sup>。固定 0&lt;r&lt;ρ&lt;R。在半径 ρ 的内部点，通项有界，故 |c<sub>n</sub>|ρ<sup>n</sup>≤C。在 |x−a|≤r 上，导数项满足</p>
+    <p>|nc<sub>n</sub>(x−a)<sup>n−1</sup>|≤(C/ρ)n(r/ρ)<sup>n−1</sup>。</p>
+    <p>因为 Σnq<sup>n−1</sup> 在 0≤q&lt;1 时收敛，导数级数在这段上一致收敛。原部分和在 a 处恒等于 c<sub>0</sub>，于是第6章的求导定理适用。任一内部点都能放进这样的闭区间，得到</p>
+    <p>S′(x)=Σ<sub>n=1</sub><sup>∞</sup>nc<sub>n</sub>(x−a)<sup>n−1</sup>，|x−a|&lt;R。</p>
+    <p>求 k 阶导数后多出的 n(n−1)…(n−k+1) 只是关于 n 的固定次多项式；它乘 q<sup>n−k</sup> 仍可求和，故可反复求导。这里 k 固定，不能把“任意固定 k”误作对所有 k 共用一个误差界。</p>
+    <p>积分只需原级数的一致收敛。固定内部 x，在连接 a 与 x 的有限闭区间上，把尾部最大绝对值乘区间长度即可控制积分误差，因而</p>
+    <p>∫<sub>a</sub><sup>x</sup>S(t)dt=Σ<sub>n=0</sub><sup>∞</sup>c<sub>n</sub>(x−a)<sup>n+1</sup>/(n+1)。</p>
+    <p>两种新级数的半径都仍是 R。一个避免指数错位的证明是：若将求导级数乘 x−a，得到 Σnc<sub>n</sub>(x−a)<sup>n</sup>，其系数根的上极限不变，因为 n<sup>1/n</sup>→1；乘 x−a 不改变除中心外的任何收敛点。积分级数除去一个 x−a 后，系数为 c<sub>n</sub>/(n+1)，同样因 (n+1)<sup>1/n</sup>→1 而半径不变。中心都另行收敛。这也涵盖 R=0、∞；只有 R&gt;0 时才有非空内部可谈和函数求导。</p>
+    <p><strong>半径不变，不是端点不变。</strong>Σx<sup>n</sup>/n² 在 ±1 都绝对收敛；求导得 Σx<sup>n−1</sup>/n，在 x=−1 条件收敛、x=1 发散；再求导后的端点通项不趋0。反向积分可能增加收敛端点。每做一次运算，都应保留内部等式，把端点另列一行。</p>
+    <h4>加、乘、除与代换的合法范围</h4>
+    <p>两个同中心幂级数在共同半径内部绝对收敛。因此可逐项相加，其乘积系数由有限卷积给出：</p>
+    <p>(Σc<sub>n</sub>y<sup>n</sup>)(Σd<sub>n</sub>y<sup>n</sup>)=Σ<sub>n=0</sub><sup>∞</sup>(Σ<sub>k=0</sub><sup>n</sup>c<sub>k</sub>d<sub>n−k</sub>)y<sup>n</sup>，y=x−a。</p>
+    <p>系数不是 c<sub>n</sub>d<sub>n</sub>。例如两个几何级数相乘时，n 次项有 n+1 对，得到 (1−x)<sup>−2</sup>=Σ(n+1)x<sup>n</sup>，|x|&lt;1。乘积或相加后的半径至少为共同内部半径，消去项可能使它更大，所以也不能一律写“恰等于两半径较小者”。</p>
+    <p>除法先要求分母在中心非零。若 T(y)=d<sub>0</sub>(1+h(y))、h(0)=0，在足够小的闭内部区间，h 的绝对系数和可以小于1，于是 1/T=(1/d<sub>0</sub>)Σ(−h)<sup>j</sup> 绝对收敛并允许重排。这给出真正收敛的局部商级数，而不仅是形式递推。代换也要先保证内层的绝对系数和落在外层半径内。例如把几何式的变量换成 −x²，必须先写 |x|&lt;1，才得到 1/(1+x²)=Σ(−1)<sup>n</sup>x<sup>2n</sup>。</p>
+    <section class="lesson-example" id="d29-03-7-e2">
+      <h4>例题2：分母含 n(n+1) 时，怎样求和且补回中心</h4>
+      <p>求 A(x)=Σ<sub>n=1</sub><sup>∞</sup>x<sup>n</sup>/[n(n+1)] 的内部和函数与收敛域。</p>
+      <p>择法：用 1/[n(n+1)]=1/n−1/(n+1) 裂项，分别连到几何级数积分后的对数式。</p>
+      <ol>
+        <li>系数比趋1，R=1。两个端点的绝对值都由 Σ1/[n(n+1)] 控制，而后者望远镜求和为1，故收敛域是 [−1,1]。</li>
+        <li>在 |x|&lt;1 内，从0到 x 积分几何式，得 Σ<sub>n=1</sub><sup>∞</sup>x<sup>n</sup>/n=−ln(1−x)。当 x≠0 时，Σ<sub>n=1</sub><sup>∞</sup>x<sup>n</sup>/(n+1)=[−ln(1−x)−x]/x。</li>
+        <li>两式相减得 A(x)=1+[(1−x)/x]ln(1−x)，先对 0&lt;|x|&lt;1 成立。x=0 回原式得 A(0)=0；式中的除 x 不能把中心从答案中删掉。</li>
+        <li>x=1 的和可直接望远镜求出为1。x=−1 已独立绝对收敛，其和由下一节的 Abel 端点定理等于内部极限 1−2ln2。</li>
+      </ol>
+      <p>回检：在 x=1/2 时，公式给 1−ln2，第一项为1/4，其后各项正，结果约0.30685，方向相符。两端收敛来自原级数的比较或望远镜，不来自对数式是否能补值。</p>
+    </section>
+    <p>另一常用操作是“求导后乘回变量”：从 Σx<sup>n</sup>=(1−x)<sup>−1</sup> 出发，依次得到 Σ<sub>n=1</sub><sup>∞</sup>nx<sup>n</sup>=x/(1−x)²，Σ<sub>n=1</sub><sup>∞</sup>n²x<sup>n</sup>=x(1+x)/(1−x)³，均先在 |x|&lt;1 内成立。例如代 x=1/2 得 Σn²/2<sup>n</sup>=6。x=−1 时即使有理式有限，原通项也不趋0，不能把有限函数值当作原级数的和。</p>
+  </section>
+
+  <section id="d29-03-7-s4">
+    <h3>四、Abel 端点连续性：先判端点收敛，再取内部极限</h3>
+    <p><strong>定理：</strong>若数项级数 Σ<sub>n=0</sub><sup>∞</sup>u<sub>n</sub> 已收敛为 U，则 F(r)=Σu<sub>n</sub>r<sup>n</sup> 在 0≤r&lt;1 有意义，且 lim<sub>r↑1</sub>F(r)=U。不要求 Σ|u<sub>n</sub>| 收敛。这是端点连续性定理，与第二节只从外点控制内部的 Abel 定理应分清。</p>
+    <p>证明令 U<sub>n</sub>=Σ<sub>k=0</sub><sup>n</sup>u<sub>k</sub>。有限分部求和给 Σ<sub>n=0</sub><sup>N</sup>u<sub>n</sub>r<sup>n</sup>=(1−r)Σ<sub>n=0</sub><sup>N−1</sup>U<sub>n</sub>r<sup>n</sup>+U<sub>N</sub>r<sup>N</sup>。固定 r&lt;1，U<sub>N</sub> 有界，最后一项趋0，故</p>
+    <p>F(r)−U=(1−r)Σ<sub>n=0</sub><sup>∞</sup>(U<sub>n</sub>−U)r<sup>n</sup>。</p>
+    <p>任给 ε&gt;0，先选 M 使 n≥M 时 |U<sub>n</sub>−U|&lt;ε。尾部绝对值不超过 ε(1−r)Σ<sub>n=M</sub><sup>∞</sup>r<sup>n</sup>≤ε。剩下只有 M 个固定项，乘 (1−r) 后在 r↑1 时趋0。这就证明极限为0。次序是先选尾部，再让 r 接近1，不能让有限项数与 r 任意纠缠。</p>
+    <p>这里还可看见含端点的一致性。由数项级数的 Cauchy 条件，足够大的 m≤n 使所有 B<sub>k</sub>=Σ<sub>j=m</sub><sup>k</sup>u<sub>j</sub> 的绝对值均小于 ε。对 0≤r≤1，有限分部求和给</p>
+    <p>Σ<sub>k=m</sub><sup>n</sup>u<sub>k</sub>r<sup>k</sup>=B<sub>n</sub>r<sup>n</sup>+Σ<sub>k=m</sub><sup>n−1</sup>B<sub>k</sub>(r<sup>k</sup>−r<sup>k+1</sup>)。</p>
+    <p>右侧绝对值≤ε[r<sup>n</sup>+Σ(r<sup>k</sup>−r<sup>k+1</sup>)]=εr<sup>m</sup>≤ε。因此级数在整段 [0,1] 一致收敛，端点连续也可由连续函数一致极限得到。对中心 a、半径 R 的右端点取 u<sub>n</sub>=c<sub>n</sub>R<sup>n</sup>，左端点取 u<sub>n</sub>=c<sub>n</sub>(−R)<sup>n</sup>，即可沿各自半径应用。</p>
+    <p>例如交错调和级数先由交错判别收敛，而内部 Σ<sub>n=1</sub><sup>∞</sup>(−1)<sup>n−1</sup>r<sup>n</sup>/n=ln(1+r)。令 r↑1，得到 Σ(−1)<sup>n−1</sup>/n=ln2。这里“交错判别”与“求端点和”承担不同工作。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：边界极限存在不能倒推端点级数收敛</h4>
+      <p>对 0≤r&lt;1，Σ<sub>n=0</sub><sup>∞</sup>(−1)<sup>n</sup>(n+1)r<sup>n</sup>=1/(1+r)²。右式在 r↑1 时趋1/4，但端点级数的通项 (−1)<sup>n</sup>(n+1) 不趋0，所以发散。这个例子不反驳 Abel 定理，因为定理要求的“端点级数已经收敛”恰未满足。普通收敛与某种边界赋值不是同一概念。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-7-s5">
+    <h3>五、Taylor 系数唯一，但表示成立还须余项趋零</h3>
+    <p>若 f 在中心 a 的某个邻域确实等于 Σc<sub>n</sub>(x−a)<sup>n</sup>，反复求导并令 x=a，只留下 k 次项 k!c<sub>k</sub>，所以 c<sub>k</sub>=f<sup>(k)</sup>(a)/k!，其中 0!=1。这证明同中心幂级数表示的系数唯一，并给出唯一候选。它没有证明每个无限可微函数都可作这种表示。</p>
+    <p>定义 N 阶 Taylor 多项式 T<sub>N</sub>(x)=Σ<sub>k=0</sub><sup>N</sup>f<sup>(k)</sup>(a)(x−a)<sup>k</sup>/k!，余项 R<sub>N</sub>(x)=f(x)−T<sub>N</sub>(x)。在固定 x 处，Taylor 级数等于 f(x) 的充要条件就是 R<sub>N</sub>(x)→0。若在 a 的某个开邻域都相等，称 f 在 a 处<strong>实解析</strong>。这里阶数 N→∞ 与有限阶公式中的 x→a 是不同极限。</p>
+    <p>若 f 在连接 a 与 x 的闭区间附近有 N+1 阶连续导数，Lagrange 余项给 R<sub>N</sub>(x)=f<sup>(N+1)</sup>(ξ)(x−a)<sup>N+1</sup>/(N+1)!，ξ 位于 a 与 x 之间。要用它证明展开，必须控制该整段上第 N+1 阶导数，不能只控制 f<sup>(N+1)</sup>(a)。若 |f<sup>(N+1)</sup>(t)|≤M<sub>N+1</sub>，须继续验证 M<sub>N+1</sub>|x−a|<sup>N+1</sup>/(N+1)!→0，不能假定随阶数变化的 M<sub>N+1</sub> 是一个固定常数。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：光滑而非解析的平坦函数</h4>
+      <p>定义 f(0)=0，x≠0 时 f(x)=e<sup>−1/x²</sup>。先证衰减估计：对每个固定非负整数 m，令 t=1/|x|，选整数 q 使 2q&gt;m。由 e<sup>t²</sup>≥t<sup>2q</sup>/q!，有 0≤t<sup>m</sup>e<sup>−t²</sup>≤q!t<sup>m−2q</sup>→0。</p>
+      <p>非零处若第 k 阶导数为 P<sub>k</sub>(1/x)e<sup>−1/x²</sup>，其中 P<sub>k</sub> 是多项式，令 u=1/x 后求导得到下一多项式 P<sub>k+1</sub>(u)=−u²P<sub>k</sub>′(u)+2u³P<sub>k</sub>(u)。再检验原点差商：若第 k 阶在0补为0，则 [f<sup>(k)</sup>(h)−0]/h 仍是 e<sup>−1/h²</sup> 乘 1/h 的多项式，刚才的估计使它趋0。由归纳，每阶导数在0都存在、连续且等于0。</p>
+      <p>所以它在0的 Taylor 级数恒为0，半径甚至为∞，但 f(x)&gt;0 对每个 x≠0 成立。反例反驳“无穷阶可导必等于 Taylor 级数”，也反驳“仅有中心处各阶导数的界就足够”；它不反驳带有整段余项控制的展开定理。此处固定非零 x 时，R<sub>N</sub>(x)=f(x) 始终不趋0。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-7-s6">
+    <h3>六、基本展开必须连着区间与误差一起使用</h3>
+    <p>全实轴的三种基本展开来自真正的余项控制。固定 M&gt;0，在 |x|≤M 上，e<sup>x</sup> 的 N 阶余项不超过 e<sup>M</sup>M<sup>N+1</sup>/(N+1)!；这个界的相邻比为 M/(N+2)，最终小于1/2，故趋0。sin、cos 的各阶导数绝对值不超过1，余项同样被 M<sup>N+1</sup>/(N+1)! 控制。于是</p>
+    <ul>
+      <li>e<sup>x</sup>=Σ<sub>n=0</sub><sup>∞</sup>x<sup>n</sup>/n!，所有实数 x；</li>
+      <li>sin x=Σ<sub>n=0</sub><sup>∞</sup>(−1)<sup>n</sup>x<sup>2n+1</sup>/(2n+1)!，所有实数 x；</li>
+      <li>cos x=Σ<sub>n=0</sub><sup>∞</sup>(−1)<sup>n</sup>x<sup>2n</sup>/(2n)!，所有实数 x。</li>
+    </ul>
+    <p>它们都在每个有限闭区间上一致收敛。这不等于在整个实轴上一致收敛。例如 e<sup>x</sup> 与任一固定多项式的差在 x→∞ 时无界，所以其 Taylor 部分和不在整个实轴上一致逼近。</p>
+    <p>有边界的几何与对数展开要另列范围：1/(1−x)=Σ<sub>n=0</sub><sup>∞</sup>x<sup>n</sup>，仅 |x|&lt;1；ln(1+x)=Σ<sub>n=1</sub><sup>∞</sup>(−1)<sup>n−1</sup>x<sup>n</sup>/n，在 −1&lt;x≤1 成立。对数内部式来自几何级数积分，x=1 由交错判别与 Abel 定理连接，x=−1 则成为负的调和和而发散。等式与收敛域应同写，不应只背前四项。</p>
+    <section class="lesson-example" id="d29-03-7-e3">
+      <h4>例题3：用有限 Taylor 多项式估值并证明误差方向</h4>
+      <p>用 1+x+x²/2 估计 e<sup>1/10</sup>，给出一个可核算的误差界。</p>
+      <p>择法：指数各阶导数仍是指数，Lagrange 余项给出符号和大小；已证的正项展开再控制余项中的指数。</p>
+      <ol>
+        <li>近似值为 1+1/10+1/200=221/200。</li>
+        <li>二阶余项是 e<sup>ξ</sup>/(6000)，其中 0&lt;ξ&lt;1/10，故近似偏小。</li>
+        <li>由指数展开与 n!≥1，e<sup>1/10</sup>=Σ(1/10)<sup>n</sup>/n!≤Σ(1/10)<sup>n</sup>=10/9。因此 0&lt;e<sup>1/10</sup>−221/200≤(10/9)/6000=1/5400。</li>
+      </ol>
+      <p>回检：余项量级约为 (1/10)³/6。不能把“高阶项很小”作为唯一理由，也不能把 f<sup>(3)</sup>(0)=1 当作整段导数的上界。</p>
+    </section>
+    <p>系数比较还可构造方程解。例如 y′=y、y(0)=1，先设候选 y=Σc<sub>n</sub>x<sup>n</sup>，比较得到 (n+1)c<sub>n+1</sub>=c<sub>n</sub>、c<sub>0</sub>=1，故 c<sub>n</sub>=1/n!。随后必须补证此级数半径∞，才可逐项求导代回。验证后，对 e<sup>−x</sup>y 求导为0，确定 y=e<sup>x</sup>。仅列形式递推而不证收敛，尚未构造出函数解。</p>
+  </section>
+
+  <section id="d29-03-7-s7">
+    <h3>七、广义二项式与反三角展开：端点分类不能互抄</h3>
+    <h4>广义二项式的等式与端点</h4>
+    <p>给实数 α，定义 c<sub>0</sub>=1，c<sub>n</sub>=α(α−1)…(α−n+1)/n!。若 α 为非负整数，级数终止，就是有限二项式，半径为∞。否则由 |c<sub>n+1</sub>/c<sub>n</sub>|=|α−n|/(n+1)→1，半径为1。内部和 S 满足递推 (n+1)c<sub>n+1</sub>=(α−n)c<sub>n</sub>，逐项求导整理得 (1+x)S′=αS、S(0)=1。因 1+x&gt;0，对 (1+x)<sup>−α</sup>S 求导为0，得到</p>
+    <p>(1+x)<sup>α</sup>=Σ<sub>n=0</sub><sup>∞</sup>c<sub>n</sub>x<sup>n</sup>，|x|&lt;1。</p>
+    <p>这是用微分关系证明等式，不是只看到候选系数就宣布成立。下面分类非终止情形的端点。令 u<sub>n</sub>=|c<sub>n</sub>|，充分大的 n 有 u<sub>n</sub>/u<sub>n+1</sub>=(n+1)/(n−α)，所以 n(u<sub>n</sub>/u<sub>n+1</sub>−1)→α+1。</p>
+    <p>为说明这里的判别工具，若正数列满足 D<sub>n</sub>=n(u<sub>n</sub>/u<sub>n+1</sub>−1)→D，则 D&gt;1 时级数收敛，D&lt;1 时发散，D=1 不判。证明用比较：D&gt;1 时选 1&lt;p&lt;D，因 (1+1/n)<sup>p</sup>=1+p/n+o(1/n)，最终 u<sub>n</sub>/u<sub>n+1</sub>&gt;(1+1/n)<sup>p</sup>，所以 u<sub>n</sub>n<sup>p</sup> 最终不增，u<sub>n</sub>≤C/n<sup>p</sup>。D&lt;1 时选 max(D,0)&lt;p&lt;1，反向比较得 u<sub>n</sub>≥c/n<sup>p</sup>，故发散。这是 Raabe 判别，前项除后项的方向不能颠倒；o(1/n) 表示乘 n 后趋0的误差。</p>
+    <ul>
+      <li>α&gt;0 且非整数时，D=α+1&gt;1，两个端点都绝对收敛；Abel 给 x=1 的和2<sup>α</sup>，x=−1 的和0。</li>
+      <li>−1&lt;α&lt;0 时，u<sub>n+1</sub>/u<sub>n</sub>=1−(α+1)/(n+1)，幅度下降。把比值相乘并用 ln(1−t)≤−t，负的调和和使 ln u<sub>n</sub>→−∞，故 u<sub>n</sub>→0。x=1 是交错条件收敛，和2<sup>α</sup>；x=−1 各项为正，因 D&lt;1 而发散。</li>
+      <li>α≤−1 时，u<sub>n+1</sub>/u<sub>n</sub>≥1，幅度不趋0，所以两端均发散。</li>
+    </ul>
+    <p>有限多项式要单列，不用这份非终止分类。特别 α=0 时是恒等于1的多项式，在 x=−1 也取1，不用含糊的 0<sup>0</sup> 代替定义。α=−1/2 时，系数化为 (−1)<sup>n</sup>C(2n,n)/4<sup>n</sup>，其中组合数 C(2n,n)=(2n)!/(n!)²；化简来自奇数乘积与偶数乘积 2<sup>n</sup>n! 的配对。因此 (1+x)<sup>−1/2</sup> 的 x=1 条件收敛，x=−1 发散；α=1/2 的两个端点却都绝对收敛。</p>
+    <h4>反正切与反正弦：两种不同尾部</h4>
+    <p>arctan x 取 (−π/2,π/2) 中正切为 x 的角；arcsin x 取 [−π/2,π/2] 中正弦为 x 的角。由 1/(1+t²) 的几何展开积分，得到</p>
+    <p>arctan x=Σ<sub>n=0</sub><sup>∞</sup>(−1)<sup>n</sup>x<sup>2n+1</sup>/(2n+1)，−1≤x≤1。</p>
+    <p>内部等式由一致积分成立；两端先用交错判别，绝对值为发散的奇数倒数和，再用 Abel 取和。还可直接保留有限几何余项：若截到 n=N，则</p>
+    <p>R<sub>N</sub>(x)=(−1)<sup>N+1</sup>∫<sub>0</sub><sup>x</sup>t<sup>2N+2</sup>/(1+t²)dt，|R<sub>N</sub>(x)|≤|x|<sup>2N+3</sup>/(2N+3)，|x|≤1。</p>
+    <p>这个界在端点仍趋0，直接证明端点和为 ±π/4。它并未对 x 的整个实定义域给出该幂级数表示。</p>
+    <p>把广义二项式中的变量换成 −t²，令 A<sub>n</sub>=C(2n,n)/4<sup>n</sup>&gt;0，得 (1−t²)<sup>−1/2</sup>=ΣA<sub>n</sub>t<sup>2n</sup>，|t|&lt;1。积分得到</p>
+    <p>arcsin x=Σ<sub>n=0</sub><sup>∞</sup>A<sub>n</sub>x<sup>2n+1</sup>/(2n+1)=x+x³/6+3x⁵/40+…，|x|&lt;1。</p>
+    <p>端点绝对收敛可不用额外渐近式证明。固定有限 N，对 0&lt;r&lt;1，正项性给 Σ<sub>n=0</sub><sup>N</sup>A<sub>n</sub>r<sup>2n+1</sup>/(2n+1)≤arcsin r≤π/2。先让 r↑1，有限和得到同样上界。于是端点正项部分和单调有界，必收敛；再用 Abel，和为π/2。负端绝对值相同，和为−π/2。此处能从内部有界性推出端点收敛，靠的是已经逐步说明的正项比较，不能推广到任意系数。</p>
+    <p>由 A<sub>n+1</sub>/A<sub>n</sub>=(2n+1)/(2n+2)&lt;1、A<sub>0</sub>=1，得 A<sub>n</sub>≤1。对 |x|&lt;1，截到 n=N 后的绝对余项不超过 |x|<sup>2N+3</sup>/[(2N+3)(1−x²)]。在 x&gt;0 时各项为正，不能使用“交错级数下一项”作误差界。原 arcsin 级数两端绝对收敛，导数级数在 ±1 却都是 ΣA<sub>n</sub>，发散；这再次区分半径与端点。</p>
+    <section class="lesson-example" id="d29-03-7-e4">
+      <h4>例题4：同样取三项，arctan 与 arcsin 的误差怎样不同</h4>
+      <p>分别用前三个非零项估计 arctan(1/2)、arcsin(1/2)，给出有方向的误差区间。</p>
+      <p>择法：前者是幅度递减的交错级数，后者是正项级数，应分别使用下一项界与几何尾界。</p>
+      <ol>
+        <li>arctan 的三项为 1/2−1/24+1/160=223/480。下一项为 −(1/2)⁷/7=−1/896，故 223/480−1/896&lt;arctan(1/2)&lt;223/480。</li>
+        <li>arcsin 的三项为 1/2+1/48+3/1280=2009/3840，取到 n=2，后面全正，所以近似偏小。</li>
+        <li>代入正项尾界，得到 0&lt;arcsin(1/2)−2009/3840≤(1/2)⁷/[7(1−1/4)]=1/672。</li>
+      </ol>
+      <p>回检：前者近似约0.46458且偏大；后者约0.52318且偏小。误差方向来自项的符号，而不是两条曲线在有限图上的外观。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-7-s8">
+    <h3>八、Fourier 系数从有限正交投影来，不从假设的无限等式来</h3>
+    <p>现在改变基本积木：用整周期内不同频率的正弦、余弦代替中心附近的幂。固定 ℓ&gt;0，周期为 2ℓ 表示 f(x+2ℓ)=f(x)。本章求系数时先取实、有界且有限分段连续的周期函数：一周期可分成有限段，每段连续，段端有有限单侧极限，少数点可另行补值。这保证下面的 Riemann 积分存在。单独改有限个点不改变积分，所以以积分比较函数时忽略这些补点差异。</p>
+    <p>定义整周期配对 ⟨u,v⟩=∫<sub>−ℓ</sub><sup>ℓ</sup>u(x)v(x)dx。配对为0称为正交；平方长度为 ∫u²。在连续函数空间这是内积；对有限分段连续函数，需把只差有限补点等零平方距离的情形视为同一对象。这里的“长度为0”不能直接推出每个补点值相等。</p>
+    <p>记 ω<sub>n</sub>=nπ/ℓ，n≥1。常数1的平方积分为2ℓ；每个 cos(ω<sub>n</sub>x)、sin(ω<sub>n</sub>x) 的平方积分为ℓ；不同频率之间以及正弦与余弦之间正交。可用 θ=πx/ℓ 归结到 [−π,π]。例如</p>
+    <p>sin(mθ)sin(nθ)=[cos((m−n)θ)−cos((m+n)θ)]/2。</p>
+    <p>m≠n 时两项都是非零整数频率，积分均为0；m=n 时第一项为1，积分的一半为π。余弦乘积用加号的积化和差得到同频平方π、异频0；正弦乘余弦是奇函数，积分0。常数与非零频率也正交。这个计算给出归一化常数，不是随手选择一个分母。</p>
+    <p>在所有次数不超过 N 的三角多项式 P(x)=A+Σ<sub>n=1</sub><sup>N</sup>[α<sub>n</sub>cos(ω<sub>n</sub>x)+β<sub>n</sub>sin(ω<sub>n</sub>x)] 中，寻找使 ∫(f−P)² 最小的一个。先令残差与每个所选方向正交，再用上面的平方长度，解得</p>
+    <p>a<sub>0</sub>=(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>f(x)dx；a<sub>n</sub>=(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>f(x)cos(nπx/ℓ)dx；b<sub>n</sub>=(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>f(x)sin(nπx/ℓ)dx，n≥1。</p>
+    <p>得到的有限 Fourier 部分和为 S<sub>N</sub>(x)=a<sub>0</sub>/2+Σ<sub>n=1</sub><sup>N</sup>[a<sub>n</sub>cos(nπx/ℓ)+b<sub>n</sub>sin(nπx/ℓ)]。常数方向长度平方为2ℓ，所以实际常数项是 a<sub>0</sub>/2，也就是周期平均值。若把 a<sub>0</sub> 直接写在展开式前，连常数函数都还原不对。</p>
+    <p>验证最小性不必先假定无限展开成立。任何竞争者可写成 S<sub>N</sub>+H，H 仍是次数不超过 N 的三角多项式。残差与 H 正交，故</p>
+    <p>∫(f−S<sub>N</sub>−H)²=∫(f−S<sub>N</sub>)²+∫H²≥∫(f−S<sub>N</sub>)²。</p>
+    <p>这就是有限正交投影的最小平方误差性质。它只解决怎样选有限模型的系数；N→∞ 后能否逐点还原函数，仍是独立问题。尚未证明点值收敛时，可以用“f 的 Fourier 级数为……”或符号 ∼ 表示系数对应，不把 ∼ 误读成已经成立的等号。</p>
+    <p>两个最低成本的归一化回检：f≡3 给 a<sub>0</sub>=6、其余0，常数项为3；在周期2π下取 f(x)=cos(2x)，应有 a<sub>2</sub>=1、其余0。若非零频率分母误用2π，第二个回检只会还原一半函数。一般周期题中，频率 nπx/ℓ、积分区间 [−ℓ,ℓ]、系数分母 ℓ 必须一起改变。</p>
+  </section>
+
+  <section id="d29-03-7-s9">
+    <h3>九、Dirichlet 收敛定理：完整控制振荡余项</h3>
+    <p><strong>本章采用的充分条件：</strong>f 为实的2π周期函数，在一个周期内可分为有限段，每段内部为 C¹，函数和一阶导数在每段端点都有有限单侧极限；点值允许另补。C¹ 指一阶导数连续。这是 Dirichlet 收敛定理的分段光滑形式。在此条件下，对每个实数 x，</p>
+    <p>S<sub>N</sub>(x)→[f(x+)+f(x−)]/2。</p>
+    <p>f(x+)、f(x−) 指周期延拓后的右、左极限。连续点才可把右式写成 f(x)，周期接缝也必须用复制后的两侧。只知道两侧极限存在不够支撑下面的证明；有限单侧导数才会给出所需的线性增量控制。一般2ℓ周期情形由 θ=πx/ℓ 变换得到，不需要复数。</p>
+    <h4>第一步：只用有限求和取得正确的核</h4>
+    <p>定义 Dirichlet 核 D<sub>N</sub>(t)=1+2Σ<sub>n=1</sub><sup>N</sup>cos(nt)。由 2sin(t/2)cos(nt)=sin((n+1/2)t)−sin((n−1/2)t)，有限求和相消，得到</p>
+    <p>D<sub>N</sub>(t)=sin((N+1/2)t)/sin(t/2)，t 不是2π的整数倍；D<sub>N</sub>(0)=2N+1。</p>
+    <p>核是偶函数，并且 ∫<sub>−π</sub><sup>π</sup>D<sub>N</sub>(t)dt=2π、∫<sub>0</sub><sup>π</sup>D<sub>N</sub>(t)dt=π，因为所有非零整数频率的余弦积分为0。N=0 时核恒为1，正好检验这两个常数。核并不处处非负，不能把它当成概率密度。</p>
+    <p>把系数代回 S<sub>N</sub>，只交换有限和与积分，用 cos(nx)cos(ny)+sin(nx)sin(ny)=cos(n(x−y))，再借周期性移动长度2π的积分区间，得到</p>
+    <p>S<sub>N</sub>(x)=(1/(2π))∫<sub>−π</sub><sup>π</sup>f(x+t)D<sub>N</sub>(t)dt。</p>
+    <p>这里外面的系数必须是 1/(2π)，因为整段核的积分为2π。改成 1/π 会把常数函数还原成两倍。</p>
+    <h4>第二步：减去左右均值，消掉核的常数贡献</h4>
+    <p>固定 x，记 A=[f(x+)+f(x−)]/2。配对正负 t，再使用半段核积分为π，准确得到</p>
+    <p>S<sub>N</sub>(x)−A=(1/(2π))∫<sub>0</sub><sup>π</sup>[f(x+t)+f(x−t)−2A]D<sub>N</sub>(t)dt。</p>
+    <p>对 0&lt;t≤π，定义 H<sub>x</sub>(t)=[f(x+t)+f(x−t)−2A]/[2sin(t/2)]，则</p>
+    <p>S<sub>N</sub>(x)−A=(1/π)∫<sub>0</sub><sup>π</sup>H<sub>x</sub>(t)sin((N+1/2)t)dt。</p>
+    <p>这次外面是 1/π，因为 H 的分母特意放了2；两个公式不可混搭。若右、左单侧导数极限为 d<sub>+</sub>、d<sub>−</sub>，中值定理给 f(x+t)−f(x+)=d<sub>+</sub>t+o(t)，f(x−t)−f(x−)=−d<sub>−</sub>t+o(t)。又有 2sin(t/2)/t→1，故 H<sub>x</sub>(t)→d<sub>+</sub>−d<sub>−</sub>。这里 o(t)/t→0。于是 H 在0附近有界并有右极限；其余位置仅有有限分段间断，故在 [0,π] 上补值后有界、分段连续。</p>
+    <h4>第三步：用阶梯逼近证明振荡积分消失</h4>
+    <p>若 H 在 [0,π] 有界分段连续，任给 ε&gt;0，可取有限阶梯函数 h，使 ∫<sub>0</sub><sup>π</sup>|H−h|&lt;ε。构造方法是在有限间断附近取总长很短的小区间，用有界性控制积分；余下各闭连续段用一致连续分格，作常数近似。有限个部分合并，便得到所需的积分误差，不需要逐点一致地跨过跳跃。</p>
+    <p>设 h 在有限块 [α<sub>j</sub>,β<sub>j</sub>] 上等于常数 q<sub>j</sub>。对 λ≠0，每块有 |∫<sub>αj</sub><sup>βj</sup>sin(λt)dt|≤2/|λ|，故</p>
+    <p>|∫<sub>0</sub><sup>π</sup>H(t)sin(λt)dt|≤ε+(2/|λ|)Σ<sub>j</sub>|q<sub>j</sub>|。</p>
+    <p>先固定 h，再让 |λ|→∞，上极限不超过 ε；ε 任意，所以积分趋0。这是本证明所需的 Riemann–Lebesgue 振荡估计。代入 λ=N+1/2，余项趋0，定理得证。不能用一句“高频正负抵消”省去这项估计，也不能仅凭单侧极限就宣称 H 有界。</p>
+    <aside class="lesson-pitfall">
+      <h4>条件为何不可少：补点、连续与全域一致是三件事</h4>
+      <p>有限点补值不改变任何 Fourier 系数，收敛值仍由两侧极限决定。即使把一个跳点补成左右均值，得到的极限函数仍在该点不连续。每个 Fourier 部分和却连续，所以有跳跃的函数不可能在包含跳点两侧邻域的整个周期上一致等于它的 Fourier 极限；否则连续函数的一致极限会不连续，矛盾。</p>
+      <p>更直接地，方波在任意接近0的正侧取1，所有正弦部分和在0取0且连续。对每个固定 N，取足够小的正 x，部分和仍接近0，而原函数为1，误差不能全域一致趋0。有限图能展示这一困难，但不能替代这个对每个 N 都成立的论证。只假设周期连续，也不能套用本节证明：连续并不保证 H 有界，更不能据此断言所有连续函数的 Fourier 级数处处收敛。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-7-s10">
+    <h3>十、一般周期与半区间延拓：相同正半段不决定同一边界值</h3>
+    <p>若已确定整个周期函数为偶函数，f(x)sin(nπx/ℓ) 为奇函数，b<sub>n</sub>=0，a<sub>n</sub>=(2/ℓ)∫<sub>0</sub><sup>ℓ</sup>f(x)cos(nπx/ℓ)dx，含 n=0。若为奇函数，则 a<sub>0</sub>=a<sub>n</sub>=0，b<sub>n</sub>=(2/ℓ)∫<sub>0</sub><sup>ℓ</sup>f(x)sin(nπx/ℓ)dx。奇偶性针对完整延拓，不是只看正半轴的公式。</p>
+    <p>只给 0&lt;x&lt;ℓ 上的 f 时，先作选择。奇延拓在负半段定义 F<sub>o</sub>(x)=−f(−x)，正半段不变，然后作2ℓ周期复制；偶延拓在负半段定义 F<sub>e</sub>(x)=f(−x)，再周期复制。前者给正弦展开，后者给余弦展开。若原半段分段光滑，两者在连续内点都可表示原 f，却可能在0、ℓ 给出不同的均值。端点值需与周期和奇偶约定相容，不能同时把不相容的两端补值视为同一个周期点。</p>
+    <section class="lesson-example" id="d29-03-7-e5">
+      <h4>例题5：周期4的锯齿，核对频率与接缝</h4>
+      <p>令 F(x)=x，−2&lt;x&lt;2，作4周期延拓。求实 Fourier 系数，判断 x=2 的级数值。</p>
+      <p>择法：半周期 ℓ=2，函数奇，只需算正弦；分部积分把 x 移去。</p>
+      <ol>
+        <li>a<sub>0</sub>=a<sub>n</sub>=0，b<sub>n</sub>=(2/2)∫<sub>0</sub><sup>2</sup>x sin(nπx/2)dx。记 k=nπ/2。</li>
+        <li>分部积分得 ∫<sub>0</sub><sup>2</sup>x sin(kx)dx=[−x cos(kx)/k+sin(kx)/k²]<sub>0</sub><sup>2</sup>=−2(−1)<sup>n</sup>/k。</li>
+        <li>因此 b<sub>n</sub>=4(−1)<sup>n+1</sup>/(nπ)。在 −2&lt;x&lt;2，x=Σ<sub>n=1</sub><sup>∞</sup>4(−1)<sup>n+1</sup>sin(nπx/2)/(nπ)，由分段光滑收敛定理担保等号。</li>
+        <li>x=2 的左极限为2，右极限由周期复制是−2，均值0。各正弦项在2也都为0，直接回检一致。无论补 F(2)=0、2 或100，积分系数不变，级数和仍为0。</li>
+      </ol>
+      <p>回检：若误写 sin(nx)，展开的周期已经变成2π；若沿用系数分母π而不作尺度变换，也不是本题的投影。全周期有跳跃，不可能全域一致收敛到这个锯齿极限。</p>
+    </section>
+    <section class="lesson-example" id="d29-03-7-e6">
+      <h4>例题6：半区间 f(x)=x 的正弦式、余弦式与奇数平方倒数和</h4>
+      <p>在 0&lt;x&lt;π 给 f(x)=x，分别作奇、偶延拓，完整计算两种展开。</p>
+      <p>择法：先定延拓，再利用奇偶性减半积分；比较同一半段在边界的不同表现。</p>
+      <ol>
+        <li>奇延拓在 (−π,π) 上仍为 x。分部积分得 ∫<sub>0</sub><sup>π</sup>x sin(nx)dx=[−x cos(nx)/n+sin(nx)/n²]<sub>0</sub><sup>π</sup>=−π(−1)<sup>n</sup>/n，故 b<sub>n</sub>=2(−1)<sup>n+1</sup>/n。其正弦级数在 (−π,π) 内趋于 x，在 π 的周期接缝趋0。</li>
+        <li>偶延拓为 |x|，b<sub>n</sub>=0。a<sub>0</sub>=(2/π)∫<sub>0</sub><sup>π</sup>x dx=π，所以常数项为π/2。</li>
+        <li>n≥1 时，∫<sub>0</sub><sup>π</sup>x cos(nx)dx=[x sin(nx)/n+cos(nx)/n²]<sub>0</sub><sup>π</sup>=[(−1)<sup>n</sup>−1]/n²。故 a<sub>n</sub>=2[(−1)<sup>n</sup>−1]/(πn²)，偶 n 为0，奇 n 为 −4/(πn²)。</li>
+        <li>于是 |x|=π/2−(4/π)Σ<sub>k=0</sub><sup>∞</sup>cos((2k+1)x)/(2k+1)²。其周期延拓连续而分段光滑，0处和为0，π处两侧均为π，和为π。系数绝对值受可求和的常数倍 1/n² 控制，还给出全周期一致收敛。</li>
+        <li>在 x=0 代值，0=π/2−(4/π)Σ<sub>k=0</sub><sup>∞</sup>1/(2k+1)²，故奇数平方倒数和为π²/8。</li>
+      </ol>
+      <p>回检：两种级数在 0&lt;x&lt;π 都表示 x，但正弦式在 π 取0，余弦式在 π 取π。半区间函数没有变，延拓改变了周期接缝。第5步的代入有收敛定理保证，不是对一个未经证明的形式式子求和。</p>
+    </section>
+    <p>若画比较图，应在横轴标出 −π、0、π，纵轴用相同尺度，分别绘出奇延拓的锯齿与偶延拓的 |x| 周期复制，明确标出接缝左右值。有限部分和只用于观察同一正半段与不同边界，不代表已经证明点值或一致收敛。</p>
+  </section>
+
+  <section id="d29-03-7-s11">
+    <h3>十一、Parseval 等式：先有平方平均收敛，才有能量守恒</h3>
+    <p>对一般2ℓ周期实函数，定义归一化平方误差 E<sub>N</sub>=(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>(f−S<sub>N</sub>)²。E<sub>N</sub>→0 称为平方平均收敛；真正的周期平均误差是 E<sub>N</sub>/2，两者趋0等价。它控制整段平均误差，不保证每个点误差小，更不保证一致收敛。</p>
+    <p>把平方展开并用正交关系，有限项恒等式给出</p>
+    <p>E<sub>N</sub>=(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>f²−a<sub>0</sub>²/2−Σ<sub>n=1</sub><sup>N</sup>(a<sub>n</sub>²+b<sub>n</sub>²)。</p>
+    <p>只由 E<sub>N</sub>≥0，可得 Bessel 不等式，即右侧系数平方和不超过函数的平方积分。要得到 Parseval 等式，必须进一步证明 E<sub>N</sub>→0。不能因为前面已证逐点收敛，就无条件交换平方积分与极限。</p>
+    <p><strong>本章使用的充分范围：</strong>f 是实、有界、有限分段连续的周期函数，则 Fourier 部分和平方平均收敛，并有</p>
+    <p>(1/ℓ)∫<sub>−ℓ</sub><sup>ℓ</sup>f(x)²dx=a<sub>0</sub>²/2+Σ<sub>n=1</sub><sup>∞</sup>(a<sub>n</sub>²+b<sub>n</sub>²)。</p>
+    <p>这比本章点值定理所需的分段 C¹ 条件更宽，却是另一种结论。若已学 Lebesgue 积分，可把充分范围推广为平方可积的周期函数，并按几乎处处相等理解函数；那需要三角系统在相应平方积分空间中的完备性，不能只由正交性推出。本章不以该推广作为下列证明的先修。</p>
+    <h4>证明一：先把有限跳跃改成短连接，得到连续周期函数</h4>
+    <p>缩放到2π周期即可。设 |f|≤B。围住一周期内的有限间断及接缝，取总长很小的区间，在其中用线段连接两侧，外面仍用 f，得到连续周期函数 h，且可保持 |h|≤B。因差只出现在总长为 δ 的区域，∫(f−h)²≤4B²δ，可使其任意小。补点差异不影响积分。这个操作不声称用连续函数一致逼近跳跃，而只控制平方积分。</p>
+    <h4>证明二：连续周期函数可由三角多项式一致逼近</h4>
+    <p>对正整数 M，定义 Fejér 核 K<sub>M</sub>(t)=1+2Σ<sub>n=1</sub><sup>M−1</sup>(1−n/M)cos(nt)。有限三角运算给</p>
+    <p>K<sub>M</sub>(t)=(1/M)[sin(Mt/2)/sin(t/2)]²，K<sub>M</sub>(0)=M。</p>
+    <p>非负性可不用复数验证：K<sub>M</sub>=(1/M)[(Σ<sub>j=0</sub><sup>M−1</sup>cos(jt))²+(Σ<sub>j=0</sub><sup>M−1</sup>sin(jt))²]。把平方展开，用 cos(jt)cos(kt)+sin(jt)sin(kt)=cos((j−k)t)，差为 n 的指标对有 M−|n| 个，便得到前面的有限余弦式；有限三角求和再给正弦商平方。故 K<sub>M</sub>≥0，整周期积分为2π，且 δ≤|t|≤π 时 K<sub>M</sub>(t)≤1/[M sin²(δ/2)]。</p>
+    <p>令 P<sub>M</sub>(x)=(1/(2π))∫<sub>−π</sub><sup>π</sup>h(x−t)K<sub>M</sub>(t)dt。核只含有限个三角项，展开后 P<sub>M</sub> 是三角多项式。h 在周期上一致连续，先取 δ&gt;0，使所有 x、|t|&lt;δ 都有 |h(x−t)−h(x)|&lt;ε。近处用核非负、总质量2π，远处用 |h(x−t)−h(x)|≤2B 与核上界，得到</p>
+    <p>|P<sub>M</sub>(x)−h(x)|≤ε+2B/[M sin²(δ/2)]。</p>
+    <p>这个界与 x 无关。先定 δ 再取大 M，说明 P<sub>M</sub> 一致趋于 h，进而 ∫(h−P<sub>M</sub>)²→0。此处使用 Fejér 平均只是为了证明存在好的三角多项式，并未把普通 Fourier 部分和与平均部分和混为一谈。</p>
+    <h4>证明三：把逼近能力交给有限投影的最优性</h4>
+    <p>由 (f−P)²≤2(f−h)²+2(h−P)²，前两步可使某个三角多项式 P 的平方误差任意小。一旦 N 不小于 P 的次数，有限投影最优性给 ∫(f−S<sub>N</sub>)²≤∫(f−P)²。故 E<sub>N</sub>→0。把它代回有限平方恒等式，才得到 Parseval 等式。尺度变换回2ℓ周期即得所列公式。</p>
+    <p>因此，正交给系数与最小平方误差，完备的逼近能力给 Parseval，局部光滑与振荡余项给点值。三件事有关联，但不能省略其中任一步的条件。</p>
+  </section>
+
+  <section id="d29-03-7-s12">
+    <h3>十二、方波与 x²：完整系数、点值、求和与平方检验</h3>
+    <section class="lesson-example" id="d29-03-7-e7">
+      <h4>例题7：方波的奇频率、跳点均值与两个数项和</h4>
+      <p>在 (0,π) 令 f=1，在 (−π,0) 令 f=−1，作2π周期延拓，跳点可补0。求 Fourier 级数、x=0 与 π 的和，并求交错奇数倒数和及奇数平方倒数和。</p>
+      <p>择法：奇性减少一半系数；常数半段的积分给频率筛选；点值用 Dirichlet，平方关系用 Parseval。</p>
+      <ol>
+        <li>a<sub>0</sub>=a<sub>n</sub>=0。b<sub>n</sub>=(2/π)∫<sub>0</sub><sup>π</sup>sin(nx)dx=2[1−(−1)<sup>n</sup>]/(πn)。所以偶 n 的系数为0，奇 n 的系数为4/(πn)。</li>
+        <li>级数为 (4/π)Σ<sub>k=0</sub><sup>∞</sup>sin((2k+1)x)/(2k+1)。函数分段常数，满足分段光滑条件，故在连续处趋±1；0及所有 π 的整数倍处左右均值为0。改补点不改这些结论。</li>
+        <li>x=π/2 是连续点，sin((2k+1)π/2)=(−1)<sup>k</sup>，故 1=(4/π)Σ(−1)<sup>k</sup>/(2k+1)，得到 1−1/3+1/5−…=π/4。</li>
+        <li>除有限点外 f²=1，所以 (1/π)∫<sub>−π</sub><sup>π</sup>f²=2。Parseval 给 2=(16/π²)Σ<sub>k=0</sub><sup>∞</sup>1/(2k+1)²，因此该和为π²/8，与例题6的点值求和独立互核。</li>
+      </ol>
+      <p>回检：平方关系左侧是2，不是1，因为此处归一化是1/π而非1/(2π)。级数能逐点收敛、也能平方平均收敛，却不能跨跳点全域一致收敛，这正显示三种收敛并不相同。</p>
+    </section>
+    <section class="lesson-example" id="d29-03-7-e8">
+      <h4>例题8：x² 的两次分部积分与平方、四次倒数和</h4>
+      <p>把 f(x)=x² 在 [−π,π] 作2π周期延拓，求展开，并计算 Σ<sub>n=1</sub><sup>∞</sup>1/n²、Σ<sub>n=1</sub><sup>∞</sup>1/n⁴。</p>
+      <p>择法：偶性消去正弦，x²cos(nx) 两次分部积分可降完多项式次数；先用点值求平方倒数和，再用 Parseval 求四次倒数和。</p>
+      <ol>
+        <li>b<sub>n</sub>=0，a<sub>0</sub>=(2/π)∫<sub>0</sub><sup>π</sup>x²dx=2π²/3，实际常数项为π²/3。</li>
+        <li>令 I<sub>n</sub>=∫<sub>0</sub><sup>π</sup>x²cos(nx)dx。第一次分部的边项 [x²sin(nx)/n]<sub>0</sub><sup>π</sup>=0，故 I<sub>n</sub>=−(2/n)∫<sub>0</sub><sup>π</sup>x sin(nx)dx。第二次分部得后一个积分为 −π(−1)<sup>n</sup>/n，故 I<sub>n</sub>=2π(−1)<sup>n</sup>/n²。</li>
+        <li>因此 a<sub>n</sub>=4(−1)<sup>n</sup>/n²，展开为 x²=π²/3+4Σ<sub>n=1</sub><sup>∞</sup>(−1)<sup>n</sup>cos(nx)/n²，−π≤x≤π。每项的绝对值≤4/n²，故在整个实轴按周期一致收敛。周期接缝两侧函数值均为π²，虽然导数跳跃，点值仍连续。</li>
+        <li>令 x=π，cos(nπ)=(−1)<sup>n</sup>，得 π²=π²/3+4Σ1/n²，所以 Σ1/n²=π²/6。令 x=0 则回检 Σ(−1)<sup>n</sup>/n²=−π²/12。</li>
+        <li>Parseval 的左侧为 (1/π)∫<sub>−π</sub><sup>π</sup>x⁴dx=2π⁴/5。常数贡献为 a<sub>0</sub>²/2=2π⁴/9，其余平方系数为16/n⁴。故 16Σ1/n⁴=2π⁴/5−2π⁴/9=8π⁴/45，得到 Σ1/n⁴=π⁴/90。</li>
+      </ol>
+      <p>回检：非恒定函数的展开必须保留 cos(nx)；漏掉它会把整条函数误写成一个数。端点看函数两侧值，不看导数能否接上。Parseval 则把原函数平方成 x⁴，不是把积分中的 x² 原样保留。</p>
+    </section>
+    <p>若观察部分和，方波应画原函数的跳跃、跳点的均值与连续部分和；x² 应画周期接缝处两侧相同的高度与不同斜率。横轴均用弧度，并说明有限频率图只能展示个别部分和，不能凭几个采样点判定全域一致误差。</p>
+  </section>
+
+  <section id="d29-03-7-s13">
+    <h3>十三、选读：复指数、实幅值与矩阵指数的统一记号</h3>
+    <p>本节不用于前面的实 Fourier 收敛证明。先修为实数对、绝对收敛与柯西乘积。复数 z=u+iv 中 u、v 为实数，i²=−1，实部为 u、虚部为 v，模 |z|=√(u²+v²)。复数加法按分量，乘法展开后使用 i²=−1；不对复数定义实数那样的大小次序。复级数收敛指实、虚部分别收敛，绝对收敛指 Σ|z<sub>n</sub>| 收敛。对实变量积分也逐分量进行。</p>
+    <p>定义 exp z=Σ<sub>n=0</sub><sup>∞</sup>z<sup>n</sup>/n!，由模值比 |z|/(n+1)→0 对所有 z 绝对收敛。柯西乘积与有限二项式给 exp(z+w)=exp z·exp w。令 z=it，绝对收敛允许把奇偶次分组，再用已证实正弦、余弦展开，得 Euler 公式 exp(it)=cos t+i sin t。实轴上与原 e<sup>x</sup> 相同，是因为和 E 满足 E′=E、E(0)=1，对 e<sup>−x</sup>E 求导即为0。</p>
+    <p>于是 exp((a+ib)t)=e<sup>at</sup>(cos(bt)+i sin(bt))，模为 e<sup>at</sup>；只有纯虚指数在实参数下的模恒为1。模相同不代表数值相同，例如 exp(iπ)=−1，模却为1。算 exp(iπ/3)exp(iπ/6)=i，也可直接乘 (1/2+i√3/2)(√3/2+i/2)，实部相消，虚部为1。</p>
+    <p>对实的2ℓ周期 f，定义复 Fourier 系数 c<sub>n</sub>=(1/(2ℓ))∫<sub>−ℓ</sub><sup>ℓ</sup>f(x)exp(−inπx/ℓ)dx，n 取所有整数。由 Euler 公式逐项分开实虚部，得到 c<sub>0</sub>=a<sub>0</sub>/2；n&gt;0 时 c<sub>n</sub>=(a<sub>n</sub>−ib<sub>n</sub>)/2，c<sub>−n</sub>=(a<sub>n</sub>+ib<sub>n</sub>)/2。对称部分和 Σ<sub>n=−N</sub><sup>N</sup>c<sub>n</sub>exp(inπx/ℓ) 恰等于前面的实部分和，所以没有引入另一套点值规则。</p>
+    <p>同频实项可写成 a<sub>n</sub>cos θ+b<sub>n</sub>sin θ=A<sub>n</sub>cos(θ−φ<sub>n</sub>)，其中 A<sub>n</sub>=√(a<sub>n</sub>²+b<sub>n</sub>²)；A<sub>n</sub>&gt;0 时取 cos φ<sub>n</sub>=a<sub>n</sub>/A<sub>n</sub>、sin φ<sub>n</sub>=b<sub>n</sub>/A<sub>n</sub>。所以非零频率的实振幅为 A<sub>n</sub>=2|c<sub>n</sub>|，不是 |c<sub>n</sub>|。例如 cos(2x) 的实振幅1，对应 c<sub>2</sub>=c<sub>−2</sub>=1/2；正负频率配对才还原一个实余弦。</p>
+    <h4>矩阵指数：保留线性系统的理论衔接</h4>
+    <p>本段另需中册矩阵乘法、单位矩阵 I，以及本册第4章线性系统唯一性。固定有限阶实或复方阵 A，定义 e<sup>tA</sup>=Σ<sub>n=0</sub><sup>∞</sup>t<sup>n</sup>A<sup>n</sup>/n!。取由向量欧氏长度诱导的范数 ‖A‖=sup<sub>‖v‖=1</sub>‖Av‖，便有 ‖AB‖≤‖A‖‖B‖，所以在 |t|≤T 上每项被 (T‖A‖)<sup>n</sup>/n! 控制。导数项也有共同收敛上界，可对每个矩阵元素逐项求导，得到 E′=AE、E(0)=I。</p>
+    <p>线性系统唯一性使此构造与用 Jordan 结构得到的同初值表达一致。例 A 为二阶矩阵、第一行 (0,1)、第二行 (0,0)，则 A²=0，级数终止为 I+tA，直接求导即可回检。对不同矩阵 A、B，只有在 AB=BA 等条件下才可把 e<sup>t(A+B)</sup> 写成 e<sup>tA</sup>e<sup>tB</sup>；标量指数的交换性不能未经检查搬给矩阵。</p>
+  </section>
+
+  <section class="lesson-exercises" id="d29-03-7-q">
+    <h3>独立练习：先选择工具，再核条件与结论</h3>
+    <p>以下为自拟题。题目先独立完成，再展开解答。计算题须写区间，判断题须指出具体被违反的条件。</p>
+    <ol>
+      <li>
+        <p>缺项与端点：求 Σ<sub>k=1</sub><sup>∞</sup>(x−1)<sup>2k</sup>/(k4<sup>k</sup>) 的收敛域；求逐项求导后的收敛域，并说明两者为何不矛盾。</p>
+        <details><summary>核对解答</summary>
+          <p>令 y=(x−1)²/4≥0，原级数为 Σy<sup>k</sup>/k。当 |x−1|&lt;2 时 y&lt;1，绝对收敛；当 |x−1|&gt;2 时通项不趋0。两个端点 x=−1、3 都有 y=1，成为调和级数，故收敛域为 (−1,3)，R=2。把奇数次系数补0后使用根的上极限，也得到 L=1/2。</p>
+          <p>逐项求导为 Σ<sub>k=1</sub><sup>∞</sup>2(x−1)<sup>2k−1</sup>/4<sup>k</sup>。内部求和为 [(x−1)/2]/[1−(x−1)²/4]。端点每项分别是−1、1，均不趋0，所以导数级数的收敛域也是 (−1,3)。本题端点恰相同，定理只保证半径相同，不要求每次求导都改变端点。原内部和为 −ln(1−(x−1)²/4)，求导与所得有理式相同，完成回检。</p>
+        </details>
+      </li>
+      <li>
+        <p>积分、中心与端点：求 V(x)=Σ<sub>n=0</sub><sup>∞</sup>(−1)<sup>n</sup>x<sup>n</sup>/(n+1) 的实收敛域、内部和函数、V(0) 及收敛端点的和。说明哪一步用到了 Abel 定理。</p>
+        <details><summary>核对解答</summary>
+          <p>系数绝对比 (n+1)/(n+2)→1，R=1。x=−1 为正的调和级数，发散；x=1 为交错调和，条件收敛，故域为 (−1,1]。在 |x|&lt;1 内从0到 x 积分 1/(1+t)=Σ(−1)<sup>n</sup>t<sup>n</sup>，得到 Σ(−1)<sup>n</sup>x<sup>n+1</sup>/(n+1)=ln(1+x)。除 x 后，0&lt;|x|&lt;1 时 V=ln(1+x)/x。</p>
+          <p>x=0 回到原级数，V(0)=1，也与该商的极限相符。x=1 已先由交错判别收敛，Abel 才允许把内部和的极限 ln2 识别为端点和。若不先判端点，只给有理式或对数式补值，逻辑方向就颠倒了。</p>
+        </details>
+      </li>
+      <li>
+        <p>Taylor 辨析与误差：一个 C∞ 函数在0的各阶导数都为0，是否必在某邻域恒为0？另用 1−x²/2 估计 cos(1/10)，给出不超过 1/240000 的误差界，说明所用 Taylor 阶数。</p>
+        <details><summary>核对解答</summary>
+          <p>不必。f(0)=0、f(x)=e<sup>−1/x²</sup>（x≠0）是已证反例：每阶原点差商均为0，但任意非零邻点 f&gt;0。仅给导数不能代替余项趋0。</p>
+          <p>cos 在0的0至3阶导数值是1、0、−1、0，故三阶 Taylor 多项式仍为 1−x²/2。四阶导数为 cos，整段绝对值≤1，故 |cos(1/10)−199/200|≤(1/10)⁴/4!=1/240000。若只称二阶公式，直接得到的是三阶导数余项，不能不说明理由就改成四次方界；使用三阶且三次系数为0，正好补足这一点。</p>
+        </details>
+      </li>
+      <li>
+        <p>半区间延拓：在 0&lt;x&lt;ℓ 给 f(x)=1，ℓ&gt;0。分别求奇延拓的正弦系数与偶延拓的余弦系数，判断0、ℓ处的级数值，并说明哪种展开可全周期一致收敛。</p>
+        <details><summary>核对解答</summary>
+          <p>奇延拓是一般周期方波，a<sub>0</sub>=a<sub>n</sub>=0，b<sub>n</sub>=(2/ℓ)∫<sub>0</sub><sup>ℓ</sup>sin(nπx/ℓ)dx=2[1−(−1)<sup>n</sup>]/(nπ)。只有奇频率，级数为 (4/π)Σ<sub>k=0</sub><sup>∞</sup>sin((2k+1)πx/ℓ)/(2k+1)。0处与ℓ接缝均是一侧1、另一侧−1，所以和均为0。极限有跳跃，连续部分和不能全周期一致趋于它。</p>
+          <p>偶延拓恒为1，a<sub>0</sub>=2，a<sub>n</sub>=0（n≥1），b<sub>n</sub>=0。展开只有常数 a<sub>0</sub>/2=1，在0、ℓ和全周期都等于1，因而一致收敛。同一半区间数据给出不同端点，根源是延拓不同，不是 Fourier 系数不唯一。</p>
+        </details>
+      </li>
+      <li>
+        <p>投影、补点与振幅：对2π周期函数 f(x)=2+3cos x−2sin x，求全部非零实、复 Fourier 系数及其平方积分。若只把 f(0) 改为100，系数、0处的级数和与一致收敛到改后函数的可能性怎样变化？</p>
+        <details><summary>核对解答</summary>
+          <p>由正交性，a<sub>0</sub>=4，a<sub>1</sub>=3，b<sub>1</sub>=−2，其余实系数为0。复系数 c<sub>0</sub>=2，c<sub>1</sub>=(3+2i)/2，c<sub>−1</sub>=(3−2i)/2，其余0。实的一次频率振幅为√13，复系数模为√13/2，不是同一数。</p>
+          <p>平方积分归一化后为 (1/π)∫f²=4²/2+3²+(−2)²=21，所以原积分为21π。也可直接展开平方，用所有交叉项积分为0，常数平方积分8π、余弦平方9π、正弦平方4π，合计21π。</p>
+          <p>改一个点不改任何系数及平方积分。0处左右极限仍为5，级数和为5而非100。事实上 N≥1 的部分和就恒等于原三角多项式，故它一致趋于原函数，却不可能一致趋于改点后的函数：0处误差始终为95。这也说明平方平均不能识别有限补点。</p>
+        </details>
+      </li>
+      <li>
+        <p>Parseval 独立迁移：用例题6中 |x| 的系数，求 Σ<sub>k=0</sub><sup>∞</sup>1/(2k+1)⁴。另对 h(t)=2（0≤t≤1）、h(t)=−1（1&lt;t≤π），直接估计 ∫<sub>0</sub><sup>π</sup>h(t)sin(λt)dt，验证振荡估计。</p>
+        <details><summary>核对解答</summary>
+          <p>|x| 的 a<sub>0</sub>=π，奇频率 a<sub>2k+1</sub>=−4/[π(2k+1)²]，其余为0。函数平方为 x²，故 Parseval 给 2π²/3=π²/2+(16/π²)Σ1/(2k+1)⁴。因此该和为 (π²/16)(π²/6)=π⁴/96。注意此处左侧积分的是 |x|²，不是 x⁴；这与例题8所用函数不同。</p>
+          <p>λ≠0 时，所给振荡积分为 2(1−cos λ)/λ−(cos λ−cos(πλ))/λ=[2−3cos λ+cos(πλ)]/λ，绝对值≤6/|λ|→0。有限阶梯块的高度固定，才可令频率趋于无穷。这个直接估计是第九节阶梯逼近证明中的一个实例，不是以有限频率数值代替极限。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <section id="d29-03-7-s14">
+    <h3>十四、条件核对与下一章的连接</h3>
+    <ul>
+      <li>幂级数先认中心与真实次数，再求 R；零系数用根的上极限处理。0&lt;R&lt;∞ 的两个端点独立判断，R=0 保留中心，R=∞ 不另造有限端点。</li>
+      <li>逐项求导、积分先限制在半径内部的闭段；半径保留，端点重查。Taylor 系数只是候选，判等要让固定点或指定整段的余项趋0。</li>
+      <li>Fourier 先定完整周期或半区间延拓，再由有限投影求系数。实际常数项为 a<sub>0</sub>/2；一般周期同时改变频率、积分区间与归一化。</li>
+      <li>点值等号使用明确的收敛条件，跳点和接缝取周期左右均值。Parseval 使用平方平均逼近依据，不由单纯正交或逐点极限直接跳出。</li>
+      <li>复写法只是正负频率配对，实振幅为2|c<sub>n</sub>|。图像、近似小数与有限样点用于回检，不替代带无限量词的证明。</li>
+    </ul>
+    <p>下一章研究曲线、曲面上的累积以及定向边界。这里“先定义对象和误差，再判断可否交换运算”的方法仍会使用，但不能把本章只在内部紧区间成立的逐项运算，无条件搬到无界路径或反常积分上。</p>
+    <h4>参考阅读与范围说明</h4>
+    <p>本章为原创讲解。参考阅读为公开笔记 <a href="https://raw.githubusercontent.com/ReichtumQian/NotesOnMathematicalAnalysis/main/Power_Series.tex">《幂级数》全文</a>及 <a href="https://raw.githubusercontent.com/ReichtumQian/NotesOnMathematicalAnalysis/main/Fourier_Series.tex">《傅里叶级数》全文</a>。这里对余项、归一化与收敛条件逐项给出证明，不以参考链接代替论证，也不据此声称与某版纸本教材逐页对齐。</p>
+  </section>
+<figure class="math-lab" id="lab-book-03-ch7" data-model="fourier" aria-labelledby="lab-title-book-03-ch7"><figcaption id="lab-title-book-03-ch7"><strong>正交投影与跳点中值</strong>：增加奇次正弦项，观察有限和在跳点趋向左右极限平均。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="正交投影与跳点中值静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 80 220 H 190 V 70 H 300 V 220 H 410 V 70 H 480" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">正交投影与跳点中值</text></svg><div class="plot27" data-model="fourier" aria-label="正交投影与跳点中值互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：Dirichlet收敛还需函数条件，有限项不等于无穷级数。</p></figure></section><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch7" data-title="第7章 幂级数、端点与傅里叶表示"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l443" data-searchable="">第7章 幂级数、端点与傅里叶表示</h2><div class="reading-actions20"><a href="book-03-ch7.html#math20-03-7">本章动手练习</a><a href="book-03-ch7.html#example20-03-471">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch7-prerequisite24"><h3 id="book-03-ch7-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch7-prerequisite24-p1">上一章把函数项级数的收敛归结为部分和函数的极限，并用一致误差区分逐点收敛和一致收敛。一致收敛要求同一个项数门槛控制整个指定集合；M判别法则用一个与位置无关的收敛数项级数控制所有尾部。这是本章研究一整段展开式的基础，不能只检验几个代入点。</p><p id="book-03-ch7-prerequisite24-p2">短算一次：在|x|≤1/2上，几何级数Σ_{n=0}^∞x^n取到N次幂后的尾部绝对值不超过Σ_{n=N+1}^∞(1/2)^n=2^(−N)。所以整段可以共用误差界。上一章还证明，在有限闭区间上，可积函数列一致收敛时，积分误差至多为区间长度乘一致误差；连续函数的一致极限仍连续。这些结论将让本章在远离收敛边界的闭区间上逐项积分，并讨论和函数的连续性。</p><p id="book-03-ch7-recap25-3">求导的条件更强：上一章要求导数列一致收敛，再加原函数列在一点收敛。例如sin(nx)/n虽以1/n的一致误差趋0，导数在0却恒为1；不能据原式一致就交换求导。本章将为幂级数的导数建立共同上界，分别求半径与端点，再用余项检验泰勒级数是否真正等于函数；傅里叶表示则先由有限正交投影求系数，再证明点值收敛。专升本主线先掌握这些实函数方法，复指数、复系数和矩阵级数保留为选读延伸，不作为实展开的先修条件。</p><!--V27:BEGIN point-book-03-ch7-point-1-->
 <section class="visual26" id="v26-book-03-ch7-point-1" data-kind="concept" aria-labelledby="v26-title-book-03-ch7-point-1"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch7-point-1">收敛半径</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch7-point-1">幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="收敛半径"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>Σxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch7","kind":"concept","after":"book-03-ch7-recap25-3","title":"收敛半径","intro":"幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"收敛半径\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003eΣxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"Σxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。","nodes":[{"label":"概念","note":"幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。"},{"label":"例子","note":"Σxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。"},{"label":"条件","note":"比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"Σxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。","nodes":[{"label":"概念","note":"幂级数Σcₙ(x−a)ⁿ有半径R：内部绝对收敛，外部发散，端点各自判断。根值上极限或系数比可算R。"},{"label":"例子","note":"Σxⁿ除以n，系数比趋1，R=1；x=1发散，x=−1交错收敛。"},{"label":"条件","note":"判断时先核对：比值判别极限为1不判端点；内部收敛不等于全开区间一致收敛。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>
 <!--V27:END point-book-03-ch7-point-1--><!--V27:BEGIN point-book-03-ch7-point-6-->
 <section class="visual26" id="v26-book-03-ch7-point-6" data-kind="concept" aria-labelledby="v26-title-book-03-ch7-point-6"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch7-point-6">理论延伸：复指数与矩阵级数</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch7-point-6">复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="理论延伸：复指数与矩阵级数"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>非主线先修；矩阵级数结论须有共同范数界并逐项验证。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>非主线先修；矩阵级数结论须有共同范数界并逐项验证。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch7","kind":"concept","after":"book-03-ch7-recap25-3","title":"理论延伸：复指数与矩阵级数","intro":"复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"非主线先修；矩阵级数结论须有共同范数界并逐项验证。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"理论延伸：复指数与矩阵级数\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003e矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e非主线先修；矩阵级数结论须有共同范数界并逐项验证。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"非主线先修；矩阵级数结论须有共同范数界并逐项验证。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。","nodes":[{"label":"概念","note":"复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。"},{"label":"例子","note":"矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。"},{"label":"条件","note":"非主线先修；矩阵级数结论须有共同范数界并逐项验证。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。","nodes":[{"label":"概念","note":"复指数、复傅里叶及矩阵指数保留为理论延伸；先修复数与绝对收敛、矩阵范数及系统解。专升本主线先掌握实幂级数。"},{"label":"例子","note":"矩阵项满足‖Aⁿtⁿ除以n!‖≤(‖A‖|t|)ⁿ除以n!，有限区间可用指数级数控制。"},{"label":"条件","note":"判断时先核对：非主线先修；矩阵级数结论须有共同范数界并逐项验证。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>

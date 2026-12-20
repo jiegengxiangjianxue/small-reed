@@ -245,7 +245,7 @@
     }
     function initialize() {
         document.querySelectorAll('.plot27[data-model]').forEach(root => {
-            try { mount(root); } catch (error) {
+            try { mount(root); if (root.previousElementSibling) root.previousElementSibling.classList.add('math-lab-fallback-hidden'); } catch (error) {
                 const message = document.createElement('p');
                 message.className = 'live27'; message.setAttribute('aria-live', 'polite');
                 message.textContent = '图形加载失败：' + String(error.message || error);

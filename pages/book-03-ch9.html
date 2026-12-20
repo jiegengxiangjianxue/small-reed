@@ -1,6 +1,290 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第9章 含参积分：有限差商、无穷尾部与欧拉积分 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-03-ch9" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a aria-current="page" href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch9" data-title="第9章 含参积分：有限差商、无穷尾部与欧拉积分"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l632" data-searchable="">第9章 含参积分：有限差商、无穷尾部与欧拉积分</h2><div class="reading-actions20"><a href="book-03-ch9.html#math20-03-9">本章动手练习</a><a href="book-03-ch9.html#example20-03-656">本章例题</a><a href="book-03-ch9.html#note21-03-9-7">方法课堂</a></div></header><section class="prerequisite24" id="book-03-ch9-prerequisite24"><h3 id="book-03-ch9-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch9-prerequisite24-p1">第8章已经区分了沿弧长的标量积分与有方向的环流、通量。交换坐标时，第一类积分要核曲线点集与弧长元是否保持；第二类积分还要核走向。使用Green、Gauss、Stokes公式时，则必须检查边界、定向及场在所需邻域的光滑性，不能跨过内部奇点。这里承接的是先检查对象和条件的做法，不是把曲面积分公式当成本章的计算工具。</p><p id="book-03-ch9-prerequisite24-p2">复算两个具体结论。半径3的第一象限圆弧上，交换坐标保持点集和弧长元，4x²+2y²可平均为3(x²+y²)=27；弧长是3π/2，积分为81π/2。另一方面，场F=(−y/(x²+y²),x/(x²+y²))沿单位圆取x=cos t、y=sin t，0≤t≤2π，被积式为dt，环流是2π；原点未定义，不能拿整个圆盘套Green公式。这说明可计算、可交换和可套定理，是必须分别核查的事。</p><p id="book-03-ch9-recap25-3">本章研究把参数放进被积函数或上下限后，所得积分怎样随参数变化。实际先修是一元积分基本定理、中值定理、分部积分、反常积分的分别截断，以及第6章的一致误差：同一个误差界要覆盖整个指定集合。专升本主线先掌握正常含参积分的连续、参数积分与求导，以及反常情形的共同尾部核查；随后完整学习Gamma、Beta的定义、收敛端点和计算。统一振荡判别、特殊函数的参数性质和换元证明保留为大学层次的深化，不把它们前置为入门门槛。</p><!--V27:BEGIN point-book-03-ch9-point-3-->
+<body class="site" data-page-id="book-03-ch9" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a aria-current="page" href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-03-9" data-chapter="book-03-ch9" aria-labelledby="d29-03-9-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-03-9-title">含参积分：有限差商、无穷尾部与欧拉积分</h2>
+    <p>把参数放进积分之后，积分值是否连续，能否对参数求导，两个积分能否交换次序？本章把这些问题分别化为可检验的误差估计，再用它们建立Gamma函数和Beta函数。总积分存在只是起点，不是所有交换运算的通行证。</p>
+  </header>
+
+  <section id="d29-03-9-s1">
+    <h3>一、积分变量被累积，参数留下成为新输入</h3>
+    <p>先看一族随外部数值变化的密度。设x是位置，a是温度，把f(x,a)=ax²沿0≤x≤1累积，得到I(a)=∫₀¹ax²dx=a/3。一次积分中固定a、改变x，因此x叫<strong>积分变量</strong>，a叫<strong>参数</strong>；积分完成后，a又是函数I的自变量。参数不是永远不变，只是在关于x的那次积分中保持不变。</p>
+    <p>一般地，若对每个a∈E，x↦f(x,a)在指定区间上可积，就把I(a)=∫f(x,a)dx称为含参积分。E表示允许的参数集合，必须与定义一起给出。积分变量可以改名，例如∫₀¹ax²dx=∫₀¹at²dt；不能顺手把参数a也换成t，那会改变函数族。记f<sub>a</sub>(x,a)=∂f(x,a)/∂a，表示固定x后对a求偏导；它不是对x求导。例如f=ax²时，f<sub>a</sub>=x²，而f<sub>x</sub>=2ax。</p>
+    <p>参数也可以只出现在积分限中。J(a)=∫₀ᵃx²dx仍是含参积分，且由一元微积分基本定理，J′(a)=a²。总量的变化既可能来自密度变化，也可能来自边界移动；这两种来源稍后会同时出现在Leibniz公式中。</p>
+    <p>第8章曲线曲面积分已经说明：第一类积分要看弧长或面积，第二类积分还要看定向；套用边界定理前必须检查奇点与光滑性。本章承接这种先分清对象、再核条件的做法，不把边界定理当成含参求导工具。真正直接使用的是上册的一元中值定理、分部积分、积分基本定理与反常积分定义，以及本册第6章的结论：有限区间上一致收敛允许交换积分；导数交换则需要额外条件。</p>
+    <p>学习主线先处理有限固定区间的连续性、参数积分与参数求导，再处理变上下限和共同尾部。统一振荡判别、欧拉积分的参数性质与二维换元证明作为理论深化完整保留。这里的层次安排不是官方考纲覆盖声明。</p>
+  </section>
+
+  <section id="d29-03-9-s2">
+    <h3>二、有限区间的连续性与参数积分：共同误差乘有限长度</h3>
+    <p>设c&lt;d，参数a在闭区间K=[α,β]中，I(a)=∫<sub>c</sub><sup>d</sup>f(x,a)dx。若f在闭矩形[c,d]×K上<strong>联合连续</strong>，即(x,a)同时趋近某点时函数值趋近该点的值，那么I在K上连续。端点处的连续按K内单侧趋近理解。联合连续是这一定理的充分条件，不是所有积分函数连续的必要条件。</p>
+    <p>证明的关键是紧矩形上的一致连续性。固定a₀∈K，记M(a)=sup<sub>x∈[c,d]</sub>|f(x,a)−f(x,a₀)|，其中sup表示最小上界。一致连续性保证a→a₀时M(a)→0，因此</p>
+    <p>|I(a)−I(a₀)|≤∫<sub>c</sub><sup>d</sup>|f(x,a)−f(x,a₀)|dx≤(d−c)M(a)→0。</p>
+    <p>这里同一个参数邻域要控制全部x；只对每个x各找一个邻域，未必能使上确界趋零。有限长度d−c也承担了实际工作，不能在无穷区间上把它换成一个不存在的有限常数。</p>
+    <h4>参数积分为什么可以换序</h4>
+    <p>仍设f在上述闭矩形连续。此时两个累次积分均存在，并有</p>
+    <p>∫<sub>α</sub><sup>β</sup>[∫<sub>c</sub><sup>d</sup>f(x,a)dx]da=∫<sub>c</sub><sup>d</sup>[∫<sub>α</sub><sup>β</sup>f(x,a)da]dx。</p>
+    <p>把[α,β]分成小段，宽度记为Δa<sub>j</sub>，每段选点ξ<sub>j</sub>，最大段长为η。设ω(η)是在相同x、参数距离不超过η时函数差绝对值的上确界，则ω(η)→0。参数方向的黎曼和与积分之差，对全部x都不超过(β−α)ω(η)。有限和可与x积分交换，于是ΣI(ξ<sub>j</sub>)Δa<sub>j</sub>=∫Σf(x,ξ<sub>j</sub>)Δa<sub>j</sub>dx。右边与目标累次积分的差不超过(d−c)(β−α)ω(η)；左边趋于∫I(a)da，等式由此成立。</p>
+    <p>小例取f(x,a)=ax²，0≤x≤1、0≤a≤2。先对x积分得到a/3，再对a积分为2/3；反过来先对a积分得到2x²，再对x积分仍为2/3。等值来自矩形连续性与有限误差估计，不是任意两个积分符号都能交换。</p>
+    <aside class="lesson-pitfall">
+      <h4>反例1：每一点的函数值都趋零，面积仍可保持为1</h4>
+      <p>在0≤x≤1上，令f(x,0)=0；当0&lt;a≤1时，在0≤x≤a内令f(x,a)=6x(a−x)/a³，在a&lt;x≤1内令f(x,a)=0。每个固定a的x函数都连续。固定x&gt;0后，只要a&lt;x就有f(x,a)=0；x=0处也恒为0，所以对每个x都有f(x,a)→0。</p>
+      <p>但令x=at，得到∫₀¹f(x,a)dx=6∫₀¹t(1−t)dt=1，而∫₀¹f(x,0)dx=0。尖峰宽度为a，在x=a/2处高度为3/(2a)，函数族不在包含(0,0)的闭矩形上联合连续。此例反驳“点态极限足以交换有限区间积分”，不反驳已经证明的联合连续定理。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-9-s3">
+    <h3>三、固定有限区间求导：真正要收敛的是差商</h3>
+    <p>设a₀是参数域内点，在包含a₀的某个闭邻域K上，f与f<sub>a</sub>都在[c,d]×K连续。则I(a)=∫<sub>c</sub><sup>d</sup>f(x,a)dx在a₀可导，且I′(a₀)=∫<sub>c</sub><sup>d</sup>f<sub>a</sub>(x,a₀)dx。要用此公式，先确认求的是参数偏导，且参数邻域没有越出定义域。</p>
+    <p>证明从有限差商出发。对足够小且非零的h，令q<sub>h</sub>(x)=[f(x,a₀+h)−f(x,a₀)]/h，则[I(a₀+h)−I(a₀)]/h=∫q<sub>h</sub>(x)dx。对固定x应用一元中值定理，存在θ=θ(x,h)∈(0,1)，使q<sub>h</sub>(x)=f<sub>a</sub>(x,a₀+θh)。中间参数通常随x改变，不能声称全区间有同一个θ。</p>
+    <p>尽管θ不同，始终有|θh|≤|h|。f<sub>a</sub>在紧矩形一致连续，故sup<sub>x</sub>|q<sub>h</sub>(x)−f<sub>a</sub>(x,a₀)|→0。把这份共同误差乘以d−c，就得到差商积分的极限。<strong>求导交换的依据是差商一致趋近，不只是原函数连续。</strong></p>
+    <section class="lesson-example" id="d29-03-9-e1">
+      <h4>例题1：显式公式出现0/0，积分函数仍有导数</h4>
+      <p>设I(a)=∫₀¹e<sup>ax</sup>dx，a∈ℝ，求I(0)、I′(0)，并写出a≠0时的显式式。</p>
+      <p>择法：直接公式在0处需要补值；有限区间参数求导能直接处理该点。先核条件，再用显式式回检。</p>
+      <ol>
+        <li>任取有界参数邻域，e<sup>ax</sup>与参数偏导xe<sup>ax</sup>在它和[0,1]的乘积上连续。因此可用刚证的求导定理。</li>
+        <li>由原定义，I(0)=∫₀¹1dx=1；I′(0)=∫₀¹xdx=1/2。</li>
+        <li>a≠0时，对x积分得到I(a)=(e<sup>a</sup>−1)/a。用上册带余项的Taylor公式，e<sup>a</sup>=1+a+a²/2+O(a³)，从而I(a)=1+a/2+O(a²)，其中O(a²)表示余项绝对值不超过某个常数乘a²。</li>
+      </ol>
+      <p>回检：显式式的极限与线性项分别给1和1/2，与积分法一致。常见错因是把显式式在a=0的0/0误认成原函数未定义，或把f<sub>a</sub>=xe<sup>ax</sup>错写成f<sub>x</sub>=ae<sup>ax</sup>。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-9-s4">
+    <h3>四、Leibniz公式：内部变化加两条有向边界</h3>
+    <p>考虑H(a)=∫<sub>u(a)</sub><sup>v(a)</sup>f(x,a)dx。假设u、v在a₀附近可导，且f、f<sub>a</sub>在一个覆盖该邻域所有积分区间的有限闭矩形上连续。则</p>
+    <p>H′(a)=∫<sub>u(a)</sub><sup>v(a)</sup>f<sub>a</sub>(x,a)dx+f(v(a),a)v′(a)−f(u(a),a)u′(a)。</p>
+    <p>这叫变上下限的Leibniz求导公式。第一项记录原区间内密度的变化，第二项记录上界移动，第三项记录下界移动。积分采用有向约定，∫<sub>b</sub><sup>a</sup>=−∫<sub>a</sub><sup>b</sup>，因此公式不要求始终u(a)&lt;v(a)。</p>
+    <p>写u=u(a)、v=v(a)，把H(a+h)−H(a)严格拆成三项：旧区间上的∫<sub>u</sub><sup>v</sup>[f(x,a+h)−f(x,a)]dx，加上∫<sub>v</sub><sup>v(a+h)</sup>f(x,a+h)dx，再减去∫<sub>u</sub><sup>u(a+h)</sup>f(x,a+h)dx。除以h后，第一项用上一节定理。</p>
+    <p>以上边界为例，减去f(v,a)[v(a+h)−v]后，误差绝对值不超过|v(a+h)−v|乘小条上|f(x,a+h)−f(v,a)|的上确界。连续性使上确界趋零，可导性使|v(a+h)−v|/|h|有界，故除h后的误差趋零。下边界同理并保留减号。即使某次边界位移为0，也无需除以小条宽度，估计仍成立。</p>
+    <section class="lesson-example" id="d29-03-9-e2">
+      <h4>例题2：上下界交叉时，不额外猜测正负号</h4>
+      <p>对实参数a，求H(a)=∫<sub>a</sub><sup>a²</sup>(x+a)dx的导数，并直接积分核对。</p>
+      <p>择法：两个端点和被积函数都含a，必须保留三项。多项式在有限局部矩形光滑，任意实a处均满足条件。</p>
+      <ol>
+        <li>内部项为∫<sub>a</sub><sup>a²</sup>1dx=a²−a。</li>
+        <li>上界项为f(a²,a)·2a=(a²+a)2a；下界项为−f(a,a)·1=−2a。</li>
+        <li>合并得到H′(a)=2a³+3a²−3a。</li>
+        <li>直接积分：H(a)=[x²/2+ax]<sub>a</sub><sup>a²</sup>=a⁴/2+a³−3a²/2，求导得到同一结果。</li>
+      </ol>
+      <p>回检：a=0或a=1时积分区间退化，但邻近区间仍在变化，不能据H(0)=H(1)=0就断言这两点导数都为0。公式给H′(0)=0、H′(1)=2，与多项式一致。若只积f<sub>a</sub>，会漏掉两条边界贡献。</p>
+  </section>
+  </section>
+
+  <section id="d29-03-9-s5">
+    <h3>五、反常积分一致收敛：同一个截断位置控制所有参数</h3>
+    <p>若积分上限为无穷，先假设对每个a∈E，f(·,a)在每个有限[c,B]上可积。定义截断函数I<sub>B</sub>(a)=∫<sub>c</sub><sup>B</sup>f(x,a)dx。固定a后，若B→∞时I<sub>B</sub>(a)有有限极限I(a)，就称反常积分逐参数收敛。此时截断阈值可以依赖a。</p>
+    <p>若每个I(a)存在，且任给ε&gt;0，都存在一个B₀，使所有a∈E与所有B≥B₀同时满足|I(a)−I<sub>B</sub>(a)|&lt;ε，就称该反常积分在E上<strong>一致收敛</strong>。控制对象是|∫<sub>B</sub><sup>∞</sup>f(x,a)dx|，即带符号尾积分的绝对值，不是先把f取绝对值再积分；后一种要求更强。</p>
+    <p>等价的统一柯西准则是：任给ε&gt;0，存在B₀，使全部a∈E以及C&gt;B≥B₀都有|∫<sub>B</sub><sup>C</sup>f(x,a)dx|&lt;ε。必要性来自两份截断误差相加；证明充分性时先固定a，用实数完备性得到各自极限，再在共同尾段估计中令C→∞，便得到共同尾界。要保持严格小于ε，可先用ε/2作柯西误差。</p>
+    <p>若0也是奇端，例如∫₀<sup>∞</sup>，须选内部点1，分别定义∫₀¹与∫₁<sup>∞</sup>。一致收敛也要分别控制小端|∫₀<sup>δ</sup>f|和远尾|∫<sub>B</sub><sup>∞</sup>f|。不能只取δ=1/B，让两端可能的发散抵消；那只检查了一条特别的截断路径。</p>
+    <h4>可积支配给出一份共同尾界</h4>
+    <p>若存在不依赖a的非负函数g，使|f(x,a)|≤g(x)，g在每个内部有限段可积，且相关反常端的∫g有限，则|∫<sub>B</sub><sup>C</sup>f|≤∫<sub>B</sub><sup>∞</sup>g→0。于是积分在E上一致收敛。这通常称为含参积分的M判别。g可以依赖x，不可依赖准备共同控制的a；每个a各有一个g<sub>a</sub>不够。</p>
+    <p>例如对a∈[0,3]、x≥1，有0≤1/(a²+x²)≤1/x²，所以从B≥1开始的尾误差不超过1/B。无需先求含a的原函数，也不必除以可能为0的a。M判别只是充分条件；找不到g并不自动说明不一致，振荡抵消还会提供别的控制办法。</p>
+    <aside class="lesson-pitfall">
+      <h4>反例2：积分总值相同，甚至被积函数一致趋零，也没有共同截断</h4>
+      <p>令f(x,a)=ae<sup>−ax</sup>，x≥0、0&lt;a≤1。每个固定a的积分为1，截去[0,B]后的尾部为e<sup>−aB</sup>。对任意B&gt;0，取a<sub>B</sub>=1/(B+1)，则尾部大于e<sup>−1</sup>，所以不存在共同截断阈值。若把参数缩为[1/2,1]，尾部≤e<sup>−B/2</sup>，才恢复一致收敛。</p>
+      <p>进一步补f(x,0)=0。f在每个有限截断矩形上联合连续，而且sup<sub>x≥0</sub>|ae<sup>−ax</sup>|=a→0，可是积分由a&gt;0时的1跳到a=0时的0。无穷区间上，被积函数一致趋近本身也不足以交换积分；还缺共同尾部或可积支配。此例不反驳有限长度乘一致误差的论证。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-9-s6">
+    <h3>六、振荡可以控制尾部：统一Dirichlet与Abel判别</h3>
+    <p>绝对值上界不好用时，可保留振荡的正负抵消。设A(T,a)=∫<sub>c</sub><sup>T</sup>f(x,a)dx，并对全部T≥c、a∈E有共同界|A(T,a)|≤M。若b(x,a)关于x连续可微且单调，并且sup<sub>a∈E</sub>|b(B,a)|→0，则∫<sub>c</sub><sup>∞</sup>f(x,a)b(x,a)dx在E上一致收敛。这是一个可直接使用的统一Dirichlet判别版本。单调指随积分变量x单调，不是随参数a单调。</p>
+    <p>证明要估计任意尾段。记F<sub>B</sub>(x,a)=A(x,a)−A(B,a)，则|F<sub>B</sub>|≤2M且F<sub>B</sub>(B,a)=0。分部积分得到∫<sub>B</sub><sup>C</sup>fb=F<sub>B</sub>(C,a)b(C,a)−∫<sub>B</sub><sup>C</sup>F<sub>B</sub>b<sub>x</sub>dx。单调且趋零使b保持同一符号，并有∫<sub>B</sub><sup>C</sup>|b<sub>x</sub>|dx=|b(B,a)|−|b(C,a)|。所以尾段绝对值≤2M|b(B,a)|，对a取上确界即趋零。</p>
+    <p>统一Abel判别换一组条件：∫f已在E上一致收敛，b关于x单调，且对全部x、a有|b(x,a)|≤K。此时∫fb也一致收敛。不要求b趋零。</p>
+    <p>为看清证明，先取足够远的B，使所有x≥B、a∈E都有|F<sub>B</sub>(x,a)|≤η。若b连续可微，同一分部式给尾段≤ηK+η∫|b<sub>x</sub>|≤3Kη，因为一个有界单调函数的总变差至多2K。若b仅单调，把其有界取值分成足够细的小档，用单调阶梯函数逼近。有限分部求和给出相同估计：末项系数的绝对值≤K，相邻系数差的绝对值之和≤2K。固定有限尾段上逼近误差乘∫|f|趋零，故3Kη仍成立。最后令η任意小，得到统一柯西准则。</p>
+    <section class="lesson-example" id="d29-03-9-e3">
+      <h4>例题3：原积分一致收敛，形式导数积分却发散</h4>
+      <p>研究I(a)=∫₁<sup>∞</sup>sin(ax)/x dx，先取a∈[α,β]，0&lt;α≤β。证明一致收敛，再判断能否直接把参数求导移入积分号。</p>
+      <p>择法：绝对值比较会失去振荡抵消，应先控制正弦的原始积分，再用1/x单调趋零。</p>
+      <ol>
+        <li>A(T,a)=(cos a−cos(aT))/a，所以|A(T,a)|≤2/α。统一Dirichlet判别给任意尾段的界4/(αB)，令C→∞也得到尾积分界。</li>
+        <li>若把参数扩大到全部a&gt;0，随B≥1取a=1/B，则∫<sub>B</sub><sup>2B</sup>sin(ax)/x dx=∫₁²sin u/u du。该数至少为min(sin1,sin2)/2&gt;0，统一柯西准则失败。正下界α不可删除。</li>
+        <li>形式参数偏导为cos(ax)，而∫₁<sup>T</sup>cos(ax)dx=[sin(aT)−sin a]/a，对固定a&gt;0也无极限。因此不能写I′(a)=∫₁<sup>∞</sup>cos(ax)dx。</li>
+        <li>这不表示I不可导。先在有限段令u=ax，再取反常极限，得I(a)=∫<sub>a</sub><sup>∞</sup>sin u/u du。固定a₀&gt;0，有I(a)−I(a₀)=−∫<sub>a₀</sub><sup>a</sup>sin u/u du，所以I′(a)=−sin a/a。</li>
+      </ol>
+      <p>回检：导数是普通有限端点变化给出的，不是发散积分的某种赋值。此例也说明M判别不必要：固定a&gt;0，|sin(ax)|/x在每个正弦半波中取一段|sin|≥1/2的区间，其积分下界形成发散的调和型级数，绝对积分发散，但原振荡积分仍可一致收敛。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-9-s7">
+    <h3>七、反常情形的连续、参数积分与求导要分层核查</h3>
+    <h4>原积分的共同尾部支持连续与参数积分</h4>
+    <p>设f在每个[c,B]×K上连续，反常积分I(a)在K=[α,β]上一致收敛。固定a₀，先取共同B，使I(a)与I<sub>B</sub>(a)、I(a₀)与I<sub>B</sub>(a₀)的差各小于ε/3；再用有限区间连续性使|I<sub>B</sub>(a)−I<sub>B</sub>(a₀)|&lt;ε/3。三项相加，I连续。若只研究内部一点，条件只需在该点的某个闭参数邻域成立，不必覆盖整个参数域。</p>
+    <p>同样条件还给∫<sub>α</sub><sup>β</sup>I(a)da=∫<sub>c</sub><sup>∞</sup>[∫<sub>α</sub><sup>β</sup>f(x,a)da]dx。先在有限矩形换序，再用误差界(β−α)sup<sub>a∈K</sub>|I(a)−I<sub>B</sub>(a)|→0取极限。这个证明同时建立右边反常积分的存在，不要求原积分绝对收敛。</p>
+    <h4>求导的一组条件：偏导积分一致收敛，加原积分一点收敛</h4>
+    <p>再假设f、f<sub>a</sub>在每个有限截断矩形连续，J<sub>B</sub>(a)=∫<sub>c</sub><sup>B</sup>f<sub>a</sub>(x,a)dx在K上一致趋于J(a)，且原积分在某个a*∈K收敛。则原积分在K上一致收敛，并在K内部满足I′(a)=J(a)。端点只作相应单侧结论。</p>
+    <p>对有限B，由已证求导公式及积分基本定理，I<sub>B</sub>(a)=I<sub>B</sub>(a*)+∫<sub>a*</sub><sup>a</sup>J<sub>B</sub>(t)dt。右边与I(a*)+∫<sub>a*</sub><sup>a</sup>J(t)dt的差不超过|I<sub>B</sub>(a*)−I(a*)|+(β−α)sup|J<sub>B</sub>−J|，一致趋零。J是连续函数的一致极限，所以连续；对所得极限式求导，就有I′=J。这是第6章“导数列一致收敛加一点收敛”的连续截断版本。</p>
+    <h4>更易核查的条件：给参数偏导一份共同可积上界</h4>
+    <p>在a₀的闭邻域内，若|f<sub>a</sub>(x,a)|≤g(x)，且∫g有限，再加原积分在a₀收敛，就满足上一组条件。中值定理还直接给|f(x,a)−f(x,a₀)|≤|a−a₀|g(x)，说明相邻参数的原积分确实存在。控制原函数与控制参数偏导是两个不同任务，不能相互代替。</p>
+    <p>仍令q<sub>h</sub>为参数差商。中值定理给|q<sub>h</sub>|≤g，而|f<sub>a</sub>(x,a₀)|≤g。因此</p>
+    <p>|∫<sub>c</sub><sup>∞</sup>[q<sub>h</sub>−f<sub>a</sub>(x,a₀)]dx|≤|∫<sub>c</sub><sup>B</sup>[q<sub>h</sub>−f<sub>a</sub>(x,a₀)]dx|+2∫<sub>B</sub><sup>∞</sup>g(x)dx。</p>
+    <p>先依ε选B压小尾项，再固定这个B令h→0，有限段差商一致趋近使首项趋零。若还有0端奇性，有限中段改为[δ,B]，再加2∫₀<sup>δ</sup>g；δ与B都先选定，之后才令h趋零。这份论证说明支配条件究竟用在哪里，并未把尚未建立的交换规则当作前提。</p>
+    <section class="lesson-example" id="d29-03-9-e4">
+      <h4>例题4：指数参数积分的局部求导与统一尾误差</h4>
+      <p>对a&gt;0，令L(a)=∫₀<sup>∞</sup>e<sup>−ax</sup>dx，求L′(a)，进而计算∫₀<sup>∞</sup>xe<sup>−ax</sup>dx，并比较局部与全参数范围。</p>
+      <p>择法：原积分容易算，但仍要核查求导交换；指数提供可计算的共同支配。</p>
+      <ol>
+        <li>先在[0,B]积分，再取B→∞，得到L(a)=1/a。固定a₀&gt;0，在小邻域a≥a₀/2内，有|f<sub>a</sub>|=xe<sup>−ax</sup>≤xe<sup>−a₀x/2</sup>。</li>
+        <li>对k=a₀/2&gt;0，分部积分给∫₀<sup>B</sup>xe<sup>−kx</sup>dx=1/k²−e<sup>−kB</sup>(B/k+1/k²)，故共同上界的积分为1/k²=4/a₀²，有限。</li>
+        <li>所以L′(a)=−∫₀<sup>∞</sup>xe<sup>−ax</sup>dx。再对L(a)=1/a求导，得到∫₀<sup>∞</sup>xe<sup>−ax</sup>dx=1/a²。</li>
+        <li>若a≥α&gt;0，原积分尾部为e<sup>−aB</sup>/a≤e<sup>−αB</sup>/α；导数积分尾部也可用e<sup>−αB</sup>(B/α+1/α²)控制。若参数是全部a&gt;0，取a=1/B，原尾部为B/e，不一致。</li>
+      </ol>
+      <p>回检：直接分部所得矩积分与参数求导一致。a=0时原被积函数恒为1，原积分发散，不能把a&gt;0的公式延伸到0。局部每点可导不等于整个正半轴有共同尾界；继续求高阶参数导数时，每多一个x因子都要重新核可积控制。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-9-s8">
+    <h3>八、先证原式存在，再用参数把对数积分化简</h3>
+    <section class="lesson-example" id="d29-03-9-e5">
+      <h4>例题5：对数分母与参数初值共同确定积分</h4>
+      <p>计算F(a)=∫₀¹(x<sup>a</sup>−1)/ln x dx，a&gt;−1。其中x=1按可去极限补值，x=0按需要作反常积分。</p>
+      <p>择法：对x求原函数不便；对参数a求导会消去ln x。不过必须先证明F存在，不能直接给未知函数写导数。</p>
+      <ol>
+        <li>对0&lt;x&lt;1，对t积分得到(x<sup>a</sup>−1)/ln x=∫₀ᵃx<sup>t</sup>dt。x→1时右边趋a，因此x=1的补值是a。该恒等式对负a也成立，此时参数积分按有向约定取值。</li>
+        <li>固定任意a₀&gt;−1，取包含0与a₀附近参数的有限区间，使其中所有t≥ρ&gt;−1。设参数路径长度最多为C，则原被积函数绝对值≤Cx<sup>ρ</sup>，而∫₀¹x<sup>ρ</sup>dx=1/(ρ+1)&lt;∞。所以原积分在邻域内存在。</li>
+        <li>参数偏导为x<sup>a</sup>。局部参数仍满足a≥ρ，故x<sup>a</sup>≤x<sup>ρ</sup>，满足小端共同可积支配。于是F′(a)=∫₀¹x<sup>a</sup>dx=1/(a+1)。</li>
+        <li>在连通区间(−1,∞)上积分导数，并用F(0)=0确定常数，得到F(a)=ln(a+1)。</li>
+      </ol>
+      <p>回检：a=1时被积函数非负，ln2也为正；−1&lt;a&lt;0时分子正、分母负，结果ln(a+1)为负。常见错因是漏掉初值，或把x=1的可去点与x=0的反常端混成一件事。a=−1时令x=e<sup>−u</sup>，原积分化为∫₀<sup>∞</sup>(1−e<sup>−u</sup>)/u du，远端发散，边界不能代入。</p>
+    </section>
+    <p>同一个例子也可走参数积分换序：F(a)=∫₀ᵃ[∫₀¹x<sup>t</sup>dx]dt。a&gt;0时参数路径在[0,a]，a&lt;0时先改为−∫<sub>a</sub>⁰；两种情形都由上面的x<sup>ρ</sup>给共同尾控。然后得到∫₀ᵃdt/(t+1)=ln(a+1)。两条路线各有自己的交换依据，不能因答案相同就省掉条件。</p>
+    <p>一个直接推论是：a,b&gt;−1时，∫₀¹(x<sup>a</sup>−x<sup>b</sup>)/ln x dx=ln[(a+1)/(b+1)]。这里拆成F(a)−F(b)合法，因为两个F积分各自已证收敛；并非任意收敛差式都能拆开。</p>
+  </section>
+
+  <section id="d29-03-9-s9">
+    <h3>九、换极限、求导、换序与逐项积分控制的不是同一个对象</h3>
+    <p>本章已给出几种足够安全的规则。普通参数极限可用有限中段上的一致趋近，加反常端共同尾部；若有一份可积g支配全部被积函数，尾部便自动受控。这是本章在通常反常积分框架中证明的支配路线，不需要预先调用更一般的积分理论。</p>
+    <p>参数积分换序在有限参数区间上，可用原积分的一致尾部；参数求导则改查差商，或者查参数偏导积分一致收敛并保留一点原积分收敛。例题3说明原积分一致收敛仍不足以把导数移入。这些都是充分条件，不满足某一条件不等于结论必定失败，只表示这条证明路线不能直接使用。</p>
+    <p>“逐项”还涉及一个新的无限编号。若f=Σu<sub>n</sub>，先对有限和S<sub>N</sub>=Σ<sub>n=1</sub><sup>N</sup>u<sub>n</sub>积分，有限线性永远不成问题；问题是N→∞能否与积分交换。有限区间上的一致收敛足够；无穷区间上只在每个有限段一致收敛仍不够，还要给S<sub>N</sub>共同的尾控。</p>
+    <p>一个易查的充分条件是：各项在内部连续，|u<sub>n</sub>(x,a)|≤c<sub>n</sub>g(x)，c<sub>n</sub>≥0、Σc<sub>n</sub>&lt;∞，且非负g在内部连续并有有限的相关反常积分。每个内部有限段上g有界，故级数一致收敛；同时任意级数尾项的积分绝对值≤(Σ<sub>n&gt;N</sub>c<sub>n</sub>)∫g→0，得∫Σu<sub>n</sub>=Σ∫u<sub>n</sub>。若要再逐项求参数导数，仍须另查导数级数，不能重复使用原级数的结论。</p>
+    <aside class="lesson-pitfall">
+      <h4>反例3：两种累次积分都存在，仍可能不等</h4>
+      <p>在0&lt;x,y&lt;1上取f(x,y)=(x²−y²)/(x²+y²)²。固定y&gt;0，有f=−∂[x/(x²+y²)]/∂x，所以先对x积分为−1/(1+y²)，再对y积分得到−π/4。固定x&gt;0，有f=∂[y/(x²+y²)]/∂y，所以先对y积分为1/(1+x²)，再对x积分得到π/4。</p>
+      <p>为何不矛盾？原点附近并不绝对可积。极坐标x=r cosθ、y=r sinθ给f=r<sup>−2</sup>cos2θ；在0&lt;θ&lt;π/8的小扇区上，cos2θ≥√2/2，绝对积分至少是正常数乘∫₀<sup>δ</sup>dr/r，故发散。避开原点的每个有限闭矩形上可以换序，放开奇点截断时却没有所需共同控制。</p>
+      <p>交换坐标确有f(y,x)=−f(x,y)，但这不叫关于某个变量的奇函数；它分别关于x、y都是偶函数。没有先证合法可积性，就不能借交换对称性把积分说成0。此例反驳“每层都能积就能换序”，不反驳闭矩形连续或绝对可积条件下的换序定理。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-9-s10">
+    <h3>十、Gamma函数：两端收敛、参数估计与阶乘递推</h3>
+    <p>为把阶乘推广为连续参数函数，定义<strong>Gamma函数</strong>，记作Γ(s)，读作伽马函数：</p>
+    <p>Γ(s)=∫₀<sup>∞</sup>x<sup>s−1</sup>e<sup>−x</sup>dx，先取实参数s&gt;0。</p>
+    <p>x是积分变量，s控制幂指数。0端与无穷端分别定义。在0附近e<sup>−x</sup>介于两个正常数之间，所以收敛等价于∫₀¹x<sup>s−1</sup>dx收敛，恰需s&gt;0。远端指数压过任意固定幂：对足够大的x，x<sup>s−1</sup>≤C e<sup>x/2</sup>，因而可与C e<sup>−x/2</sup>比较。原积分的实参数收敛范围就是s&gt;0，不由后面的递推式扩大。</p>
+    <h4>在正紧参数段上，如何给同一个上界</h4>
+    <p>固定0&lt;α≤s≤β。0&lt;x≤1时，x<sup>s−1</sup>e<sup>−x</sup>≤x<sup>α−1</sup>；x≥1时不超过x<sup>β−1</sup>e<sup>−x</sup>。两部分均可积，因此Γ积分在该参数段上一致收敛，Γ连续。</p>
+    <p>对s求导会多出ln x。小端用x<sup>α−1</sup>|ln x|控制；令x=e<sup>−u</sup>，得到∫₀¹x<sup>α−1</sup>|ln x|dx=∫₀<sup>∞</sup>u e<sup>−αu</sup>du=1/α²。远端用x<sup>β−1</sup>e<sup>−x</sup>ln x控制，仍可与常数乘e<sup>−x/2</sup>比较。因此</p>
+    <p>Γ′(s)=∫₀<sup>∞</sup>x<sup>s−1</sup>e<sup>−x</sup>ln x dx，s&gt;0。</p>
+    <p>这些界还能给可计算误差。例如s∈[1,3]、0&lt;δ≤1≤B时，小端误差≤δ，远尾误差≤∫<sub>B</sub><sup>∞</sup>x²e<sup>−x</sup>dx=(B²+2B+2)e<sup>−B</sup>。所以把Γ(s)截在[δ,B]的误差，对该参数段全部s都不超过δ+(B²+2B+2)e<sup>−B</sup>。这比只说“指数衰减很快”多给了一份实际截断依据。</p>
+    <h4>递推必须连同边界项证明</h4>
+    <p>先在[δ,B]上分部积分：∫x<sup>s</sup>e<sup>−x</sup>dx=[−x<sup>s</sup>e<sup>−x</sup>]+s∫x<sup>s−1</sup>e<sup>−x</sup>dx。当s&gt;0时，δ<sup>s</sup>e<sup>−δ</sup>→0，B<sup>s</sup>e<sup>−B</sup>→0，于是Γ(s+1)=sΓ(s)。又Γ(1)=1，故正整数n满足Γ(n)=(n−1)!，特别是Γ(4)=6。偏移的一阶来自Γ(1)=1，不是Γ(0)=1；Γ(0)的原积分在0端发散。</p>
+    <section class="lesson-example" id="d29-03-9-e6">
+      <h4>例题6：用有限方形与圆盘夹逼求Γ(1/2)</h4>
+      <p>计算Γ(1/2)，说明高斯积分平方和极坐标换元各自在哪一步合法。</p>
+      <p>择法：先换元x=t²，将问题化为高斯积分；平方后使用径向对称性，但所有二维运算先在有限域进行。</p>
+      <ol>
+        <li>在正的有限截断区间作x=t²，再分别放开端点，得Γ(1/2)=2∫₀<sup>∞</sup>e<sup>−t²</sup>dt。记J=∫<sub>−∞</sub><sup>∞</sup>e<sup>−t²</sup>dt。由偶性，Γ(1/2)=J。|t|≥1时e<sup>−t²</sup>≤e<sup>−|t|</sup>，故J已先证为有限正数。</li>
+        <li>在方形[−B,B]²上，被积函数e<sup>−x²−y²</sup>连续。有限换序给方形积分等于[∫<sub>−B</sub><sup>B</sup>e<sup>−t²</sup>dt]²，B→∞时趋于J²。</li>
+        <li>半径B的圆盘包含于该方形，方形包含于半径√2 B的圆盘。函数非负，方形积分夹在两个圆盘积分之间。半径R圆盘的极坐标积分为2π∫₀<sup>R</sup>r e<sup>−r²</sup>dr=π(1−e<sup>−R²</sup>)。</li>
+        <li>两圆盘积分都趋π，夹逼得J²=π。因J&gt;0，只取正根，故Γ(1/2)=√π；递推再给Γ(3/2)=√π/2、Γ(5/2)=3√π/4。</li>
+      </ol>
+      <p>回检：高斯积分为正，不能取负根。平方、换序和极坐标并未先在未经定义的无穷平面上进行，而是通过有限域的包含关系取极限。常见错因是漏掉x=t²的系数2，或把Γ(1/2)误认成半轴高斯积分本身。</p>
+    </section>
+  </section>
+
+  <section id="d29-03-9-s11">
+    <h3>十一、Beta函数：两个奇端与正象限换元</h3>
+    <p>为统一有限区间两端的幂型累积，定义<strong>Beta函数</strong>，记B(p,q)，读作贝塔函数：</p>
+    <p>B(p,q)=∫₀¹x<sup>p−1</sup>(1−x)<sup>q−1</sup>dx，实参数p&gt;0、q&gt;0。</p>
+    <p>p控制0端，q控制1端。固定q时，(1−x)<sup>q−1</sup>在0附近与正常数可比，故0端收敛恰需p&gt;0；同理1端恰需q&gt;0。端点可以无界，例如B(1/2,1/2)，只要指数大于−1仍可积。“有限区间”不等于“正常积分”。</p>
+    <p>若p≥α&gt;0、q≥β&gt;0，对0&lt;x&lt;1有x<sup>p−1</sup>(1−x)<sup>q−1</sup>≤x<sup>α−1</sup>(1−x)<sup>β−1</sup>，右边两端已经由幂比较证明可积，所以得到共同端点控制。取任意正参数紧矩形，内部联合连续与共同端点控制给B关于(p,q)联合连续。对p求偏导会多ln x，对q求偏导会多ln(1−x)；分别在对应奇端用幂乘对数的可积上界，即可采用上一节相同的求导路线。</p>
+    <h4>对称性与递推先由定义得到</h4>
+    <p>在有限内段作x=1−t，再分别放开两端，得到B(p,q)=B(q,p)。由x+(1−x)=1，有B(p+1,q)+B(p,q+1)=B(p,q)。再对x<sup>p</sup>(1−x)<sup>q</sup>的导数在有限内段积分；p,q&gt;0使两个端点的边界值都趋0，得到pB(p,q+1)=qB(p+1,q)。联立可得</p>
+    <p>B(p+1,q)=pB(p,q)/(p+q)，B(p,q+1)=qB(p,q)/(p+q)。</p>
+    <p>小例B(1,q)=1/q；取q=2，依次得B(1,2)=1/2、B(2,2)=1/6、B(3,2)=1/12。直接积分∫₀¹x²(1−x)dx=1/3−1/4也为1/12，提供独立核对。</p>
+    <h4>Gamma与Beta的关系为什么要经过有限域</h4>
+    <p>设p,q&gt;0。在有限正矩形[δ,R]²上，h(u,v)=u<sup>p−1</sup>v<sup>q−1</sup>e<sup>−u−v</sup>连续非负，其二重积分等于两个一元截断积分的乘积。让δ↓0、R↑∞，乘积趋于Γ(p)Γ(q)。非负性使扩大区域只增加积分，可以用所有内部有限区域积分的上确界定义整个正象限的累积。</p>
+    <p>令u=rt、v=r(1−t)。反解为r=u+v&gt;0、t=u/(u+v)∈(0,1)，内部一一对应。旧坐标对新坐标的偏导矩阵两行为(t,r)、(1−t,−r)，行列式为−r，所以面积倍率为r。变换后连同面积元得到</p>
+    <p>r<sup>p+q−1</sup>e<sup>−r</sup>t<sup>p−1</sup>(1−t)<sup>q−1</sup>drdt。</p>
+    <p>先在η≤r≤L、ε≤t≤1−ε的新变量有限矩形上应用正常换元，再放开截断。其像是旧正象限内部有限域；反过来，每个旧内部紧矩形的反像也离r=0、t=0、t=1有正距离，并有有限r上界，因而被足够大的新截断矩形包含。两族区域互相穷尽相同的非负累积，上确界相等。新矩形上的积分可分离，极限为Γ(p+q)B(p,q)，所以</p>
+    <p>Γ(p)Γ(q)=Γ(p+q)B(p,q)，B(p,q)=Γ(p)Γ(q)/Γ(p+q)。</p>
+    <p>不能把旧有限矩形的像直接说成新矩形；等式是在合法有限换元之后，借非负穷尽取极限得到的。三个Gamma积分和Beta积分均先有p,q&gt;0保证存在，不能把边界发散参数代入再形式约分。</p>
+    <section class="lesson-example" id="d29-03-9-e7">
+      <h4>例题7：把无穷区间参数积分化为Beta积分</h4>
+      <p>设p,q&gt;0，计算K(p,q)=∫₀<sup>∞</sup>x<sup>p−1</sup>/(1+x)<sup>p+q</sup>dx，并求∫₀<sup>∞</sup>√x/(1+x)³dx。</p>
+      <p>择法：x与1+x同时出现，选t=x/(1+x)，可把正半轴压到(0,1)，同时保留两个端点的幂指数。</p>
+      <ol>
+        <li>先检查收敛：近0与x<sup>p−1</sup>同阶，需p&gt;0；远端与x<sup>−q−1</sup>同阶，需q&gt;0。</li>
+        <li>在有限内段换元，x=t/(1−t)，dx=dt/(1−t)²。代入后x的幂、分母和面积因子合并为t<sup>p−1</sup>(1−t)<sup>q−1</sup>dt。</li>
+        <li>分别放开两端截断，得到K(p,q)=B(p,q)=Γ(p)Γ(q)/Γ(p+q)。特殊积分对应p=q=3/2，值为(√π/2)²/Γ(3)=π/8。</li>
+        <li>独立回算特殊值：令x=tan²θ，0&lt;θ&lt;π/2，被积式连dx变为2sin²θ cos²θ dθ=(1−cos4θ)dθ/4，积分为π/8。</li>
+      </ol>
+      <p>回检：特殊积分0端像√x，远端像x<sup>−5/2</sup>，都收敛且值为正。常见错因是换元时漏掉(1−t)<sup>−2</sup>，使Beta参数各错一阶。另由x=sin²θ可得B(p,q)=2∫₀<sup>π/2</sup>sin<sup>2p−1</sup>θ cos<sup>2q−1</sup>θ dθ；这里正根和端点条件仍须保留。</p>
+    </section>
+  </section>
+
+  <section class="lesson-exercises" id="d29-03-9-q">
+    <h3>独立练习</h3>
+    <p>以下为自拟题。先写参数范围、积分类型和交换条件，再进行计算。每题解答都包含择法与回检。</p>
+    <ol>
+      <li>
+        <p>令G(a)=∫₀¹(1−e<sup>−ax</sup>)/x dx，a∈ℝ，x=0处按极限补值。不求G的原函数，求G′(a)、G′(0)、G″(0)，说明此处能否当作正常含参积分。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>恒等式(1−e<sup>−ax</sup>)/x=∫₀ᵃe<sup>−tx</sup>dt说明x=0的补值为a。右边在任意有限参数段和[0,1]上联合连续，所以补值后是正常含参积分，不必把0端当成真正奇点。</p>
+          <p>对参数求一阶、二阶偏导分别为e<sup>−ax</sup>、−xe<sup>−ax</sup>，都在每个局部闭矩形连续。因此G′(a)=∫₀¹e<sup>−ax</sup>dx；a≠0时为(1−e<sup>−a</sup>)/a，a=0时直接得G′(0)=1。再求一次导数，G″(0)=−∫₀¹xdx=−1/2。</p>
+          <p>回检：G′(a)&gt;0，G″(a)=−∫₀¹xe<sup>−ax</sup>dx&lt;0，和所求两个数的符号一致。不要因原书写形式含1/x，就跳过可去性判断。</p>
+        </details>
+      </li>
+      <li>
+        <p>对全部实参数a，令H(a)=∫<sub>−a</sub><sup>a²</sup>(x²+a)dx。分别用三项公式和直接积分求H′(a)，说明上下限相遇是否妨碍公式使用。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>多项式f=x²+a与f<sub>a</sub>=1在所需局部矩形连续，两端点可导，可用Leibniz公式。内部项为a²+a；上界项为(a⁴+a)·2a=2a⁵+2a²；下界项为−(a²+a)·(−1)=a²+a。相加得到H′(a)=2a⁵+4a²+2a。</p>
+          <p>直接算H(a)=[x³/3+ax]<sub>−a</sub><sup>a²</sup>=a⁶/3+4a³/3+a²，求导得到同值。上下界在a=0、a=−1相遇，但有向积分和连续性估计仍成立；区间长度为0只给当时函数值为0，不自动给导数为0。</p>
+          <p>回检a=−1，公式给H′(−1)=−2+4−2=0；该数来自三项相加，不是从退化区间直接猜得。下界导数为−1，漏掉公式外层的减号会算错。</p>
+        </details>
+      </li>
+      <li>
+        <p>对a&gt;0，研究P(a)=∫₀<sup>∞</sup>a²xe<sup>−ax</sup>dx。求总值和截断B后的真实尾部，分别判断在E₁=(0,1]、E₂=[1,∞)上是否一致收敛。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>令t=ax或用例题4，P(a)=a²/a²=1。对尾部作同一换元，得到∫<sub>B</sub><sup>∞</sup>a²xe<sup>−ax</sup>dx=∫<sub>aB</sub><sup>∞</sup>te<sup>−t</sup>dt=(1+aB)e<sup>−aB</sup>。</p>
+          <p>在E₁上取a=1/(B+1)，则0&lt;aB&lt;1。函数φ(z)=(1+z)e<sup>−z</sup>满足φ′(z)=−ze<sup>−z</sup>≤0，所以该尾部大于φ(1)=2/e，不可能共同趋零，不一致。</p>
+          <p>在E₂上，aB≥B，因此尾部≤(1+B)e<sup>−B</sup>→0，一致收敛。回检：两个集合上总值都为1，判定却不同；真正起作用的是参数范围对尾部的影响，不是总值是否随参数改变。</p>
+        </details>
+      </li>
+      <li>
+        <p>计算A=∫₀¹x<sup>−1/2</sup>(1−x)<sup>3/2</sup>dx及Γ(7/2)。写明收敛条件，并给A一条不依赖Gamma与Beta关系式的核对。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>A的0端指数−1/2&gt;−1，1端指数3/2&gt;−1，两端均收敛。它是B(1/2,5/2)，因此A=Γ(1/2)Γ(5/2)/Γ(3)=√π·(3√π/4)/2=3π/8。</p>
+          <p>独立核对时先在内部截断后令x=sin²θ，根号取0&lt;θ&lt;π/2的正值。被积式连dx变为2cos⁴θ dθ。用cos⁴θ=(3+4cos2θ+cos4θ)/8积分，得到2·3π/16=3π/8。</p>
+          <p>Γ(7/2)的参数为正，0端幂可积，无穷端由指数控制。递推给Γ(7/2)=(5/2)(3/2)(1/2)√π=15√π/8。回检两个答案均正；Γ(7/2)不是(7/2)!，不能照整数阶乘的写法错移一阶。</p>
+        </details>
+      </li>
+      <li>
+        <p>证明对任意s,t∈[1,2]，有|Γ(s)−Γ(t)|≤(1+5/e)|s−t|。指出这一估计控制的是参数误差还是截断误差。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>择法是先给参数导数共同上界，再用一元中值定理。Γ′在正参数处的积分表达式已经合法。对1≤s≤2，小端0&lt;x≤1有x<sup>s−1</sup>e<sup>−x</sup>|ln x|≤|ln x|，积分为1。</p>
+          <p>在x≥1上，x<sup>s−1</sup>≤x且ln x≤x，故绝对值不超过x²e<sup>−x</sup>。分部两次得到∫₁<sup>∞</sup>x²e<sup>−x</sup>dx=5/e。因此|Γ′(s)|≤1+5/e。对Γ在s与t之间用中值定理，便得所需不等式。</p>
+          <p>这是参数输入改变时的函数值误差，说明Γ在[1,2]上满足Lipschitz估计，即函数值差不超过固定常数乘输入差。它不是数值积分的截断误差；后者要另用第十节的δ与B尾界。两份误差在实际计算时可分别估计后相加，不能相互替代。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <section id="d29-03-9-s12">
+    <h3>十二、收束：每次交换先说清要共同控制什么</h3>
+    <p>有限固定区间的连续与参数积分，可以用联合连续产生共同误差，再乘有限长度。有限区间求导需要控制差商，f与f<sub>a</sub>局部联合连续是一组易查条件。变上下限时，内部、上界、下界三项都要留下；有向积分已经处理限序，不另凭图感改号。</p>
+    <p>反常积分先说明每个奇端怎样截断，再检查共同尾部。原积分的一致尾部支持连续与有限参数积分；求导则另查参数偏导积分的一致收敛与一点原积分收敛，或给差商、偏导共同可积支配。统一Dirichlet与Abel保留振荡抵消，不把绝对收敛误当一致收敛的必要条件。</p>
+    <p>Gamma与Beta的定义域来自端点比较，递推不替代原积分存在性；二维关系式先在有限域换元，再用非负穷尽取极限。数值样本、图像或若干截断结果只能帮助观察，不能替代覆盖所有参数和尾段的量词。</p>
+    <p>本章是本册末章，没有另设下一章知识作为隐含前提。后续综合训练可把本章与第3章重积分换元、第6章一致收敛联用：先列对象与参数范围，再列准备交换的过程，写出对应共同误差，最后计算并独立回检。由有限计算进入无限过程时，真正需要补上的，始终是那一份明确的控制。</p>
+  </section>
+<figure class="math-lab" id="lab-book-03-ch9" data-model="parameter" aria-labelledby="lab-title-book-03-ch9"><figcaption id="lab-title-book-03-ch9"><strong>参数变化与积分交换</strong>：改变参数，观察截断累积与参数控制的尾量。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="参数变化与积分交换静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 80 70 C 180 85 280 125 380 180 S 450 230 480 245" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">参数变化与积分交换</text></svg><div class="plot27" data-model="parameter" aria-label="参数变化与积分交换互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：图形不代替含参积分定理的支配或一致收敛假设。</p></figure></section><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch9" data-title="第9章 含参积分：有限差商、无穷尾部与欧拉积分"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l632" data-searchable="">第9章 含参积分：有限差商、无穷尾部与欧拉积分</h2><div class="reading-actions20"><a href="book-03-ch9.html#math20-03-9">本章动手练习</a><a href="book-03-ch9.html#example20-03-656">本章例题</a><a href="book-03-ch9.html#note21-03-9-7">方法课堂</a></div></header><section class="prerequisite24" id="book-03-ch9-prerequisite24"><h3 id="book-03-ch9-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch9-prerequisite24-p1">第8章已经区分了沿弧长的标量积分与有方向的环流、通量。交换坐标时，第一类积分要核曲线点集与弧长元是否保持；第二类积分还要核走向。使用Green、Gauss、Stokes公式时，则必须检查边界、定向及场在所需邻域的光滑性，不能跨过内部奇点。这里承接的是先检查对象和条件的做法，不是把曲面积分公式当成本章的计算工具。</p><p id="book-03-ch9-prerequisite24-p2">复算两个具体结论。半径3的第一象限圆弧上，交换坐标保持点集和弧长元，4x²+2y²可平均为3(x²+y²)=27；弧长是3π/2，积分为81π/2。另一方面，场F=(−y/(x²+y²),x/(x²+y²))沿单位圆取x=cos t、y=sin t，0≤t≤2π，被积式为dt，环流是2π；原点未定义，不能拿整个圆盘套Green公式。这说明可计算、可交换和可套定理，是必须分别核查的事。</p><p id="book-03-ch9-recap25-3">本章研究把参数放进被积函数或上下限后，所得积分怎样随参数变化。实际先修是一元积分基本定理、中值定理、分部积分、反常积分的分别截断，以及第6章的一致误差：同一个误差界要覆盖整个指定集合。专升本主线先掌握正常含参积分的连续、参数积分与求导，以及反常情形的共同尾部核查；随后完整学习Gamma、Beta的定义、收敛端点和计算。统一振荡判别、特殊函数的参数性质和换元证明保留为大学层次的深化，不把它们前置为入门门槛。</p><!--V27:BEGIN point-book-03-ch9-point-3-->
 <section class="visual26" id="v26-book-03-ch9-point-3" data-kind="concept" aria-labelledby="v26-title-book-03-ch9-point-3"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch9-point-3">反常积分的一致尾部</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch9-point-3">截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="反常积分的一致尾部"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>f(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch9","kind":"concept","after":"book-03-ch9-recap25-3","title":"反常积分的一致尾部","intro":"截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"反常积分的一致尾部\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003ef(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"f(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。","nodes":[{"label":"概念","note":"截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。"},{"label":"例子","note":"f(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。"},{"label":"条件","note":"无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"f(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。","nodes":[{"label":"概念","note":"截断积分I_B(a)趋向I(a)是一致收敛，要求同一B对全部参数控制尾积分绝对值。逐参数收敛允许B依赖参数。"},{"label":"例子","note":"f(x,a)=e的（−ax）次幂，a∈[1,2]，尾部≤e的（−B）次幂，故一致趋零。"},{"label":"条件","note":"判断时先核对：无穷区间不可用区间长度乘误差；振荡尾界可控不等于绝对尾可积。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>
 <!--V27:END point-book-03-ch9-point-3--><!--V27:BEGIN point-book-03-ch9-point-6-->
 <section class="visual26" id="v26-book-03-ch9-point-6" data-kind="concept" aria-labelledby="v26-title-book-03-ch9-point-6"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch9-point-6">Beta与Gamma</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch9-point-6">Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q&gt;0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p&gt;0。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="Beta与Gamma"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q&gt;0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p&gt;0。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>Γ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch9","kind":"concept","after":"book-03-ch9-recap25-3","title":"Beta与Gamma","intro":"Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q\u003e0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p\u003e0。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"Beta与Gamma\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003eBeta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q\u0026gt;0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p\u0026gt;0。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003eΓ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q\u003e0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p\u003e0。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"Γ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。","nodes":[{"label":"概念","note":"Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q\u003e0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p\u003e0。"},{"label":"例子","note":"Γ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。"},{"label":"条件","note":"参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"Γ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。","nodes":[{"label":"概念","note":"Beta积分B(p,q)=∫₀¹x的（p−1）次幂(1−x)的（q−1）次幂dx要求p,q\u003e0。Gamma积分Γ(p)=∫₀∞x的（p−1）次幂e的（−x）次幂dx要求p\u003e0。"},{"label":"例子","note":"Γ(1)=∫₀∞e的（−x）次幂dx=1；Γ(p+1)=pΓ(p)由分部积分得。"},{"label":"条件","note":"判断时先核对：参数先检查两端收敛；换元与递推先在有限截断区间成立再放开。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>

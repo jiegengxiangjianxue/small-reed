@@ -49,7 +49,7 @@ body.site [hidden] { display: none !important; }
 #search-panel, .reader-options, #reading { width: min(100% - 32px, var(--site-column)); margin-inline: auto; }
 #search-panel { padding: 16px 0 0; }
 #search-state { margin: 0 0 8px; color: var(--site-muted); }
-#search-results { margin: 0; padding-left: 28px; }
+#search-results { margin: 0; padding-left: 28px; overflow-wrap: anywhere; }
 #search-results li { padding: 6px 0; }
 #search-results a { display: block; }
 .search-snippet { display: block; color: var(--site-muted); font-size: .85em; line-height: 1.5; }
@@ -86,6 +86,42 @@ body.site [hidden] { display: none !important; }
   #search-panel, .reader-options, #reading { width: min(100% - 24px, var(--site-column)); }
   #reading { padding-top: 16px; }
 }
+/* 章前深讲承担学习路线；实验图承担一条可检验主张，不替代证明。 */
+.lesson {
+  max-width: var(--site-column);
+  margin: 0 auto 2.5rem;
+  padding: 1.5rem 0 2rem;
+  border-bottom: 2px solid var(--site-accent);
+}
+.lesson header { margin-bottom: 1.6rem; }
+.lesson-kicker { color: var(--site-accent); font-size: .72em; letter-spacing: .12em; text-transform: uppercase; }
+.lesson h2 { margin: .35rem 0 .8rem; font-size: 1.55em; line-height: 1.25; }
+.lesson h3 { margin: 2rem 0 .7rem; padding-top: .8rem; border-top: 1px solid var(--site-line); font-size: 1.18em; }
+.lesson h4 { margin: 1.1rem 0 .45rem; font-size: 1em; }
+.lesson-example, .lesson-pitfall, .lesson-exercises { margin: 1.2rem 0; padding: 1rem 1.1rem; border: 1px solid var(--site-line); background: var(--site-wash); }
+.lesson-pitfall { border-left: .3rem solid var(--site-focus); }
+.lesson-exercises { background: transparent; }
+.lesson-exercises details { margin: .7rem 0; padding: .6rem .8rem; border-top: 1px solid var(--site-line); }
+.lesson-exercises summary { cursor: pointer; font-weight: 700; }
+.math-lab { margin: 1.5rem 0 2rem; padding: 1rem; border: 1px solid var(--site-line); background: #fff; }
+.math-lab figcaption { margin-bottom: .8rem; font-weight: 600; }
+.math-lab-fallback, .math-lab .plot27 svg { display: block; width: 100%; height: auto; max-height: 22rem; }
+.math-lab label { display: grid; gap: .25rem; margin-top: .75rem; }
+.math-lab input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--site-accent); }
+.math-lab-fallback-hidden { display: none; }
+.math-lab .plot27 { min-height: 12rem; overflow-x: auto; }
+.math-lab-note { margin: .8rem 0 0; color: var(--site-muted); font-size: .82em; }
+@media (max-width: 720px) {
+  .lesson { width: min(100% - 24px, var(--site-column)); padding-top: 1rem; }
+  .lesson-example, .lesson-pitfall, .lesson-exercises, .math-lab { padding: .8rem; }
+  .math-lab .plot27 { margin-inline: -.2rem; }
+}
+@media print {
+  .lesson { width: auto; max-width: none; }
+  .math-lab .plot27 { display: none; }
+  .math-lab-fallback { display: block !important; }
+}
+
 @media print {
   html, body.site { background: #fff; }
   .site-header, #catalog, #search-panel, .reader-options, .reading-actions20, #site-image-dialog, .skip-link { display: none !important; }

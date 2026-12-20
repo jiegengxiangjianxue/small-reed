@@ -1,6 +1,262 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第2章 从压缩迭代到隐函数、局部逆与约束极值 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-03-ch2" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a aria-current="page" href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch2" data-title="第2章 从压缩迭代到隐函数、局部逆与约束极值"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l79" data-searchable="">第2章 从压缩迭代到隐函数、局部逆与约束极值</h2><div class="reading-actions20"><a href="book-03-ch2.html#math20-03-2">本章动手练习</a><a href="book-03-ch2.html#example20-03-107">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch2-prerequisite24"><h3 id="book-03-ch2-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch2-prerequisite24-p1">上一章把多元可微解释为对所有小位移都有效的线性近似。例如f(x,y)=x²+xy+2y²在(1,1)处有f_x=3、f_y=5，真实增量为3h+5k+h²+hk+2k²。取h=t、k=−t，得到−2t+2t²；线性预测是−2t，误差2t²除以位移长度√2|t|后趋于0。本章将利用这种统一余项控制，研究线性方程能够唯一求解时，原来的非线性方程在附近是否也能唯一求解。</p><p id="book-03-ch2-prerequisite24-p2">上一章还建立了复合函数的链式法则。复算z=u²+v²、u=x+y、v=x−y，固定y对x求导，得到z_x=2u+2v=4x；先代入化成2x²+2y²也得到4x。本章若已证明方程能确定y=φ(x)，就可以对F(x,φ(x))=0作同样的复合求导；但链式法则只计算已有函数的变化率，不负责证明这个函数存在。</p><p id="book-03-ch2-recap25-3">上一章的二阶Taylor公式用Hessian矩阵记录二次变化，同时强调必须保留一阶项。例如f=x²+2xy+3y²在(1,0)的增量是2h+2k+h²+2hk+3k²。虽然二次型为(h+k)²+2k²，沿k=0、−1&lt;h&lt;0仍有2h+h²&lt;0，所以该点不是极小点。本章将说明何时一阶项必须消失，以及只允许在满足指定方程的点中移动时该检查哪些方向。专升本主线先掌握局部解的条件与求导、局部逆、极值候选和最值比较；算子范数、压缩迭代及多约束二阶证明负责解释这些方法为何成立，保留完整推导。</p><!--V27:BEGIN plot-book-03-ch2-point-1-->
+<body class="site" data-page-id="book-03-ch2" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details open><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a aria-current="page" href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-03-2" data-chapter="book-03-ch2" aria-labelledby="d29-03-2-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-03-2-title">从可逆的线性模型到隐函数、局部逆与条件极值</h2>
+    <p>方程能不能确定一个函数，与这个函数的导数是多少，是两件事。同样，算出梯度为零的点，与证明那里取得最值，也不能合并成一步。本章先证明附近的非线性方程确实能解，再研究解的变化；随后区分自由移动、沿曲线移动及停在边界上的极值问题。</p>
+    <p>本章把局部条件核查、隐式求导、逆导数、Hessian判别及约束与边界上的最值比较作为专升本学习主线。压缩原理的存在性证明和多约束二阶证明保留大学层次，供理解公式依据时回读；它们不要求先学重积分或无穷维空间。</p>
+  </header>
+
+  <section id="d29-03-2-s1">
+    <h3>一、全微分已经给了什么，还没有给什么</h3>
+    <p>前章把可微定义为一份对全部小位移共同有效的线性预测。设输入点为p，位移列向量为h，实值函数f可微时有f(p+h)−f(p)=Df(p)h+o(‖h‖)。‖h‖是欧几里得长度；o(‖h‖)表示余项除以这个长度后趋于0。平面中Df(p)h=f<sub>x</sub>(p)h₁+f<sub>y</sub>(p)h₂，系数向量∇f=(f<sub>x</sub>,f<sub>y</sub>)叫梯度，全微分df就是这个线性式，不是没有误差的有限增量。</p>
+    <p>例如前章的f=x²+xy+2y²在(1,1)处，真实增量为3h₁+5h₂+h₁²+h₁h₂+2h₂²。一次预测是3h₁+5h₂，余项绝对值不超过5‖h‖²/2。这个统一估计允许把一阶变化交给线性代数，而不只沿两条坐标轴猜测。</p>
+    <p>多个输出组成向量函数F，导数DF(p)就是逐行排列各输出偏导的矩阵。它将输入位移变为输出的一阶位移。例如F(x,y)=(x+y,xy)，在(2,1)处的导数矩阵两行为(1,1)、(1,2)，行列式是1。这个线性方程能由输出恢复输入；接下来的问题是，真实的F是否也能在附近恢复输入。</p>
+    <p>这里“局部”表示先选定一个足够小的开邻域，再只比较邻域内的点；“全局”才比较整个定义域。逆映射把输出恢复为输入，记F<sup>−1</sup>，上标−1不是函数值的倒数。一条方程F(x,y)=0的零集是全部满足方程的点；若在某点附近它恰是y=φ(x)的图形，就说方程在那里确定了隐函数φ。F是已知的方程剩余量，φ是准备求出的未知函数。</p>
+    <p>前章还证明了链式法则和二阶Taylor式：复合函数的导数按实际取值点相乘；f为C²时，f(p+h)−f(p)=∇f(p)·h+hᵀH<sub>f</sub>(p)h/2+o(‖h‖²)。C¹表示一阶偏导存在且连续，C²还要求二阶偏导存在且连续；H<sub>f</sub>是二阶偏导组成的Hessian矩阵。链式法则会用于隐式求导，Taylor式会用于极值判别，但两者都不能代替函数存在性的证明。</p>
+  </section>
+
+  <section id="d29-03-2-s2">
+    <h3>二、共同误差界与压缩原理</h3>
+    <p>要用线性模型修正非线性误差，先要量化矩阵能把误差放大多少。对实矩阵A，定义算子范数‖A‖=sup<sub>‖v‖=1</sub>‖Av‖，即单位输入长度能够产生的最大输出长度。sup是最小上界；有限维单位球面紧，故这里能取到最大值。向量和矩阵都用双竖线，但前者是长度，后者是长度放大倍数。</p>
+    <p>非零h写成‖h‖乘单位向量，便有‖Ah‖≤‖A‖‖h‖；h=0时也成立。连续使用两次得到‖AB‖≤‖A‖‖B‖。例如对角矩阵diag(2,1)将(h₁,h₂)送为(2h₁,h₂)，单位输入满足4h₁²+h₂²≤4，且(1,0)取等号，所以范数是2。一般矩阵也可逐行用内积不等式，得到‖A‖≤√(Σ<sub>i,j</sub>a<sub>ij</sub>²)，不必每次先求精确范数。</p>
+    <p>现在设B是有限维欧氏空间中的非空闭集合。映射T把B中的点仍送回B，称为B上的自映射。若有同一个常数q，0≤q&lt;1，使任意x,z∈B都满足‖T(x)−T(z)‖≤q‖x−z‖，称T为压缩映射。T(x)=x的点叫不动点；从任意x₀∈B反复令x<sub>k+1</sub>=T(x<sub>k</sub>)，叫迭代，k从0开始编号。</p>
+    <p><strong>压缩原理。</strong>上述条件下，B中恰有一个不动点，而且每个初值的迭代都收敛到它。闭性在这里不能省：欧氏空间完备，B中的柯西列先在空间内收敛，再由闭性把极限留在B中。</p>
+    <ol>
+      <li>先按0&lt;q&lt;1证明。连续用压缩不等式，得到‖x<sub>k+1</sub>−x<sub>k</sub>‖≤q<sup>k</sup>‖x₁−x₀‖。对任意m&gt;k，将从第k步到第m步的相邻差相加，得到‖x<sub>m</sub>−x<sub>k</sub>‖≤q<sup>k</sup>‖x₁−x₀‖/(1−q)。这控制所有尾部点对，而非仅证明相邻差趋于0。</li>
+      <li>右端随k趋于0，故迭代是柯西列，并趋于某个x⋆∈B。压缩不等式同时保证T连续，于是T(x⋆)=lim T(x<sub>k</sub>)=lim x<sub>k+1</sub>=x⋆。</li>
+      <li>若另有不动点z⋆，则‖x⋆−z⋆‖≤q‖x⋆−z⋆‖。移项后只能得到距离为0，故不动点唯一。q=0时T将全部点送到同一点，自映射条件使这个点本身就是唯一不动点。</li>
+    </ol>
+    <p>令m趋于无穷，还得到可用的误差界‖x⋆−x<sub>k</sub>‖≤q<sup>k</sup>‖x₁−x₀‖/(1−q)。已算到第k步时，也可用后验界‖x⋆−x<sub>k</sub>‖≤q‖x<sub>k</sub>−x<sub>k−1</sub>‖/(1−q)，其中k≥1；这使停止迭代有明确依据。</p>
+    <section class="lesson-example" id="d29-03-2-e1">
+      <h4>例题1：迭代既要求落点，也要求误差界</h4>
+      <p>在B=[0,1]上取T(t)=(1+t)/3，从t₀=0开始，证明迭代收敛，求极限并估计第三步误差。</p>
+      <p>择法：把不动点方程、区间保持及压缩率分开核查，不能先猜出极限便假定迭代一定到达它。</p>
+      <ol>
+        <li>T([0,1])=[1/3,2/3]⊆[0,1]，故自映射成立；|T(t)−T(s)|=|t−s|/3，故共同压缩率可取q=1/3。</li>
+        <li>区间非空且闭，压缩原理保证唯一不动点。迭代前三步为t₁=1/3、t₂=4/9、t₃=13/27。不动点满足3t=1+t，所以t⋆=1/2。</li>
+        <li>误差界为|t⋆−t<sub>k</sub>|≤(1/3)<sup>k</sup>/2。第三步上界是1/54，实际误差1/2−13/27=1/54，恰好取到。</li>
+      </ol>
+      <p>回检：由t<sub>k</sub>−1/2=(t<sub>k−1</sub>−1/2)/3，直接得到t<sub>k</sub>=(1−3<sup>−k</sup>)/2，与误差界吻合。常见错因是只算出相邻差越来越小；调和级数的部分和也有相邻差趋于0，却不收敛。</p>
+    </section>
+    <p>三条条件各管一种失败：T(t)=t+1在实数轴上没有不动点，距离因子1不够；T(t)=t/2在开区间(0,1)上压缩且自映射，极限0却落到集合外；T(t)=(t+2)/2在[0,1]上压缩，却不是该区间的自映射。不能只检查导数绝对值小于1就宣布定理适用。</p>
+  </section>
+
+  <section id="d29-03-2-s3">
+    <h3>三、局部反函数：线性可逆怎样保证真实可解</h3>
+    <p><strong>局部反函数定理。</strong>设U是Rⁿ中的开集，F:U→Rⁿ为C¹，p∈U且A=DF(p)可逆，也就是det DF(p)≠0。则能选含p的开邻域U₀与含F(p)的开邻域V，使F把U₀一一对应到V；逆映射G:V→U₀为C¹，且DG(F(p))=[DF(p)]<sup>−1</sup>。det是行列式记号；输入输出维数相同，导数才是本定理所需的方阵。</p>
+    <p>定理用于“给附近输出，恢复附近输入”。它不声称任意远处的输出都能达到，也不声称远处没有第二个原像。下面保留存在性证明，因为仅把链式法则写成DG·DF=I，只能计算一个已经存在的逆，不能造出逆。</p>
+    <ol>
+      <li><strong>把残差变为修正。</strong>给目标输出b，定义T<sub>b</sub>(x)=x+A<sup>−1</sup>(b−F(x))。不动点方程等价于F(x)=b，且DT<sub>b</sub>(x)=I−A<sup>−1</sup>DF(x)，在p处等于零矩阵。I是单位矩阵。由DF连续，可选完全留在U内的闭球B<sub>r</sub>(p)，使球内‖I−A<sup>−1</sup>DF(x)‖≤q&lt;1。</li>
+      <li><strong>证明共同压缩。</strong>球是凸集，即两点之间的线段仍在球内。沿z+t(x−z)，0≤t≤1，对每个分量使用一元链式法则和积分基本定理，得到T<sub>b</sub>(x)−T<sub>b</sub>(z)=∫<sub>0</sub><sup>1</sup>DT<sub>b</sub>(z+t(x−z))(x−z)dt。逐分量积分并取范数，得压缩界q‖x−z‖。这里用的是一元积分，不依赖下一章的重积分。</li>
+      <li><strong>防止迭代走出球。</strong>有‖T<sub>b</sub>(x)−p‖≤qr+‖A<sup>−1</sup>(b−F(p))‖。让b足够接近F(p)，使最后一项小于(1−q)r/2，右端就小于r。压缩原理给出唯一球内解，而且解落在球的内部。</li>
+      <li><strong>得到真正的逆邻域。</strong>取全部满足上述输出限制的一个小开球V，令U₀=B(p,r)∩F<sup>−1</sup>(V)，其中B(p,r)是开球。F连续使U₀开。每个b∈V有且仅有一个U₀内原像，所以F:U₀→V确是一一对应。</li>
+      <li><strong>先证逆连续，再证逆可微。</strong>将两个解x=G(b)、z=G(c)的方程相减并用压缩估计，得‖x−z‖≤‖A<sup>−1</sup>‖‖b−c‖/(1−q)，故G连续。球内每个DF(x)也可逆：若DF(x)h=0，则h=(I−A<sup>−1</sup>DF(x))h，长度不超过自身的q倍，只能h=0；同阶方阵核为零就可逆。</li>
+      <li>固定b，令k=G(b+h)−G(b)。前一步给‖k‖≤C‖h‖，C是不依赖小h的常数。F在x=G(b)可微，故h=DF(x)k+o(‖k‖)，其中余项也为o(‖h‖)。乘DF(x)<sup>−1</sup>，得k=DF(x)<sup>−1</sup>h+o(‖h‖)，所以DG(b)=DF(G(b))<sup>−1</sup>。矩阵求逆在行列式非零处连续，G因而是C¹。</li>
+    </ol>
+    <section class="lesson-example" id="d29-03-2-e2">
+      <h4>例题2：同一组和与积，只在选定支上恢复</h4>
+      <p>设F(x,y)=(x+y,xy)，在p=(2,1)附近由输出(u,v)恢复(x,y)，求逆映射在(3,2)处的导数。</p>
+      <p>择法：先核局部可逆，再求逆导数；随后用二次方程的两根核对“局部”的实际含义。</p>
+      <ol>
+        <li>F(2,1)=(3,2)。DF(2,1)的两行为(1,1)、(1,2)，行列式为1。F为多项式映射，满足C¹条件，故有局部C¹逆。</li>
+        <li>对u、v分别求导，相当于解两组线性方程。固定v改变u时，x<sub>u</sub>+y<sub>u</sub>=1、x<sub>u</sub>+2y<sub>u</sub>=0，得到x<sub>u</sub>=2、y<sub>u</sub>=−1。固定u改变v时，x<sub>v</sub>+y<sub>v</sub>=0、x<sub>v</sub>+2y<sub>v</sub>=1，得到x<sub>v</sub>=−1、y<sub>v</sub>=1。</li>
+        <li>所以DG(3,2)的两行为(2,−1)、(−1,1)。x、y是方程t²−ut+v=0的两根；在本支中x靠近2、y靠近1，故x=(u+√(u²−4v))/2、y=(u−√(u²−4v))/2。输出点处判别式为1，附近仍为正，选支合法。</li>
+      </ol>
+      <p>回检：所得逆导数乘DF(2,1)，两行为(1,0)、(0,1)。但F(1,2)也等于(3,2)，所以不能把所选局部逆推广为整个平面的单值逆。常见错因是把逆导数的取值点写成(2,1)，或把矩阵各元素分别取倒数。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例一：Jacobian处处非零也不保证全局单射</h4>
+      <p>取F(x,y)=(e<sup>x</sup>cos y,e<sup>x</sup>sin y)，定义域为整个实平面。DF的两行为(e<sup>x</sup>cos y,−e<sup>x</sup>sin y)、(e<sup>x</sup>sin y,e<sup>x</sup>cos y)，行列式为e<sup>2x</sup>&gt;0，故每点附近都可逆。但F(x,y+2π)=F(x,y)，全局并不单射。它反驳的是“各点局部可逆便全局可逆”，不反驳局部反函数定理。</p>
+      <p>反方向也要分清：一元函数t³严格递增，原点附近有连续逆，但导数在0为0，逆t<sup>1/3</sup>在0不可微。非零行列式是这里保证C¹逆的条件，不能把条件失效一律说成连连续逆也不存在。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-2-s4">
+    <h3>四、隐函数与全微分：先有函数，才有导数公式</h3>
+    <p>“F(x,y)=0在(a,b)附近确定y=φ(x)”的准确含义是：可选包含a、b的两个小开区间，使每个邻近的x恰有一个落在所选y区间中的解，并且φ(a)=b。唯一性只限于这两个区间，不能拿远处的另一条分支否定它。</p>
+    <p><strong>二元隐函数定理。</strong>若F(a,b)=0，F在(a,b)的一个开邻域为C¹，且F<sub>y</sub>(a,b)≠0，则有上述局部唯一C¹函数φ，并且φ′(x)=−F<sub>x</sub>(x,φ(x))/F<sub>y</sub>(x,φ(x))。缩小邻域后分母仍不为0。这一条件说的是对准备解出的y求偏导，不是任选一个非零偏导便直接沿用同一分式。</p>
+    <p>证明只需使用已证的局部逆：令H(x,y)=(x,F(x,y))，其导数两行为(1,0)、(F<sub>x</sub>,F<sub>y</sub>)，在(a,b)的行列式为F<sub>y</sub>(a,b)≠0。H的局部逆将输出(x,0)恢复成(x,φ(x))，因此真的造出了方程的局部解。再对恒等式F(x,φ(x))=0求导，链式法则才给F<sub>x</sub>+F<sub>y</sub>φ′=0。</p>
+    <p>全微分写法dF=F<sub>x</sub>dx+F<sub>y</sub>dy，在这条解曲线的一阶位移上满足dF=0；代入dy=φ′dx便得到同一公式。但有限位移通常还含二阶误差，不是任意沿切线走一段都仍在零集上。若F<sub>x</sub>≠0而F<sub>y</sub>=0，定理可能改为解出x=ψ(y)，不能为了计算y′而除以0。</p>
+    <p>若F为C²，导数公式的右端为C¹，因此φ也为C²。再求一次导数时，F<sub>x</sub>沿曲线的导数是F<sub>xx</sub>+F<sub>xy</sub>φ′；F<sub>y</sub>φ′须用乘积法则。利用混合偏导相等，得到F<sub>xx</sub>+2F<sub>xy</sub>φ′+F<sub>yy</sub>(φ′)²+F<sub>y</sub>φ″=0。这里F<sub>yy</sub>是二阶偏导，F<sub>y</sub>φ″是一阶偏导乘未知函数二阶导数，两者不能混写。</p>
+    <section class="lesson-example" id="d29-03-2-e3">
+      <h4>例题3：隐函数的两阶导数与局部二次预测</h4>
+      <p>方程x²+xy+y²=3在(1,1)附近能否确定y=φ(x)？求φ′(1)、φ″(1)及φ(1+h)的二阶式。</p>
+      <p>择法：先核基点和非零偏导；求导时保留y对x的依赖，完成求导后再代入基点。</p>
+      <ol>
+        <li>取F=x²+xy+y²−3，有F(1,1)=0，F<sub>y</sub>=x+2y在基点为3。F是C²函数，故局部唯一的φ存在且为C²。</li>
+        <li>一次求导为2x+y+(x+2y)y′=0。在(1,1)处得到3+3y′=0，故φ′(1)=−1。</li>
+        <li>二次求导为2+2y′+2(y′)²+(x+2y)y″=0。代入基点和y′=−1，得到2−2+2+3y″=0，故φ″(1)=−2/3。</li>
+        <li>一元Taylor式给φ(1+h)=1−h−h²/3+o(h²)。一次项描述切线，二次项描述解曲线离开切线的首要误差。</li>
+      </ol>
+      <p>回检：把x=1+h、y=1+k代入原方程，得到3h+3k+h²+hk+k²=0；再代k=−h+ch²，二次项系数为3c+1，所以c=−1/3。也可在附近选显式正支y=(−x+√(12−3x²))/2核对。常见错因是漏掉2(y′)²，或在第一次求导前就把x、y都代成1。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例二：F<sub>y</sub>=0不对应一种固定结局</h4>
+      <p>都在原点观察。F=y³的零集仍是唯一光滑函数y=0；F=y³−x的零集是唯一连续函数y=x<sup>1/3</sup>，却在0不可导，因为差商为|x|<sup>−2/3</sup>；F=y²−x²给两支y=x与y=−x，局部不唯一；F=x²+y²只留下孤立点，不能给一段x区间上的解函数。四个例子都有F<sub>y</sub>(0,0)=0。</p>
+      <p>它们反驳的是“定理条件失效便必无解”或“仍必有唯一可微解”这两种武断结论，不反驳隐函数定理的充分性。条件不满足时，要回到零集本身另作分析。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-2-s5">
+    <h3>五、多个未知量、规则零集与可行切向</h3>
+    <p>现在把自由输入写成x∈Rⁿ，准备解出的未知量写成z∈Rᵐ，方程剩余量F=(F₁,…,F<sub>m</sub>)也有m个分量。下标只给坐标和方程编号。D<sub>x</sub>F是m行n列矩阵，D<sub>z</sub>F是m行m列方阵；前者只对自由输入求偏导，后者只对待求量求偏导。</p>
+    <p><strong>方程组的隐函数定理。</strong>若F(a,b)=0，F在附近为C¹，且D<sub>z</sub>F(a,b)可逆，则在适当小邻域内有唯一C¹函数z=φ(x)，满足F(x,φ(x))=0，并有Dφ=−(D<sub>z</sub>F)<sup>−1</sup>D<sub>x</sub>F，右端均在(x,φ(x))处取值。不能把矩阵除法写成逐元素相除，乘法顺序由矩阵尺寸决定。</p>
+    <p>证明仍取H(x,z)=(x,F(x,z))。给导数的输出增量(h,k)，第一块唯一恢复δx=h，第二块唯一恢复δz=(D<sub>z</sub>F)<sup>−1</sup>(k−D<sub>x</sub>F h)，所以DH可逆。反函数定理产生φ；对方程求导得到D<sub>x</sub>F+D<sub>z</sub>F·Dφ=0，移项才有上式。</p>
+    <section class="lesson-example" id="d29-03-2-e4">
+      <h4>例题4：两条方程同时恢复两个未知量</h4>
+      <p>方程x+u+v−3=0、x²+u−v−1=0在(x,u,v)=(1,1,1)附近，能否确定u(x)、v(x)？求表达式与在x=1处的导数。</p>
+      <p>择法：x是自由输入，(u,v)是待求量，所以只需检查关于(u,v)的两阶方阵，不是对三个输入凑一个行列式。</p>
+      <ol>
+        <li>两方程在基点均为0。关于(u,v)的偏导矩阵两行为(1,1)、(1,−1)，行列式−2≠0，故局部唯一可微解存在。</li>
+        <li>对方程求导，得u′+v′=−1、u′−v′=−2x。在x=1处相加得2u′=−3，相减得2v′=1，所以u′(1)=−3/2、v′(1)=1/2。</li>
+        <li>原式又给u+v=3−x、u−v=1−x²。因此u=2−x/2−x²/2，v=1−x/2+x²/2。这两个多项式在本例其实给出所有实x对应的唯一解；这是额外代数事实，不是局部定理自动给出的范围。</li>
+      </ol>
+      <p>回检：代回两原方程，剩余量都恒为0；直接求导也得到−1/2−x与−1/2+x。常见错因是把“方程条数等于未知量个数”当成充分条件；两条方程若成比例，偏导矩阵仍可能不可逆。</p>
+    </section>
+    <p>求极值时，同一个零集又是允许输入的范围。满足限制的点叫可行点，全部可行点叫可行集；始终留在其中的可微曲线r(t)叫可行曲线。若r(0)=p，其速度v=r′(0)称可行切向量；不要求长度为1，也不表示沿直线p+tv走有限距离仍满足限制。</p>
+    <p>设约束g=(g₁,…,g<sub>m</sub>):Rᴺ→Rᵐ为C¹，且Dg(p)的m行梯度线性独立，也就是秩为m，称p为正则可行点。对g(r(t))=0求导，任何可行速度都满足Dg(p)v=0。反过来，隐函数定理可把m个坐标写成其余N−m个自由坐标的函数；局部参数的导数满列秩，其像正好是Dg(p)的核。因此每个核空间向量都由某条真实可行曲线实现。这才允许把T<sub>p</sub>={v:Dg(p)v=0}称为此处的可行切空间。</p>
+    <p>例如球面g=x²+y²+z²−1=0在p=(0,1,0)处，Dg=(0,2,0)，故切向第二分量为0，切平面为y=1，法线方向为(0,1,0)。若改为曲线x²+y²=1、z=x，同一点处两行约束梯度为(0,2,0)、(−1,0,1)，核由(1,0,1)张成，切线为p+t(1,0,1)，垂直这条切线的法平面为x+z=0。曲面切平面与曲线法平面属于不同对象，不能因同过一个点便混用。</p>
+  </section>
+
+  <section id="d29-03-2-s6">
+    <h3>六、无约束极值：先消一次项，再判断二次项</h3>
+    <p>对定义域内的点p，若存在一个邻域，使其中所有合法q都满足f(q)≥f(p)，称p为局部极小点；除p以外都严格大于时，称严格局部极小点。反向不等式定义局部极大。若比较整个定义域，才叫全局最小或最大。在p任意小邻域都能找到函数值比f(p)大及比它小的点时，称p为鞍点。</p>
+    <p><strong>一阶必要条件。</strong>若p是内点，f在p可微且有局部极值，则∇f(p)=0。理由是每条坐标直线在p两侧都合法，限制到这条线后有一元内部极值，各偏导必须为0。梯度为0的点称驻点，它只是候选；若p在边界，两侧可行性可能失效，不能直接用此条件。</p>
+    <p>设f在p附近为C²，并且p已是驻点。Taylor式的一次项消失，真实增量为hᵀH<sub>f</sub>(p)h/2+o(‖h‖²)。实对称矩阵H的二次型Q(h)=hᵀHh对每个非零h都正，称正定；都负称负定；既取正值又取负值称不定；仅保证非负称半正定。半正定允许非零方向取0，不能与正定混为一谈。</p>
+    <p><strong>二阶判别。</strong>H<sub>f</sub>(p)正定时，p为严格局部极小；负定时为严格局部极大；不定时为鞍点。证明正定情形时，不能只说每条射线上二次项为正：Q在单位球面连续且正，紧性给出共同最小值c&gt;0，因此Q(h)≥c‖h‖²。余项在全部足够小的h上绝对值小于c‖h‖²/4，真实增量便至少为c‖h‖²/4。负定时对−f使用同一论证；不定时选两个固定方向，分别让步长趋0，主项的相反符号各自压过余项，得到鞍点。</p>
+    <p>反过来，C²内部极小点的Hessian必须半正定：固定方向v，对f(p+tv)的一元极小使用二阶必要条件，得vᵀH<sub>f</sub>(p)v≥0。但半正定不是充分条件。二元时记a=f<sub>xx</sub>(p)、b=f<sub>xy</sub>(p)、c=f<sub>yy</sub>(p)，Δ=ac−b²；Δ&gt;0时看a的正负分别得正定或负定，Δ&lt;0时不定，Δ=0时不能据此分类。a≠0时的配方Q=a(h₁+bh₂/a)²+(Δ/a)h₂²解释了这一判别。</p>
+    <section class="lesson-example" id="d29-03-2-e5">
+      <h4>例题5：Hessian给局部结论，配方才补上全局结论</h4>
+      <p>求f(x,y)=x²+2xy+3y²−4x+4y的驻点与极值，并判断是否为全局最值。</p>
+      <p>择法：函数是含混合项的二次多项式。先用梯度找候选，再用Hessian判局部，最后用精确配方决定全平面的比较。</p>
+      <ol>
+        <li>驻点方程为2x+2y−4=0、2x+6y+4=0，即x+y=2、x+3y=−2。相减得y=−2，进而x=4。</li>
+        <li>Hessian两行为(2,2)、(2,6)，其Δ=12−4=8&gt;0且a=2&gt;0，所以(4,−2)是严格局部极小点。</li>
+        <li>精确配方为f=(x+y−2)²+2(y+2)²−12。平方项同时为0恰在(4,−2)，故唯一全局最小值是−12。沿y=0、|x|趋于无穷，函数趋于正无穷，因此没有全局最大值。</li>
+      </ol>
+      <p>回检：将(4,−2)代入原式，得16−16+12−16−8=−12。常见错因是求出驻点便称极小，或把一个点的正定Hessian当成无需比较便成立的全局结论；本例全局性由最后的恒等式负责。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例三：只看轴向或退化的Hessian都会漏判</h4>
+      <p>f=x²+4xy+y²在原点是驻点，f<sub>xx</sub>=f<sub>yy</sub>=2均为正；但沿y=x时f=6x²&gt;0，沿y=−x时f=−2x²&lt;0，所以原点是鞍点。它反驳“两个纯二阶偏导为正就够”，不反驳完整二次型的正定判别；本例Δ=4−16=−12本来就提示不定。</p>
+      <p>再看x⁴+y⁴与x⁴−y⁴：二者在原点的梯度及Hessian完全相同，均为零，但前者除原点外恒正，是严格极小；后者沿两轴异号，是鞍点。因此Δ=0只表示此判别没有给出答案，不表示没有极值，也不表示必有极值。</p>
+    </aside>
+    <h4>与已有线性工具的连接：最小二乘</h4>
+    <p>给n组实数据(x<sub>i</sub>,y<sub>i</sub>)，用直线ax+b拟合。数据固定，未知量是a、b；残差r<sub>i</sub>=y<sub>i</sub>−ax<sub>i</sub>−b，平方和S=Σr<sub>i</sub>²。令两个偏导为0，得aΣx<sub>i</sub>²+bΣx<sub>i</sub>=Σx<sub>i</sub>y<sub>i</sub>、aΣx<sub>i</sub>+nb=Σy<sub>i</sub>，称正规方程。平方使正负残差不能相互抵消。</p>
+    <p>Hessian为2乘两行为(Σx<sub>i</sub>²,Σx<sub>i</sub>)、(Σx<sub>i</sub>,n)的矩阵。记平均横坐标x̄=Σx<sub>i</sub>/n，其行列式为4nΣ(x<sub>i</sub>−x̄)²。只要横坐标不全相同，它就正定；S是二次函数，在驻点周围的增量恰为正定二次项，故所得解是唯一全局最小。若横坐标全相同为c，只能识别ac+b，不能唯一分离斜率与截距。</p>
+    <p>例如数据(0,1)、(1,2)、(2,2)给5a+3b=6、3a+3b=5，故a=1/2、b=7/6。残差依次为−1/6、1/3、−1/6，平方和为1/6；Σr<sub>i</sub>=0、Σx<sub>i</sub>r<sub>i</sub>=0同时核对了两条正规方程。拟合线不必逐个穿过数据点。</p>
+  </section>
+
+  <section id="d29-03-2-s7">
+    <h3>七、Lagrange乘子：极值只消去可行方向的一阶变化</h3>
+    <p>条件极值仍比较函数值，只是把邻域内的比较对象限为可行点。被比较的f叫目标函数，g=0叫等式约束。例如圆上求f=x+2y，目标不是圆方程，圆也不是目标的等高线。圆外更小的函数值不能否定圆上的条件极小。</p>
+    <p>先看一个C¹约束g=0及正则点p，要求g(p)=0、∇g(p)≠0。可行切空间由∇g(p)·v=0确定。若f在p取得条件局部极值，沿每条经过p的可行曲线，一元函数f(r(t))都在t=0取得极值，故∇f(p)·v=0。因为每个切向都能由真实可行曲线实现，∇f只能落在法向∇g张成的一维空间中。</p>
+    <p><strong>Lagrange乘子必要条件。</strong>上述情形必存在实数λ，使∇f(p)=λ∇g(p)。λ称拉格朗日乘子，是辅助未知量，不是输入坐标；求解必须把g(p)=0一同保留。这只是必要条件，不保证候选存在，也不证明求出的候选必是极值。</p>
+    <p>对m个C¹约束g₁=…=g<sub>m</sub>=0，若p处约束梯度线性独立，则同一论证给∇f(p)=Σ<sub>i=1</sub><sup>m</sup>λ<sub>i</sub>∇g<sub>i</sub>(p)。理由是有限维线性代数的关系：矩阵核的正交补正是各行向量张成的空间。每条独立约束配一个乘子。若梯度不独立，普通乘子条件不再是完整的候选枚举法。</p>
+    <section class="lesson-example" id="d29-03-2-e6">
+      <h4>例题6：圆上的线性目标也能有最大最小</h4>
+      <p>在x²+y²=5上求f=x+2y的全部全局最值点，并解释为何不要求∇f=0。</p>
+      <p>择法：先用紧性保证最值存在，再检查约束正则性，最后由乘子找齐候选并比较。</p>
+      <ol>
+        <li>圆是非空闭有界集合，f连续，故最大最小都取得。取g=x²+y²−5，圆上∇g=(2x,2y)不为零，所以所有最值点都满足普通乘子条件。</li>
+        <li>联立(1,2)=λ(2x,2y)与x²+y²=5。λ不可能为0，由两分量得y=2x；代回圆方程得5x²=5，候选为(1,2)、(−1,−2)。</li>
+        <li>目标值分别为5、−5。存在性与候选完整性已经建立，因此全局最大5在(1,2)取得，全局最小−5在(−1,−2)取得。相应乘子为1/2、−1/2。</li>
+      </ol>
+      <p>回检：内积不等式给|x+2y|≤√5√(x²+y²)=5，等号恰在这两个点。∇f=(1,2)在任何地方都不为零，但它在最值点垂直全部圆周切向，一阶变化已在允许方向上消失。错因是把无约束内部驻点条件照搬到圆上。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>条件反例四：非正则可行点会被乘子方程漏掉</h4>
+      <p>约束g=x²+y²=0只允许原点。取目标f=x，原点同时是此可行集上的最大最小点，因为没有别的可行点可比。但∇f(0,0)=(1,0)，∇g(0,0)=(0,0)，不存在λ使(1,0)=λ(0,0)。这反驳“任意等式约束极值都必满足普通乘子方程”，不反驳要求约束梯度非零的定理。</p>
+      <p>在这个点，形式方程Dg(0)v=0允许全部方向，但真实可行集只有一个点；除零速度外没有可行运动。非正则点不能把导数矩阵的核未经核实就叫作真实切空间，更不能因乘子无解而从候选表中删掉它。</p>
+    </aside>
+  </section>
+
+  <section id="d29-03-2-s8">
+    <h3>八、约束二阶式：为什么必须用L的Hessian</h3>
+    <p>理论延伸：本节在前面局部参数与二阶Taylor的基础上证明受约束二阶判别。设输入有N个坐标，约束有m条，1≤m&lt;N；f、各g<sub>i</sub>在正则可行点p附近均为C²，并且已找到乘子关系∇f(p)=Σλ<sub>i</sub>∇g<sub>i</sub>(p)。把求得的λ<sub>i</sub>固定，定义L(x)=f(x)−Σλ<sub>i</sub>g<sub>i</sub>(x)。H<sub>L</sub>只对输入坐标求二阶导，不把λ也当作坐标求Hessian。</p>
+    <p>约束弯曲会影响二阶变化。沿C²可行曲线r(t)，令r(0)=p、r′(0)=v、r″(0)=a。链式法则给(f∘r)″(0)=vᵀH<sub>f</sub>(p)v+∇f(p)·a；每个恒等式g<sub>i</sub>(r(t))=0则给0=vᵀH<sub>gᵢ</sub>(p)v+∇g<sub>i</sub>(p)·a。后一式各乘λ<sub>i</sub>再相加，恰好消去含a的项，剩下(f∘r)″(0)=vᵀH<sub>L</sub>(p)v。只用H<sub>f</sub>，就会漏掉可行曲线的弯曲贡献。</p>
+    <p>要从逐条曲线走到附近所有可行点，还需统一参数。正则性让隐函数定理产生C²局部参数x=φ(u)，u∈R<sup>N−m</sup>，φ(0)=p；它覆盖全部邻近可行点。C²可由隐函数的一阶导数公式再求导得到。记B=Dφ(0)，其中自由坐标对应的行组成单位矩阵，故B满列秩，且其像正好是可行切空间T<sub>p</sub>。</p>
+    <p>可行点上g<sub>i</sub>=0，所以受限目标h(u)=f(φ(u))=L(φ(u))。由于∇L(p)=0，二阶链式中φ的二阶导所乘项消失，得到H<sub>h</sub>(0)=BᵀH<sub>L</sub>(p)B。因此h(u)−h(0)=uᵀBᵀH<sub>L</sub>(p)Bu/2+o(‖u‖²)。这份同一参数邻域内的Taylor式，补足了只沿某几条可行曲线观察的缺口。</p>
+    <p><strong>受约束二阶判别。</strong>若vᵀH<sub>L</sub>(p)v在全部非零v∈T<sub>p</sub>上为正，便有严格条件局部极小；全为负得严格条件局部极大；在切空间内异号得受限鞍点。证明将前面的无约束二阶判别用于h：B满列秩保证非零u对应非零Bu，正定二次型仍有共同正下界。半正定、半负定或退化时均不能直接分类。若m=N且梯度独立，可行点在局部孤立，不必在零维切空间套单位球面的论证。</p>
+    <p>回到例题6，在最大点(1,2)取λ=1/2，L=x+2y−(x²+y²−5)/2。虽然目标本身的Hessian为零，H<sub>L</sub>=−I；切向满足v₁+2v₂=0，写v=(−2t,t)，便有vᵀH<sub>L</sub>v=−5t²，严格为负。最小点的λ=−1/2使H<sub>L</sub>=I，切向二次式改为正，分别核对两种局部类型。</p>
+    <p>也不能反过来要求H<sub>L</sub>在全空间正定或负定。例如f=xy、g=x²+y²−2，在p=(1,1)有λ=1/2，H<sub>L</sub>两行为(−1,1)、(1,−1)。切向为(t,−t)，代入得到−4t²，故为严格条件极大；全空间方向(1,1)却给0。无关的非切方向退化，不妨碍受限判别成立。</p>
+  </section>
+
+  <section id="d29-03-2-s9">
+    <h3>九、闭区域最值：内部、光滑边界与角点不能混查</h3>
+    <p>若给的是不等式区域D，先问是否有取得最值的整体保证。非空紧集上的连续实函数能取到最大最小；这是一条充分条件，不表示非紧集永远没有最值。得到存在性之后，仍要完整覆盖候选：内部的可微驻点，边界各光滑部分的一元或条件驻点，以及角点、端点、非正则点和函数不可微点。某一类不存在可以说明后排除，不能默默略过。</p>
+    <p>边界写成r(t)时，先研究一元函数f(r(t))，并检查参数区间端点；边界写成正则等式g=0时，可用乘子条件。只有确定正在检查边界，才把相应不等式改成等式；把整个g≤0区域从一开始替换成g=0，会漏掉内部最值。多边形各边的限制式不同，顶点又是边段端点，须单独比较。</p>
+    <section class="lesson-example" id="d29-03-2-e7">
+      <h4>例题7：圆盘的最值可以都在非驻点的边界</h4>
+      <p>在闭圆盘D={x²+y²≤1}上求f=(x−2)²+y²的最大最小值。</p>
+      <p>择法：函数连续且区域紧，最值存在。先检查盘内候选，再把圆周作为一个独立约束处理，最后用距离作全局回检。</p>
+      <ol>
+        <li>盘内的驻点方程为2(x−2)=0、2y=0，只给(2,0)，它不在D内，所以盘内没有极值候选。没有盘内驻点，不等于整个闭区域没有最值。</li>
+        <li>圆周取g=x²+y²−1。乘子方程等价于x−2=λx、y=λy，并联立x²+y²=1。若y≠0，第二式给λ=1，第一式便为x−2=x，矛盾。故y=0，得到两点(1,0)、(−1,0)。</li>
+        <li>代回目标，数值分别为1、9。圆周正则、没有角点，且盘内已查完，所以全局最小1在(1,0)，全局最大9在(−1,0)。</li>
+      </ol>
+      <p>回检：f是到点(2,0)距离的平方。盘内点到原点距离不超过1，三角不等式及反三角不等式给1≤√f≤3，恰在上述两点取等。最小点处∇f=(−2,0)并不为零，因为降低目标所需的向右方向已越出圆盘。常见错因是只解∇f=0，发现驻点在域外便结束。</p>
+    </section>
+    <p>如果把圆盘改为开圆盘，例题中的1和9只能逼近，不能取得；证明只需观察三角不等式在盘内变成严格界。边界是否包含不是无关的写法。画图可帮助发现边界分段，但候选是否遗漏，仍由区域不等式、端点和正则性逐项保证。</p>
+  </section>
+
+  <section class="lesson-exercises" id="d29-03-2-q">
+    <h3>独立练习</h3>
+    <p>以下为自拟题。先检查对象、基点与条件，再计算；答案中的局部、全局及受限范围均是结论的一部分。</p>
+    <ol>
+      <li>
+        <p>令F(x,y)=e<sup>y</sup>+xy+x−2。说明F=0在(1,0)附近能否确定y=φ(x)，求φ′(1)、φ″(1)，并写出φ(1+h)的二阶近似。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>F(1,0)=1+0+1−2=0。F为C²，F<sub>y</sub>=e<sup>y</sup>+x在基点为2，故局部唯一C²函数存在。F<sub>x</sub>=y+1在基点为1，所以φ′(1)=−1/2。</p>
+          <p>由F<sub>xx</sub>=0、F<sub>xy</sub>=1、F<sub>yy</sub>=e<sup>y</sup>，二阶公式在基点成为0+2(−1/2)+(−1/2)²+2φ″(1)=0。即−3/4+2φ″(1)=0，所以φ″(1)=3/8，φ(1+h)=−h/2+3h²/16+o(h²)。二阶系数还须除以2，不能直接写成3/8。</p>
+          <p>代y=k、x=1+h，并用e<sup>k</sup>=1+k+k²/2+o(k²)，原方程变为2k+h+hk+k²/2+o(k²)=0。代入k=−h/2+3h²/16，二次项为3h²/8−h²/2+h²/8=0，核对了系数；这项回检不替代前面的存在性条件。</p>
+        </details>
+      </li>
+      <li>
+        <p>映射T(x,y)=(x²+y,x−y)在(1,0)附近是否有C¹逆？求逆在对应输出处的导数，并判断T是否在整个实平面上一一对应。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>输出为(1,1)。DT(1,0)两行为(2,1)、(1,−1)，行列式−3≠0，故局部C¹逆存在。逆导数为该矩阵的逆，两行为(1/3,1/3)、(1/3,−2/3)；原矩阵与它相乘得到单位矩阵。行列式为负不妨碍可逆。</p>
+          <p>写输出为(u,v)，由v=x−y得y=x−v，再代第一式得x²+x=u+v。在本支x靠近1，取x=(−1+√(1+4u+4v))/2、y=x−v。在(1,1)处根号为3，显式求导分别给x<sub>u</sub>=x<sub>v</sub>=1/3、y<sub>u</sub>=1/3、y<sub>v</sub>=−2/3，与矩阵核对。</p>
+          <p>另一点(−2,−3)也有输出(1,1)，所以T在全平面不是单射，更不是一一对应。这里的另一根离(1,0)较远，不妨碍已选邻域的局部逆。不能因一个逆支存在便忽略另一个代数分支。</p>
+        </details>
+      </li>
+      <li>
+        <p>设f₊(x,y)=(y−x²)²+x⁶，f₋(x,y)=(y−x²)²−x⁶。比较两者在原点的梯度、Hessian及极值类型，并说明二阶判别为何不能直接给答案。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>展开为y²−2x²y+x⁴±x⁶，可以逐项看出两函数在原点梯度都为0，Hessian两行都分别是(0,0)、(0,2)。这个矩阵半正定但不正定，行列式为0，所以二阶判别不分类；不能把“半正定”补说成“严格极小”。</p>
+          <p>对f₊，若x≠0，则x⁶&gt;0；若x=0但y≠0，则(y−x²)²=y²&gt;0。因此除原点以外f₊恒正，原点是唯一严格全局极小点，值为0。</p>
+          <p>对f₋，沿x=0有f₋=y²&gt;0；沿曲线y=x²、x≠0有f₋=−x⁶&lt;0。两类点都能任意接近原点，所以原点是鞍点。这里弯曲路径揭示了平方项恰为0的方向组合；只看固定坐标轴会漏掉负值。</p>
+        </details>
+      </li>
+      <li>
+        <p>在闭三角形D={x≥0，y≥0，x+y≤4}上求f=x²+y²−2x−4y的全部全局最大最小点。须查内部、三条边及顶点。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>D非空且闭有界，f连续，故最大最小都取得。内部驻点由2x−2=0、2y−4=0得(1,2)，它满足x+y=3&lt;4，目标值−5。</p>
+          <p>边x=0上，0≤y≤4，f=(y−2)²−4；边内候选(0,2)值−4，两端(0,0)、(0,4)值均为0。边y=0上，0≤x≤4，f=(x−1)²−1；边内候选(1,0)值−1，两端值为0与8。</p>
+          <p>斜边令y=4−x，0≤x≤4，代入得f=2x²−6x=2(x−3/2)²−9/2。边内候选为(3/2,5/2)，值−9/2；端点仍是(0,4)与(4,0)，值0与8。三条边的端点已覆盖全部顶点，重复出现只需比较一次。</p>
+          <p>比较完整候选表，最小−5仅在(1,2)，最大8仅在(4,0)。配方f=(x−1)²+(y−2)²−5独立核对最小值与唯一性；最大值则由已完成的内部和全部边界比较确定。只做这份配方而不查边界，并不能自动得到最大值。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <section id="d29-03-2-s10">
+    <h3>十、把条件带回结论，再衔接区域换元</h3>
+    <ul>
+      <li>恢复输入前，检查映射在开邻域为C¹、输入输出同维、工作点的导数矩阵可逆。逆导数取在对应输出点；局部一一不等于全域一一。</li>
+      <li>隐式求导前，先核方程在基点成立，再核对待求变量的偏导或偏导子矩阵非退化。二阶求导保留全部链式项，最后才代点。</li>
+      <li>无约束极值先分内部与边界。内部驻点消去一次项后，才用Hessian；退化时回到高阶项、直接不等式或真实路径。</li>
+      <li>条件极值先核可行性与正则性。乘子只列候选，二阶看H<sub>L</sub>在可行切空间的限制；非正则点、角点与端点另查，全局结论还须存在性及完整比较。</li>
+    </ul>
+    <p>下一章研究区域上的累积。同一个导数矩阵不再只用于恢复点，还要描述小面积的缩放；其行列式绝对值进入积分换元公式。但本章的周期映射已经表明，局部不塌缩并不排除远处重复。区域换元因此还要检查整片对应是否不漏不重，不能只见Jacobian非零就套公式。</p>
+  </section>
+<figure class="math-lab" id="lab-book-03-ch2" data-model="contraction" aria-labelledby="lab-title-book-03-ch2"><figcaption id="lab-title-book-03-ch2"><strong>压缩迭代靠近不动点</strong>：增加迭代次数，观察初值如何被压缩到不动点附近，再回正文核对隐函数与约束极值条件。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="压缩迭代靠近不动点静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 80 220 L 480 80" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">压缩迭代靠近不动点</text></svg><div class="plot27" data-model="contraction" aria-label="压缩迭代靠近不动点互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：压缩模型只展示收敛机制，不能替代隐函数定理或极值判别的条件。</p></figure></section><section class="book" id="book-03" data-title="数学下册 多元与无限"><article class="chapter" id="book-03-ch2" data-title="第2章 从压缩迭代到隐函数、局部逆与约束极值"><header class="chapter-head"><div class="kicker">数学下册 多元与无限</div><h2 id="book-03-l79" data-searchable="">第2章 从压缩迭代到隐函数、局部逆与约束极值</h2><div class="reading-actions20"><a href="book-03-ch2.html#math20-03-2">本章动手练习</a><a href="book-03-ch2.html#example20-03-107">本章例题</a></div></header><section class="prerequisite24" id="book-03-ch2-prerequisite24"><h3 id="book-03-ch2-anchor25-1">回顾前章与本章问题</h3><p id="book-03-ch2-prerequisite24-p1">上一章把多元可微解释为对所有小位移都有效的线性近似。例如f(x,y)=x²+xy+2y²在(1,1)处有f_x=3、f_y=5，真实增量为3h+5k+h²+hk+2k²。取h=t、k=−t，得到−2t+2t²；线性预测是−2t，误差2t²除以位移长度√2|t|后趋于0。本章将利用这种统一余项控制，研究线性方程能够唯一求解时，原来的非线性方程在附近是否也能唯一求解。</p><p id="book-03-ch2-prerequisite24-p2">上一章还建立了复合函数的链式法则。复算z=u²+v²、u=x+y、v=x−y，固定y对x求导，得到z_x=2u+2v=4x；先代入化成2x²+2y²也得到4x。本章若已证明方程能确定y=φ(x)，就可以对F(x,φ(x))=0作同样的复合求导；但链式法则只计算已有函数的变化率，不负责证明这个函数存在。</p><p id="book-03-ch2-recap25-3">上一章的二阶Taylor公式用Hessian矩阵记录二次变化，同时强调必须保留一阶项。例如f=x²+2xy+3y²在(1,0)的增量是2h+2k+h²+2hk+3k²。虽然二次型为(h+k)²+2k²，沿k=0、−1&lt;h&lt;0仍有2h+h²&lt;0，所以该点不是极小点。本章将说明何时一阶项必须消失，以及只允许在满足指定方程的点中移动时该检查哪些方向。专升本主线先掌握局部解的条件与求导、局部逆、极值候选和最值比较；算子范数、压缩迭代及多约束二阶证明负责解释这些方法为何成立，保留完整推导。</p><!--V27:BEGIN plot-book-03-ch2-point-1-->
 <figure class="plot27-figure" id="plot27-book-03-ch2-point-1"><figcaption>动态算例：压缩迭代与不动点（模型只展示本例）</figcaption><div class="plot27" data-model="contraction" aria-label="压缩迭代与不动点动态算例"></div></figure>
 <!--V27:END plot-book-03-ch2-point-1--><!--V27:BEGIN point-book-03-ch2-point-1-->
 <section class="visual26" id="v26-book-03-ch2-point-1" data-kind="concept" aria-labelledby="v26-title-book-03-ch2-point-1"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-03-ch2-point-1">压缩迭代与不动点</h4><p class="v26-intro" data-searchable id="v26-intro-book-03-ch2-point-1">自映射T把集合送回自身。若存在共同q&lt;1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="压缩迭代与不动点"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>自映射T把集合送回自身。若存在共同q&lt;1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>T(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>集合须完备且T为压缩自映射；每对点变近但无共同q&lt;1不够。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>集合须完备且T为压缩自映射；每对点变近但无共同q&lt;1不够。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-03-ch2","kind":"concept","after":"book-03-ch2-recap25-3","title":"压缩迭代与不动点","intro":"自映射T把集合送回自身。若存在共同q\u003c1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"集合须完备且T为压缩自映射；每对点变近但无共同q\u003c1不够。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"压缩迭代与不动点\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003e自映射T把集合送回自身。若存在共同q\u0026lt;1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003eT(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e集合须完备且T为压缩自映射；每对点变近但无共同q\u0026lt;1不够。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"自映射T把集合送回自身。若存在共同q\u003c1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"集合须完备且T为压缩自映射；每对点变近但无共同q\u003c1不够。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"T(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。","nodes":[{"label":"概念","note":"自映射T把集合送回自身。若存在共同q\u003c1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。"},{"label":"例子","note":"T(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。"},{"label":"条件","note":"集合须完备且T为压缩自映射；每对点变近但无共同q\u003c1不够。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"T(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。","nodes":[{"label":"概念","note":"自映射T把集合送回自身。若存在共同q\u003c1，使距离经T后至多缩为q倍，迭代误差按几何级数下降并收敛到唯一不动点。"},{"label":"例子","note":"T(x)=(x+2)除以3在[0,2]上，q=1除以3；解T(x)=x得x=1。"},{"label":"条件","note":"判断时先核对：集合须完备且T为压缩自映射；每对点变近但无共同q\u003c1不够。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>

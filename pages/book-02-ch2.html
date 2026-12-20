@@ -1,6 +1,255 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>第2章 矩阵记录作用，行列式记录塌缩 · Reed</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../assets/content.css"><link rel="stylesheet" href="../assets/site.css"><script defer src="../assets/site.js"></script></head>
-<body class="site" data-page-id="book-02-ch2" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details open><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a aria-current="page" href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="book" id="book-02" data-title="数学中册 线性与空间"><article class="chapter" id="book-02-ch2" data-title="第2章 矩阵记录作用，行列式记录塌缩"><header class="chapter-head"><div class="kicker">数学中册 线性与空间</div><h2 id="book-02-l49" data-searchable="">第2章 矩阵记录作用，行列式记录塌缩</h2><div class="reading-actions20"><a href="book-02-ch2.html#math20-02-2">本章动手练习</a><a href="book-02-ch2.html#example20-02-90">本章例题</a></div></header><section class="prerequisite24" id="book-02-ch2-prerequisite24"><h3 id="book-02-ch2-anchor25-1">回顾前章与本章问题</h3><p id="book-02-ch2-prerequisite24-p1">第1章把寻找线性组合系数变成逐坐标解方程。例如把(5,4)写成s(1,2)＋t(2,1)，得到s＋2t＝5、2s＋t＝4，解出s＝1、t＝2。把目标换成任意(a,b)，前章又算出t＝(2a−b)/3、s＝(2b−a)/3，每个目标都有唯一表示。本章将固定的两个方向按列放在一张数表里，让这张表一次记录全部输入与输出，而不只解决一个目标。<span id="book-02-ch2-prerequisite24-p4"></span></p><p id="book-02-ch2-prerequisite24-p2">第1章证明了三种方程操作可以撤销：交换两式、将一式乘非零常数、在一式上加另一式的倍数，所以共同解不变。对x＋2y＝8、3x＋4y＝18，第二式减第一式3倍得到−2y＝−6，再回代得到y＝3、x＝2；在新第二式上加第一式3倍就能恢复原第二式。本章将这些操作表示成矩阵乘法，并用同一套可逆步骤说明求逆算法。注意，保持方程解集不等于保持矩阵的数值，也不等于保持行列式的数值。</p><!--V27:BEGIN point-book-02-ch2-point-3-->
+<body class="site" data-page-id="book-02-ch2" data-root="../"><a class="skip-link" href="#reading">跳至正文</a><header class="site-header"><a class="brand" href="../index.html">Reed</a><button id="catalog-toggle" aria-controls="catalog" aria-expanded="false" type="button">目录</button><a id="resume-link" hidden>继续上次</a><form id="site-search-form" role="search"><label for="site-search">全文检索</label><input id="site-search" type="search" placeholder="术语、句子或章节" autocomplete="off"><button type="submit">搜索</button></form></header><div class="site-layout"><aside id="catalog" aria-label="六册目录"><button id="catalog-close" type="button">收起目录</button><nav id="catalog-list"><details><summary>数学上册 变化与累积</summary><ol><li><a href="../pages/book-01.html">读者与路线</a></li><li><a href="../pages/book-01-ch0.html">第0章 实数为什么能承接无限逼近</a></li><li><a href="../pages/book-01-ch1.html">第1章 输入、邻近与函数极限</a></li><li><a href="../pages/book-01-ch2.html">第2章 数列与不预知答案的收敛</a></li><li><a href="../pages/book-01-ch3.html">第3章 连续、间断与整体保证</a></li><li><a href="../pages/book-01-ch4.html">第4章 导数、微分与局部线性模型</a></li><li><a href="../pages/book-01-ch5.html">第5章 中值、形状与泰勒误差</a></li><li><a href="../pages/book-01-ch6.html">第6章 原函数与积分方法的选择</a></li><li><a href="../pages/book-01-ch7.html">第7章 定积分与微积分基本定理</a></li><li><a href="../pages/book-01-ch8.html">第8章 几何与物理中的小片模型</a></li><li><a href="../pages/book-01-ch9.html">第9章 反常累积与实数完备性</a></li></ol></details><details open><summary>数学中册 线性与空间</summary><ol><li><a href="../pages/book-02.html">读者与路线</a></li><li><a href="../pages/book-02-ch1.html">第1章 从位移合成到线性方程组</a></li><li><a aria-current="page" href="../pages/book-02-ch2.html">第2章 矩阵记录作用，行列式记录塌缩</a></li><li><a href="../pages/book-02-ch3.html">第3章 空间、基与自由方向的数量</a></li><li><a href="../pages/book-02-ch4.html">第4章 线性映射、矩阵表示与换基方向</a></li><li><a href="../pages/book-02-ch5.html">第5章 内积、正交分解与最佳近似</a></li><li><a href="../pages/book-02-ch6.html">第6章 特征方向、二次型与保持长度的主轴</a></li><li><a href="../pages/book-02-ch7.html">第7章 位置、方向与二次曲面的完整轨迹</a></li><li><a href="../pages/book-02-ch8.html">第8章 多项式关系、循环作用与Jordan链</a></li><li><a href="../pages/book-02-ch9.html">第9章 双线性配对、对偶测量与辛形式</a></li></ol></details><details><summary>数学下册 多元与无限</summary><ol><li><a href="../pages/book-03.html">读者与路线</a></li><li><a href="../pages/book-03-ch1.html">第1章 多条路径、全微分与高阶近似</a></li><li><a href="../pages/book-03-ch2.html">第2章 从压缩迭代到隐函数、局部逆与约束极值</a></li><li><a href="../pages/book-03-ch3.html">第3章 区域累积、Jacobian与重积分换元</a></li><li><a href="../pages/book-03-ch4.html">第4章 微分方程：函数解、结构与存在</a></li><li><a href="../pages/book-03-ch5.html">第5章 数项级数、任意尾段与无限运算</a></li><li><a href="../pages/book-03-ch6.html">第6章 函数列、一致误差与运算交换</a></li><li><a href="../pages/book-03-ch7.html">第7章 幂级数、端点与傅里叶表示</a></li><li><a href="../pages/book-03-ch8.html">第8章 曲线曲面积分、定向与边界定理</a></li><li><a href="../pages/book-03-ch9.html">第9章 含参积分：有限差商、无穷尾部与欧拉积分</a></li></ol></details><details><summary>英语上册 词句到篇章</summary><ol><li><a href="../pages/book-04.html">读者与路线</a></li><li><a href="../pages/book-04-ch1.html">第1章 从字形和词义写出第一句话</a></li><li><a href="../pages/book-04-ch2.html">第2章 两种句子骨架与句子成分</a></li><li><a href="../pages/book-04-ch3.html">第3章 数量、限定与代词怎样协作</a></li><li><a href="../pages/book-04-ch4.html">第4章 谓语怎样表达习惯和过去</a></li><li><a href="../pages/book-04-ch5.html">第5章 进行、完成与将来的参照时间</a></li><li><a href="../pages/book-04-ch6.html">第6章 否定、提问与回答的两条路线</a></li><li><a href="../pages/book-04-ch7.html">第7章 能力、义务、推测与被动</a></li><li><a href="../pages/book-04-ch8.html">第8章 从并列到从句的第一步</a></li></ol></details><details><summary>英语下册 复杂表达与读写</summary><ol><li><a href="../pages/book-05.html">读者与路线</a></li><li><a href="../pages/book-05-ch1.html">第1章 长句先分层：知道的内容、名词的修饰与事情的关系</a></li><li><a href="../pages/book-05-ch2.html">第2章 多个动作怎样写：从完整主干到非谓语</a></li><li><a href="../pages/book-05-ch3.html">第3章 比较什么、谁与谓语配合：长句里的对象与主谓一致</a></li><li><a href="../pages/book-05-ch4.html">第4章 事实与设想分开：条件、愿望和建议中的虚拟语气</a></li><li><a href="../pages/book-05-ch5.html">第5章 信息放到句首后：倒装怎样移动而不换角色</a></li><li><a href="../pages/book-05-ch6.html">第6章 突出哪一块：强调、形式主语与指代的精确写法</a></li><li><a href="../pages/book-05-ch7.html">第7章 把长句放回全文：阅读、完形与匹配的证据链</a></li><li><a href="../pages/book-05-ch8.html">第8章 从中文事实写到完整书面任务：翻译、段落与信件</a></li></ol></details><details><summary>政治 历史问题与理论解释</summary><ol><li><a href="../pages/book-06.html">读者与路线</a></li><li><a href="../pages/book-06-ch1.html">第1章 历史坐标与理论为什么发展</a></li><li><a href="../pages/book-06-ch2.html">第2章 为什么先完成新民主主义革命</a></li><li><a href="../pages/book-06-ch3.html">第3章 革命道路的必要性、可能性与三大法宝</a></li><li><a href="../pages/book-06-ch4.html">第4章 从社会主义改造到建设道路初步探索</a></li><li><a href="../pages/book-06-ch5.html">第5章 初级阶段、社会主义本质与改革开放</a></li><li><a href="../pages/book-06-ch6.html">第6章 党的建设与发展的理论接续</a></li><li><a href="../pages/book-06-ch7.html">第7章 新时代、主要矛盾与中国式现代化</a></li><li><a href="../pages/book-06-ch8.html">第8章 基本经济制度与高质量发展</a></li><li><a href="../pages/book-06-ch9.html">第9章 人民立场、分配与民生保障</a></li><li><a href="../pages/book-06-ch10.html">第10章 民主制度与全面依法治国</a></li><li><a href="../pages/book-06-ch11.html">第11章 文化发展与人与自然的关系</a></li><li><a href="../pages/book-06-ch12.html">第12章 国家安全、国防、统一与国际合作</a></li><li><a href="../pages/book-06-ch13.html">第13章 党的全面领导与长期执政条件下的自身建设</a></li></ol></details></nav></aside><div class="reading-column"><section id="search-panel" hidden aria-label="检索结果"><p id="search-state" role="status" aria-live="polite"></p><ol id="search-results"></ol></section><div class="reader-options"><label for="site-font">字号</label><select id="site-font"><option value="18">18</option><option value="20" selected>20</option><option value="24">24</option></select><label for="solution-choice20">例题答案</label><select id="solution-choice20"><option value="hidden">先看题</option><option value="standard">规范作答</option><option value="detail">详细拆解</option></select></div><main id="reading" class="site-reading" tabindex="-1"><section class="lesson" id="d29-02-2" data-chapter="book-02-ch2" aria-labelledby="d29-02-2-title">
+  <header>
+    <p class="lesson-kicker">概念、推导与练习</p>
+    <h2 id="d29-02-2-title">矩阵怎样记录作用：复合、可逆与秩</h2>
+    <p>给定一张系数表，怎样读出它对所有输入的作用？连续做两次，怎样写成一张新表？给定输出，何时能还原输入，何时有些输出根本到不了？本章先用坐标和消元回答，再给出行列式、秩、核与像的判据。</p>
+    <p>第1章把线性组合化成了方程。要把 (5, 4) 写成 s(1, 2)＋t(2, 1)，先列 s＋2t＝5、2s＋t＝4；第二式减第一式的两倍得到 −3t＝−6，回代得 s＝1、t＝2。前章证明这一步可撤销：加回第一式的两倍便恢复原式。本章把两个固定方向按列排起来，并用可撤销的消元判断所有目标是否可达。</p>
+    <p><strong>专升本主线：</strong>尺寸与复合、消元求逆、行列式计算及秩判方程。读完主线即可做本章独立练习。换基的三种关系用于辨清后续题意；高阶分组展开、分块消元与乘积秩放在延伸阅读，分别用到余子式、逆矩阵和核与像。</p>
+  </header>
+
+  <section id="d29-02-2-s1">
+    <h3>把每个单位输入的去向排成一列</h3>
+    <p>要记录多个输出怎样依赖多个输入，把各个输出式的系数按顺序排成数表，叫<strong>矩阵</strong>。记 A＝(a<sub>ij</sub>)，其中 a<sub>ij</sub> 是第 i 行、第 j 列的数。m×n 表示 m 行、n 列，m、n 都是正整数。本章只用实数；ℝ<sup>n</sup> 表示所有 n 项实数列。写数表时，方括号内逗号隔开同一行的元素，分号隔开两行；如 [1, 2；0, −1] 的第2行是 0、−1。向量写成 (s, t) 时仍按输入列或输出列使用。</p>
+    <p>一个 m×n 矩阵接收 n 项列 x，送出 m 项列 Ax。第 i 个输出是 a<sub>i1</sub>x<sub>1</sub>＋…＋a<sub>in</sub>x<sub>n</sub>。所以 [1, 2；0, −1] 作用于 (3, 2)，得到 (7, −2)。行告诉我们怎样算某个输出坐标；现在反过来问，一列记录的是什么？</p>
+    <p>在第 j 项放 1、其余项放 0 的列记 e<sub>j</sub>，叫第 j 个标准单位向量。把 e<sub>j</sub> 送入 A，输出是第 j 列，因为第 j 个输入系数是 1，其余都是 0。因此把 A 的各列记为 a<sub>1</sub>, …, a<sub>n</sub> 时，有 Ax＝x<sub>1</sub>a<sub>1</sub>＋…＋x<sub>n</sub>a<sub>n</sub>。带一个下标的 a<sub>j</sub> 是整列，带两个下标的 a<sub>ij</sub> 是一个数。前章的两种位移放在第1、2列后，输入 (1, 2) 的输出正是 (5, 4)。</p>
+    <p>把输入送到输出的规则记作 T，T(x) 是输入 x 的像。如果对任意同尺寸输入 x、y 和实数 c 都有 T(x＋y)＝T(x)＋T(y)、T(cx)＝cT(x)，就叫<strong>线性变换</strong>，允许输入与输出项数不同。上面的矩阵规则满足这两条：每个输出都是输入各项乘固定系数后相加，代入即可按实数分配律拆开。反过来，由 x＝x<sub>1</sub>e<sub>1</sub>＋…＋x<sub>n</sub>e<sub>n</sub> 和两条性质可知，T(x) 是各 T(e<sub>j</sub>) 按相同系数的组合。把它们按列排好，便记录了全部作用；同一套坐标中没有第二张不同的表也能记录同样的作用。</p>
+    <p>例如 T(x, y)＝(x, 2x−y, y) 是从 ℝ<sup>2</sup> 到 ℝ<sup>3</sup> 的线性变换，矩阵的两列为 (1, 2, 0) 和 (0, −1, 1)。而输入 x 输出 x＋1 的规则把 0 送成 1，不满足 T(0)＝0，无法用本章的矩阵直接记录。给定输出再寻找能产生它的输入，才是在解方程 Ax＝b；计算 Ax 与解 Ax＝b 是相反的提问。</p>
+  </section>
+
+  <section id="d29-02-2-s2">
+    <h3>先做右边的作用，再由行乘列算复合</h3>
+    <p>把前一步的输出当作后一步的输入，叫两个作用的复合。若 B 为 n×p、A 为 m×n，先 B 后 A 的复合矩阵记 AB，满足 (AB)x＝A(Bx)。中间都是 n 项，才接得上；最后 AB 有 m 行、p 列。要找第 j 列，只要依次作用于 e<sub>j</sub>：B 先给出自己的第 j 列，A 再作用于这条中间列。因此 (AB)<sub>ij</sub>＝a<sub>i1</sub>b<sub>1j</sub>＋…＋a<sub>in</sub>b<sub>nj</sub>。写成求和号是 Σ<sub>k＝1</sub><sup>n</sup>a<sub>ik</sub>b<sub>kj</sub>，i、j 固定，只让中间指标 k 遍历 n 项。</p>
+    <p>只要尺寸允许，(AB)C 与 A(BC) 都把同一输入依次送过 C、B、A；它们在每个单位输入上的结果相同，所以矩阵相同。这是结合律，不会改变先后次序。相加 A＋B 要求两表同尺寸，把对应元素相加；数乘 cA 把每个元素乘 c。这样定义后，(A＋B)x＝Ax＋Bx、(cA)x＝c(Ax)，再结合每条线性规则保加法，就得到乘法对加法的两侧分配律。</p>
+    <p>行列数相等的矩阵叫<strong>方阵</strong>，n×n 也称 n 阶。要记下不改变任何输入的作用，使用 n 阶<strong>单位矩阵</strong> I<sub>n</sub>：行号等于列号的位置组成主对角线，线上填 1，其余填 0。对 m×n 的 A，I<sub>m</sub>A＝A＝AI<sub>n</sub>，左右单位矩阵的大小按两端决定。所有元素为 0 的零矩阵可以是长方阵，它把所有输入送到零，不能当作单位矩阵。</p>
+    <p>把行列交换得到<strong>转置</strong> A<sup>ᵀ</sup>，即 (A<sup>ᵀ</sup>)<sub>ji</sub>＝a<sub>ij</sub>，尺寸变为 n×m。例如 [1, 2, 3；4, 5, 6] 转置后为 [1, 4；2, 5；3, 6]。若 AB 有定义，则 (AB)<sup>ᵀ</sup>＝B<sup>ᵀ</sup>A<sup>ᵀ</sup>：两边第 j 行第 i 列分别把 a<sub>ik</sub>b<sub>kj</sub>、b<sub>kj</sub>a<sub>ik</sub> 对 k 求和。交换的是每项中的实数，不能据此交换整个矩阵。</p>
+    <section class="lesson-example" id="d29-02-2-e1">
+      <h4>例题1：先混合两项输入，再记录三项输出</h4>
+      <p>取 A＝[1, 2；0, 1；−1, 1]、B＝[2, −1；1, 1]。写出先 B 后 A 的矩阵，并判断反过来的复合能否做。</p>
+      <p><strong>择法：</strong>A 接收两项，B 输出两项。用 A 处理 B 的两个单位输入的输出，直接读取 AB 的两列。</p>
+      <ol>
+        <li>B 的第1列是 (2, 1)。A 作用后得到 (2＋2×1, 1, −2＋1)＝(4, 1, −1)。</li>
+        <li>B 的第2列是 (−1, 1)。A 作用后得到 (−1＋2×1, 1, 1＋1)＝(1, 1, 2)。因此 AB＝[4, 1；1, 1；−1, 2]。</li>
+        <li>反过来，A 输出三项而 B 只接收两项，BA 没有定义。</li>
+      </ol>
+      <p><strong>回检：</strong>任意 (s, t) 经 B 得 (2s−t, s＋t)，再经 A 得 (4s＋t, s＋t, −s＋2t)，与 AB 的三行相符。易错点是按口述的先后写成 BA，或把 A 作用后的列按行填回。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>同阶保证两种乘积都有定义，不保证可以交换</h4>
+      <p>设 J(x, y)＝(y, x)，H(x, y)＝(3x, y)。两者都是二阶。对 (1, 0)，HJ 先交换再伸缩，得 (0, 1)；JH 先伸缩再交换，得 (0, 3)。这推翻了“同阶就可交换”，不否定同阶的某些特殊矩阵确实可交换，例如任何二阶矩阵和 I<sub>2</sub>。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-2-s3">
+    <h3>用初等矩阵记消元，判断能否双侧撤销</h3>
+    <p>要用另一张表完全撤销一个 n 阶方阵 A，要求同阶的 B 满足 BA＝AB＝I<sub>n</sub>。这时称 A <strong>可逆</strong>，B 是它的<strong>逆矩阵</strong>，写成 A<sup>−1</sup>。BA＝I 表示 B 能从 Ax 恢复每个输入 x；AB＝I 保证任给输出 b，都可以用 Bb 当作一个输入。若 B、C 都是 A 的双侧逆，则 B＝B(AC)＝(BA)C＝C。若两个同阶方阵 A、B 都可逆，(AB)<sup>−1</sup>＝B<sup>−1</sup>A<sup>−1</sup>，因为先撤销最后实施的 A，再撤销 B；从两侧相乘都消成 I。</p>
+    <p>第1章的三种合法行操作是换两行、一行乘非零数、一行加另一行的倍数。把一次这样的操作用在 I<sub>m</sub> 上，所得矩阵 E 叫 m 阶<strong>初等矩阵</strong>。左乘 EA 就把同一操作用到了 A 的 m 行上：E 的每一行指定如何组合 A 的各行；对 I<sub>m</sub> 操作时未改的行仍只取自己，改的行据此做相同的替换。例如 E＝[1, 0；3, 1] 左乘两行矩阵，让新第2行等于旧第2行加第1行的3倍。改成右乘时必须让 A 有两列，AE 的第1列是原第1列加原第2列的3倍，第2列不变。不要把行号方向原封不动抄给列操作。</p>
+    <p>换行再换回，一行乘 c 后再乘 1/c，加了另一行的 k 倍后再减去同一倍数，都会恢复原行。逆操作同样可写成左乘，故每个 E 都可逆。若依次作 E<sub>1</sub>、E<sub>2</sub>、E<sub>3</sub> 三步，累计左乘的是 E<sub>3</sub>E<sub>2</sub>E<sub>1</sub>。解 Ax＝b 时同样的累计矩阵还要乘到 b 上：乘它可从原式得到新式，乘它的逆又能从新式回来，因此新旧方程同解。</p>
+    <p>消元所得<strong>阶梯形</strong>把零行放在下方，每条非零行的首个非零数叫主元；下一条非零行的主元列在前一条的右边。做法是从左往右找剩余行中可用的非零位置，必要时换到当前首行，再用行加倍数把下方同列清零；当列中已无可用数时跳过该列。因回代时主元非零，齐次方程 Ax＝0 若有无主元的列，可令一个相应未知量为 1、其他无主元未知量为 0，再求各主元未知量，得到非零解。</p>
+    <p><strong>求逆步骤：</strong>把 A 和同阶 I 写在一起，记 [A｜I]。行操作必须对两块一起做；若累计操作为 L，结果便是 [LA｜L]。若每列都有主元，可把左块主元归一，再从最后一列往前消去主元上方的元素，得到 [I｜L]。此时 LA＝I，而 L 本就可逆，所以 A＝L<sup>−1</sup>，AL＝I，右块才确实是 A<sup>−1</sup>。若缺主元，非零解 h 满足 Ah＝0，A 会把 h 与零输入送到同一输出；有左逆便能推出 h＝0，因此不可能有逆。这个论证也说明：同阶方阵只要能从左侧乘回单位矩阵，就会有双侧逆；从右侧乘回的情况先转置，便归入左侧情形。</p>
+    <section class="lesson-example" id="d29-02-2-e2">
+      <h4>例题2：首个对角位置为零，仍能求逆</h4>
+      <p>求 A＝[0, 2；1, 3] 的逆。<strong>择法：</strong>首列下方有非零数，先换行再消元，不对 0 做除法。</p>
+      <ol>
+        <li>初始两行是 (0, 2｜1, 0)、(1, 3｜0, 1)。交换，得到 (1, 3｜0, 1)、(0, 2｜1, 0)。</li>
+        <li>第2行除以 2，得到 (0, 1｜1/2, 0)。第1行减新第2行的3倍，得到 (1, 0｜−3/2, 1)。</li>
+        <li>左块已是 I<sub>2</sub>，右块给出 A<sup>−1</sup>＝[−3/2, 1；1/2, 0]。</li>
+      </ol>
+      <p><strong>回检：</strong>A 把 (x, y) 送到 (2y, x＋3y)。右块把 (u, v) 送到 (v−3u/2, u/2)。按两个次序代入，分别恢复 (x, y) 与 (u, v)。易错点是只对左块换行，或把 A 的元素逐项取倒数；逆矩阵撤销的是整个作用。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>长方阵有单侧恢复，不等于有双侧逆</h4>
+      <p>令 U＝[1；0]、V＝[1, 0]。VU＝I<sub>1</sub>，但 UV＝[1, 0；0, 0]≠I<sub>2</sub>。V 能还原 U 的每项实际输出，却不能让 (0, 1) 成为 U 的输出。这反驳把方阵的单侧判据移到长方阵；它不反驳同阶方阵的结论。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-2-s4">
+    <h3>为什么主元数同时数出独立行和独立列</h3>
+    <p>回顾零组合检验：若一组向量 v<sub>1</sub>, …, v<sub>k</sub> 的组合 c<sub>1</sub>v<sub>1</sub>＋…＋c<sub>k</sub>v<sub>k</sub>＝0 只能由全部 c<sub>j</sub> 为 0 得到，就叫<strong>线性无关</strong>；若有不全为零的系数，则线性相关。让所有实系数任取，所得结果的集合叫这组向量的<strong>张成</strong>。例如 (1, 2)、(2, 4) 张成过原点的一条直线，第二向量已由第一向量乘 2 得到。</p>
+    <p>在 ℝ<sup>n</sup> 中，含零向量并且对相加、实数倍封闭的集合叫<strong>子空间</strong>；封闭是说算出的结果仍在集合内。张成是这样的集合。若其中一组向量无关并张成整个集合，便是它的一组<strong>基</strong>。向量可由基组合出来，系数也唯一，因为两组系数相减只会给零组合；这些系数叫该向量在这组基下的坐标。上面的直线可取 (1, 2) 作基；只含零向量的空间取空基。</p>
+    <p>只要某组无关向量尚未张成目标集合，就可选一个不在其张成中的向量添进去。若添后出现零组合，新向量的系数不为 0 时可以解出它原已在张成中；系数为 0 时又回到旧组的无关性。由此，有限向量组里能选出的最多无关向量必张成原组。基的个数称<strong>维数</strong>，记 dim。它不依赖选法：若 r 个向量已能张成，另有 s 个无关向量，把后者分别写成前者的组合；找这 s 个向量的零组合时，只须令基向量前的 r 个系数全为零，就得到 r 条齐次方程、s 个未知数。若 s＞r，消元有自由变量，产生非零的系数列，矛盾。对两组基互换角色，个数便相等。</p>
+    <p>从矩阵原行里最多能选四个还是五个无关向量，是行所含独立限制的计数，叫<strong>行秩</strong>；从原列里能选的最多无关个数叫<strong>列秩</strong>。行的张成在 ℝ<sup>n</sup>，列的张成在 ℝ<sup>m</sup>，两者不必是同一个集合。对 m×n 的 A，用可逆行操作得到阶梯形 U＝LA。下面说明这两个计数都等于 U 的主元数 r：</p>
+    <ol>
+      <li><strong>行：</strong>新行由旧行组合，逆操作又用新行组合出旧行，故张成不变。U 的 r 条非零行无关：若有不全为零的系数，取系数非零的最靠上那一行。在它的主元列，下方行均为零，上方行系数为零，这个坐标不能合成零。因此这 r 行是行空间的一组基。</li>
+      <li><strong>列：</strong>同一列系数 x 满足 Ux＝0 当且仅当 Ax＝0，因为 L 可逆。取 U 的 r 个主元列，限制到前 r 行后，得到主对角线下方为零、对角元全非零的方阵，故回代知这些列无关。要组合 U 的任一列，也只需令这 r 个坐标相等，回代可解出组合系数；其余行全是零，不增加约束。若 r＝0，所有列都为零。因此主元列恰为列空间的一组基，列间零组合关系传回原矩阵后，原 A 的相同列号给出 A 的列空间基。</li>
+    </ol>
+    <p>共同的数叫矩阵的<strong>秩</strong>，记 rank A，不超过 m、n 中的较小者。例如 [1, 2, −1；2, 4, −2] 有一个主元，秩为 1。行消元后第一列成为 (1, 0)，它不是原来列空间中的向量；若要原来的基，应取原第一列 (1, 2)。一般地，左乘可逆方阵 P 保留原列的零组合关系，秩不变；右乘可逆方阵 Q 时 AQ 的列由 A 的列组合，而 A＝(AQ)Q<sup>−1</sup> 给出反方向，所以列的张成乃至秩都不变。这里 P 为 m 阶、Q 为 n 阶。</p>
+  </section>
+
+  <section id="d29-02-2-s5">
+    <h3>从有向面积到排列定义，再证明缩放公式</h3>
+    <p>在平面上，要记录有顺序的两条边 u＝(a, c)、v＝(b, d) 张开了多大、方向是否翻转，可用实数 ad−bc，叫二阶方阵 A＝[a, b；c, d] 的<strong>行列式</strong>，记 det A。若 u≠0，把 u 逆时针转四分之一圈得到 (−c, a)。沿这条垂线的单位方向量出带正负的高度，得到 (−cb＋ad)/√(a²＋c²)。用底长 √(a²＋c²) 乘它，就有 ad−bc；当 u＝0，区域退成线段，公式仍给 0。绝对值是普通面积，正负表示从原点沿 u、再沿 v 绕边时相对于标准方向的定向。对 [0, 1；1, 0]，两条单位边交换，面积仍是 1、有向面积变成 −1。</p>
+    <p>推广到 n 阶时，每一项从每行选一个元素，同时每列也恰用一次。把 1 至 n 各用一次来排序，叫一个<strong>排列</strong>，记 σ，σ(i) 是第 i 个位置上的列号。若 i＜j 而 σ(i)＞σ(j)，就有一个逆序对。记逆序对数 N(σ)，符号 ε(σ)＝(−1)<sup>N(σ)</sup>，即偶数取正、奇数取负。例如 231 有位置对 (1, 3)、(2, 3) 两个逆序，符号为正；第1、2、3行依次选第2、3、1列。S<sub>n</sub> 表示全部这样的排列，Σ<sub>σ∈S<sub>n</sub></sub> 表示逐个排列求和：</p>
+    <p>det A＝Σ<sub>σ∈S<sub>n</sub></sub> ε(σ) a<sub>1,σ(1)</sub> a<sub>2,σ(2)</sub> … a<sub>n,σ(n)</sub>。</p>
+    <p>二阶只有 12 与 21，两项合成 ad−bc。三阶有 123、132、213、231、312、321 六项，符号依次为正、负、负、正、正、负；四阶已经有 4×3×2×1＝24 项，不能沿用三阶画斜线的办法。零阶行列式约定为 1，表示删到没有剩余行、列时的空乘积；任何正阶零方阵的行列式仍为 0。长方阵没有通常意义的行列式。</p>
+    <p>交换两个相邻位置，只改变这两个值之间的先后；它们与外侧位置形成的逆序总数不变，故符号反转。交换相隔的两个位置，可先把前一个值移到后一个的位置，再把原来的后一个值移回前面；距离若为 d，分别需 d 次、d−1 次相邻交换，合计奇数次，仍反号。因此交换矩阵两行时，把每个排列的相应两个位置互换，恰与原矩阵的一项配对，乘积不变而符号反转。</p>
+    <p>行列式转置后不变：每个原排列 σ 改由列号找回行号，得到逆排列 σ<sup>−1</sup>，它满足 σ<sup>−1</sup>(σ(i))＝i。原逆序对 (i, j) 对应逆排列的逆序对 (σ(j), σ(i))，这是一一对应，故符号不变；乘积仍用同一批元素。由此列交换也反号。两行相同或两列相同时，交换后矩阵没变而行列式应反号；实数中只有 0 等于自己的相反数，所以值为 0。</p>
+    <p>排列每项恰用固定行中的一个元素。若该行改为 c 倍一条行加 d 倍另一条行，其他行不动，用实数分配律拆开每项，求和就得到相应两个行列式的 c 倍与 d 倍之和。列的论证相同，因为每项也恰用每列一次。这叫<strong>分别线性</strong>。它不表示对整张表的加法线性：I<sub>2</sub>＋I<sub>2</sub> 的行列式是 4，两个行列式之和是 2。整张 n 阶阵乘 c，则各行都贡献一次 c，结果为 det(cA)＝c<sup>n</sup>det A。</p>
+    <p><strong>乘积定理：</strong>若 A、B 为同阶方阵，det(AB)＝det A·det B，不要求两者可逆。AB 的每列是 A 各列的组合，系数取自 B 的相应列。逐列拆开，某项若从 A 选到重复的列就为零；其余项依次选 A 的第 τ(1), …, τ(n) 列，τ 是一个排列。按相邻交换把它们排回原顺序，每次反号，所需交换次数的奇偶与逆序数相同，因为每步反转一次奇偶，而原顺序没有逆序。于是这项保留 ε(τ)det A，另乘 b<sub>τ(1),1</sub> … b<sub>τ(n),n</sub>。余下的带符号系数求和是 det(B<sup>ᵀ</sup>)＝det B，结论得证。</p>
+    <p>现在把 n 条有顺序的边按列排成 V，让每条边的组合系数各自在 [0, 1] 取值，得到一个平行多面体；二维是平行四边形。用 det V 记录有向 n 维体积，二维已与底乘高算出的有向面积核对。A 作用后边按列变为 AV，有向体积变成 det A·det V，所以 det A 是<strong>有向体积缩放因子</strong>。负号表示定向反转，不是普通体积为负；绝对值描述整体面积或体积的伸缩，不是每条边长度的伸缩。</p>
+    <p>可以在坐标纸上取参数 t，观察 A<sub>t</sub>(x, y)＝(2y, tx＋y)。按 (0, 0)、(1, 0)、(1, 1)、(0, 1) 的顺序标出单位方格顶点，输出依次为 (0, 0)、(0, t)、(2, t＋1)、(2, 1)。面积为 2|t|；t＞0 按顺时针绕边，t＜0 则为逆时针。t＝0 时第一条边归零，方格压到从 (0, 0) 到 (2, 1) 的线段上。这里图像只解释这族矩阵；任意阶的缩放来自上述乘积定理，不能靠画出几个 t 证明。</p>
+  </section>
+
+  <section id="d29-02-2-s6">
+    <h3>按行展开和消元化简：每步记对符号与倍数</h3>
+    <p>为了固定一次选法后少算一些项，对位置 (i, j) 删去第 i 行、第 j 列，保留其余行列的原顺序。所得小方阵的行列式叫<strong>余子式</strong> M<sub>ij</sub>；乘上位置符号后叫<strong>代数余子式</strong> C<sub>ij</sub>＝(−1)<sup>i＋j</sup>M<sub>ij</sub>。固定第 i 行，把排列项按 σ(i)＝j 分组。将这一行和这一列分别移到首位需 i−1 与 j−1 次交换；移完后选中位置固定，其余选法正好遍历删行删列后的排列。换回原顺序的符号就是 (−1)<sup>i＋j</sup>，故第 j 组贡献 a<sub>ij</sub>C<sub>ij</sub>。</p>
+    <p>把这些贡献相加，就是按第 i 行展开：det A＝Σ<sub>j＝1</sub><sup>n</sup>a<sub>ij</sub>C<sub>ij</sub>。对转置用行展开，便得到固定 j、对 i 求和的列展开。比如 [2, 3；5, 7] 首行余子式是 7、5，代数余子式是 7、−5；首行展开为 2×7＋3×(−5)＝−1。优先找零项多的整行或整列，不能从几行挑几个顺眼的数相加。</p>
+    <p>主对角线下方全为零叫上三角，线上方全为零叫下三角。上三角按末行展开，只剩末位元素乘删去末行末列后的行列式，位置符号为正；剩余矩阵仍是上三角，继续展开到一阶，得到所有主对角元的积。下三角转置后是上三角，对角元不变，故也取对角积。对角元为零时也适用。</p>
+    <p>把方阵用行操作化成三角形时，要同时记录原行列式与当前值的关系：</p>
+    <ul>
+      <li>交换两行，当前行列式乘 −1。</li>
+      <li>一行乘 c，当前行列式乘 c，因为每项恰用该行一次。用来消元时取 c≠0，才可追溯原值。</li>
+      <li>一行加另一行 k 倍，当前行列式不变。拆成原值加 k 倍另一个行列式，后者有两条相同行，值为 0。</li>
+    </ul>
+    <p>列操作有同样的数值规则。注意这里跟踪的是标量 det；对增广矩阵做同解消元，跟踪的则是方程组的解集。换行在前者变号，在后者不改变解，两个判断并不冲突。</p>
+    <section class="lesson-example" id="d29-02-2-e3">
+      <h4>例题3：换行与缩放之后，怎样还原原行列式</h4>
+      <p>求 A＝[0, 2, 1；1, 1, 1；2, 3, 4] 的行列式。<strong>择法：</strong>先换出首列主元，化为上三角。这个例子保留一次归一，便于看清缩放因子。</p>
+      <ol>
+        <li>交换第1、2行，行列式变为 −det A。第3行减新第1行的2倍，得到 (0, 1, 2)，这一步不改变当前值。</li>
+        <li>第2行 (0, 2, 1) 除以 2，得到 (0, 1, 1/2)，当前行列式为 −det A/2。第3行减新第2行，得到 (0, 0, 3/2)，当前值不变。</li>
+        <li>三角形对角积为 1×1×(3/2)＝3/2。因此 −det A/2＝3/2，原值为 −3。</li>
+      </ol>
+      <p><strong>回检：</strong>按原矩阵第1列展开，首项为零，其余两项为 −1×(2×4−1×3) 和 2×(2×1−1×1)，相加为 −5＋2＝−3。若只把最终对角积抄为答案，就漏了换行符号和第2行缩放；若改用行加倍数直接消去 1，也可以避免归一造成的因子。</p>
+    </section>
+    <p><strong>方阵判据：</strong>对 n 阶 A，det A≠0、rank A＝n、A 可逆互相等价。消元若有 n 个主元，阶梯形为上三角且对角元均非零，原 det 只经历非零倍乘，所以不为 0；第3节也已从这个阶梯形推出可逆。若少一个或更多主元，则阶梯形有零行，det 为 0，齐次组有非零解，所以不可逆。非零行列式是可逆的充分条件也是必要条件：前一种说法允许由 det 判逆，后一种允许由可逆推 det 非零。</p>
+    <p>长方阵虽无 det，仍可从原阵选 k 行、k 列，保持各自原顺序，取交叉位置组成 k 阶方阵；所得行列式叫 k 阶<strong>子式</strong>。若 rank A＝r＞0，任取超过 r 列都相关，限制到所选行仍保留同一个非零系数的零组合，所以更高阶子式全为零。反过来先选 r 个无关列，得到一个列秩为 r 的小长方阵，它的行秩也是 r；从中取 r 个无关行，所得方阵满秩，行列式非零。因此秩就是非零子式的最大阶数。零矩阵没有正阶非零子式，秩仍定义为 0。</p>
+  </section>
+
+  <section id="d29-02-2-s7">
+    <h3>伴随矩阵与克拉默公式：先查能不能除</h3>
+    <p>要把代数余子式组织成可用于求逆的矩阵，先按 C<sub>ij</sub> 原位置排成表，再转置。这叫<strong>伴随矩阵</strong>，记 adj(A)，其第 j 行第 i 列是 C<sub>ij</sub>。对任何正阶方阵都能定义，包括行列式为零的方阵。例如 [2, 3；5, 7] 的代数余子式表是 [7, −5；−3, 2]，伴随是 [7, −3；−5, 2]，不是 A 的转置。</p>
+    <p>A·adj(A) 的 (i, j) 项是 Σ<sub>k</sub>a<sub>ik</sub>C<sub>jk</sub>，k 从 1 到 n。当 i＝j，这是原矩阵按第 j 行展开。若 i≠j，把 A 的第 j 行换成原第 i 行，同一行的余子式不依赖被删的第 j 行，所以上述和就是替换后按第 j 行展开的值；替换后有两条相同行，所以值为 0。另一侧 adj(A)·A 的 (i, j) 项是 Σ<sub>k</sub>C<sub>ki</sub>a<sub>kj</sub>，这是按第 i 列展开，其中第 i 列换成第 j 列；i＝j 得 det A，i≠j 有重复列得 0。</p>
+    <p>因此两侧乘积都等于 (det A)I<sub>n</sub>。仅当 det A≠0 时，才可同除 det A 得 A<sup>−1</sup>＝adj(A)/(det A)。这给小矩阵一种求逆法；若只需解一个较大的方程组，消元不必先算一整张代数余子式表，还能在不可逆时继续判断有没有解。</p>
+    <p>设 A 为 n 阶，Ax＝b 有解，于是 b 是 A 各列按 x<sub>1</sub>, …, x<sub>n</sub> 的组合。用 b 代替第 j 列而不动其他列，得 A<sub>j</sub>。对替换列用分别线性：除了选回原第 j 列，选别的列都会形成重复列，故 det A<sub>j</sub>＝x<sub>j</sub>det A。若 det A≠0，前节保证 A 可逆，解已存在且唯一，这时才可写出<strong>克拉默公式</strong> x<sub>j</sub>＝det A<sub>j</sub>/det A。它适合求少数未知量或分析这些量对参数的依赖，不适用于长方阵或零分母。</p>
+    <section class="lesson-example" id="d29-02-2-e4">
+      <h4>例题4：用克拉默求坐标，用伴随核对</h4>
+      <p>解 2x−y＝3、3x＋2y＝8。<strong>择法：</strong>先算二阶行列式确认唯一性，再替换两列；两个方法共用同一个非零分母。</p>
+      <ol>
+        <li>A＝[2, −1；3, 2]，det A＝2×2−(−1)×3＝7≠0。</li>
+        <li>换第1列，[3, −1；8, 2] 的行列式为 3×2−(−1)×8＝14。换第2列，[2, 3；3, 8] 的行列式为 2×8−3×3＝7。因此 x＝14/7＝2、y＝7/7＝1。</li>
+        <li>代数余子式表为 [2, −3；1, 2]，转置得 adj(A)＝[2, 1；−3, 2]。乘 (3, 8) 得 (6＋8, −9＋16)＝(14, 7)，除以 7 后得同一解。</li>
+      </ol>
+      <p><strong>回检：</strong>原两式左端分别为 4−1＝3、6＋2＝8。易错点是把右端 (3, 8) 横放去换一行，或算出代数余子式后不转置就使用。</p>
+    </section>
+    <aside class="lesson-pitfall">
+      <h4>所有换列行列式为零，也未必有解</h4>
+      <p>取 A＝[1, 0, 0；0, 0, 0；0, 0, 0]，它的作用是 (x, y, z) 变为 (x, 0, 0)。右端 (2, 0, 0) 有无穷多解，右端 (2, 1, 0) 无解；两种右端各自替换任何一列，第三行始终为零，所以 det A 和所有换列行列式均为 0。反例否定“分子全零就有解”，也否定“det A＝0 就无解”；此时只能先查相容性，不能为 0/0 指定解。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-2-s8">
+    <h3>秩判相容性；核给自由方向，像给全部目标</h3>
+    <p>给定 m×n 矩阵 A，把右端 b 作为最后一列加在 A 右侧，叫<strong>增广矩阵</strong> [A｜b]。Ax＝b 有解，当且仅当 b 是原列的组合。若 b 在原列的张成中，加入它不改变张成；若不在，给原列的一组基添入 b 仍无关，且能张成增广矩阵的全部列，因此恰多出一个独立方向。</p>
+    <ul>
+      <li>rank[A｜b]＞rank A：无解。消元时右端列在原本系数全为 0 的行上出现非零数。</li>
+      <li>rank[A｜b]＝rank A＝n：有唯一解。没有矛盾行，且所有未知量都是主元变量。</li>
+      <li>rank[A｜b]＝rank A＝r＜n：有无穷多解。自由变量可任取 n−r 个实数，主元变量随后回代确定。</li>
+    </ul>
+    <p>要区分丢掉的输入与到得了的输出，记 <strong>核</strong> ker A＝{x∈ℝ<sup>n</sup>：Ax＝0}，即所有被压成零的输入；记<strong>像</strong> Im A＝{Ax：x∈ℝ<sup>n</sup>}，即全部输出，也就是原列的张成。花括号列出集合，冒号后是条件或给出产生这些元素的取值范围。保加法和实数倍使核、像都是子空间。比如 [1, 0；0, 0] 的核是纵轴、像是横轴；它们都是一维，但不能混作同一组方向。</p>
+    <p>设 rank A＝r，像的基有 r 个向量，故 dim Im A＝r。要构造核的基，消元后依次把某一自由变量设成 1、其余设成 0，再回代求出主元变量。这样得到 n−r 个向量；它们的自由坐标是不同的单位方向，所以无关。任意齐次解都能由它们生成：按该解的自由坐标取组合，则自由变量完全吻合，主元变量又由同一组方程唯一回代。于是 dim ker A＝n−r。两个不同输入若给出同一输出，它们的差就在核中；若已经找到一个特解 x<sub>0</sub>，全部解就是 x<sub>0</sub>＋h，其中 h 任取于核，因为 A(x−x<sub>0</sub>)＝0，反过来 A(x<sub>0</sub>＋h)＝b。</p>
+    <section class="lesson-example" id="d29-02-2-e5">
+      <h4>例题5：同一个系数阵，右端改变便可能无解</h4>
+      <p>A＝[1, 2, −1；2, 5, −1；3, 7, −2]，b＝(1, 3, t)。分类求解 Ax＝b，并写出核和像。<strong>择法：</strong>直接消元，右端参数与系数同行变换；在最后一行保留相容条件。</p>
+      <ol>
+        <li>第2行减第1行的2倍，得到 (0, 1, 1｜1)；第3行减第1行的3倍，得到 (0, 1, 1｜t−3)。第3行再减新第2行，得到 (0, 0, 0｜t−4)。</li>
+        <li>系数秩为 2。t≠4 时增广秩为 3，最后一行矛盾。t＝4 时增广秩为 2；令 z＝s，由第2行得 y＝1−s，由第1行得 x＝−1＋3s。解为 (−1, 1, 0)＋s(3, −1, 1)，s 取任意实数。</li>
+        <li>将右端全设为 0，原阶梯形系数不变，给 y＝−s、x＝3s，故核由 (3, −1, 1) 张成。原第三行等于第一、二行之和，每个输出均为 (u, v, u＋v)。反过来令 z＝0、y＝v−2u、x＝5u−2v，即能生成任意这样的输出，故这整个平面就是像。</li>
+      </ol>
+      <p><strong>回检：</strong>A(−1, 1, 0)＝(1, 3, 4)，A(3, −1, 1)＝(0, 0, 0)，因此参数式中每个输入都给目标输出。只见系数零行就断言无穷多解，会漏掉 t−4；把消元后的列拿去描述原输出平面，则换错了坐标中的对象。</p>
+    </section>
+  </section>
+
+  <section id="d29-02-2-s9">
+    <h3>先问什么对象不变，再区分相似、合同、等价</h3>
+    <p>同一个向量改用另一组基，只是改写坐标。把每个新基向量在旧基下的坐标按列放入 P。若向量的新坐标是 x′，它就是新基按 x′ 的组合，所以旧坐标 x＝Px′。两组基都给唯一坐标；倒过来改写也给一张矩阵，能从两侧复原，故 P 可逆。先确认这里是“旧坐标＝P×新坐标”，再决定 P<sup>−1</sup> 应放在哪一端。</p>
+    <ol>
+      <li><strong>相似：</strong>同一个空间上的线性变换，输入、输出共用同一组基。若原关系为 y＝Ax，改基后 x＝Px′、y＝Py′，于是 y′＝P<sup>−1</sup>APx′。A 与 P<sup>−1</sup>AP 称相似。A 必须是方阵，两端的 P 由同一次改基决定。</li>
+      <li><strong>合同：</strong>若规则给两列 x、y 返回一个实数，且固定任一列后对另一列线性，叫双线性型。例如 x<sup>ᵀ</sup>Ay；单取 y＝x 可记录二次型的值。两列使用同一个新基时，代入 x＝Px′、y＝Py′，得 (x′)<sup>ᵀ</sup>(P<sup>ᵀ</sup>AP)y′，因为第一列的转置会反转乘积。A 与 P<sup>ᵀ</sup>AP 称合同。这里保持的是同一配对（或二次型）的取值，不是同一个输入到输出的变换。</li>
+      <li><strong>等价：</strong>输入和输出可独立选基。若输入旧坐标为 Px′，输出旧坐标为 Qy′，则 y′＝Q<sup>−1</sup>APx′。同尺寸 A、A′ 若可用这种两侧独立可逆乘法联系，称矩阵等价。P 为 n 阶、Q 为 m 阶，A 允许为长方阵；也可写 A′＝LAR，其中 L、R 为适当尺寸的可逆方阵，两端无须相互关联。</li>
+    </ol>
+    <p>三种操作都保秩，但只有矩阵等价可以单靠同尺寸、同秩判定。必要性来自两侧可逆乘法不改秩。为证充分，在各自阶梯形上把主元归一并清掉上方同列元素，再交换列把主元列排到前 r 列。此时每个其余列由前 r 列组合，可逐项减去这些主元列的倍数，化成左上为 I<sub>r</sub>、其余全零的同一张表。两条化简路径都是可逆的，反走一条便把两矩阵联系起来。</p>
+    <aside class="lesson-pitfall">
+      <h4>同秩能判等价，不能替代相似或合同的条件</h4>
+      <p>取 P＝[2, 0；0, 1]，则 P<sup>ᵀ</sup>I<sub>2</sub>P＝[4, 0；0, 1]。二者合同，但 I<sub>2</sub> 的任意相似变换仍是 I<sub>2</sub>，故这对并不相似。再看 D＝[−1, 0；0, 1]：它与 I<sub>2</sub> 等价，因为 D＝I<sub>2</sub>D 且 D 可逆；但无法写成 P<sup>ᵀ</sup>I<sub>2</sub>P。对非零 x，后者的二次型值是 Px 两个坐标的平方和，必为正；x＝(1, 0) 时 D 的二次型值却为 −1。反例表明等价不能替代另两种判据，并不否认相似、合同都属于两侧可逆乘法。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-2-s10">
+    <h3>延伸阅读：把行列式按一组行列分项</h3>
+    <p><strong>先修：</strong>排列的符号、余子式、行列式分别线性。按一整行展开不够方便时，可以固定 k 行一起选。令 I、J 分别为升序排好的 k 个行号、k 个列号，A[I, J] 表示保留这些行列。删去 I、J 后的其余行列分别记 I<sup>c</sup>、J<sup>c</sup>，det A[I<sup>c</sup>, J<sup>c</sup>] 是对应的互补子式。对 n 阶方阵，固定 I、遍历 J，得到<strong>拉普拉斯展开</strong>：</p>
+    <p>det A＝Σ<sub>J</sub> (−1)<sup>ΣI＋ΣJ</sup> det A[I, J] · det A[I<sup>c</sup>, J<sup>c</sup>]。</p>
+    <p>ΣI、ΣJ 表示各自所含行号、列号的和。把第 t 个选中行 i<sub>t</sub> 按原顺序前移到第 t 位，跨过 i<sub>t</sub>−t 条未选行；选中列也各做同样的前移。合计交换次数与 ΣI＋ΣJ 同奇偶，因为减掉了两次 1＋…＋k。移完后，该组排列在两段内部独立选择，没有跨段逆序，带符号的和便是两个子式的积。k＝1 恰好退回代数余子式。若固定第1、2行，J＝{2, 3} 的符号为正，因为 1＋2＋2＋3＝8；互补列要删掉 2、3，而不是取回 2、3。</p>
+    <p>另一种分组出现在矩形因子的乘积。若 U 为 m×n、V 为 n×m 且 m≤n，UV 是 m 阶。逐列展开 det(UV)，丢掉重复选中 U 同一列的项；按所选 m 个不同列号的集合 J 分组。固定 J 后，把所选 U 列依升序排回，取出 det U[:, J]；各排列的符号乘上 V 在这些行上的相应系数，求和得到 det V[J, :]。冒号表示取该方向的全部指标。因此 det(UV)＝Σ<sub>J</sub> det U[:, J]·det V[J, :]，称为柯西–比内公式。U、V 任一个为长方阵时，不是把两个长方阵各取一个行列式相乘。</p>
+    <p>例如 U＝[1, 0, 2；0, 1, 3]、V＝U<sup>ᵀ</sup>。按列组选 12、13、23，U 的子式为 1、3、−2；V 的对应子式取相同值，故 det(UV)＝1²＋3²＋(−2)²＝14。直接相乘得 UV＝[5, 6；6, 10]，行列式 50−36＝14，可核对分组与取列次序。</p>
+  </section>
+
+  <section id="d29-02-2-s11">
+    <h3>延伸阅读：分块并没有改变消元的规则</h3>
+    <p><strong>先修：</strong>矩阵乘法、逆矩阵、行列式与秩。若 M 按上下两段的行、左右两段的列写成 [B, C；D, F]，B 为 p 阶，F 为 q 阶，则 C 为 p×q，D 为 q×p。把输入分成 p 项列 x、q 项列 y，输出也分为两段 u、v；普通行乘列给出 Bx＋Cy＝u、Dx＋Fy＝v。每个字母仍是一块矩阵，不能像实数一样调换次序。</p>
+    <p>B 可逆时，第一式给 x＝B<sup>−1</sup>(u−Cy)，代入第二式得 (F−DB<sup>−1</sup>C)y＝v−DB<sup>−1</sup>u。S＝F−DB<sup>−1</sup>C 称相对于 B 的 <strong>Schur 补</strong>，是 q 阶；它记下消去上段输入后剩余的系数。注意 C 先作用在 y 上，B<sup>−1</sup> 再作用，D 最后作用，次序不能倒。若 S 可逆，先解 y，再回代 x；若 S 不可逆，可对剩余方程消元。</p>
+    <p>在矩阵上做同一操作，左乘 [I<sub>p</sub>, 0；−DB<sup>−1</sup>, I<sub>q</sub>] 后得到 [B, C；0, S]。这一步每条下段行只加上段行的倍数，不改变行列式。块上三角的排列和里，下段行只能选下段列，上段行便只能选上段列，两组分别求和，所以 det M＝det B·det S。若再右乘 [I<sub>p</sub>, −B<sup>−1</sup>C；0, I<sub>q</sub>]，得到 [B, 0；0, S]。这一步是右段列加左段列的组合，秩不变；最终两组列分别只在上下各自的坐标中非零，故 rank M＝p＋rank S。</p>
+    <aside class="lesson-pitfall">
+      <h4>指定的主块不可逆，不代表整矩阵不可逆</h4>
+      <p>M＝[0, 1；1, 0] 左上角的 1×1 块 B＝[0] 没有逆，不能形成这里的 Schur 补。但 M 的行列式是 −1，交换两行可化为单位矩阵，M 可逆。这个限制属于选定的消元路径，不是判整阵奇异的条件。</p>
+    </aside>
+  </section>
+
+  <section id="d29-02-2-s12">
+    <h3>延伸阅读：复合究竟丢掉了多少中间方向</h3>
+    <p><strong>先修：</strong>基、核、像及维数。设 A 为 m×n、B 为 n×p，记 W＝Im B；复合 AB 的实际输出是 A(W)，即把 W 中能取到的每个中间向量再送过 A。只在 W 中数被 A 压成零的中间向量，所成子空间是 K＝W∩ker A；∩ 表示同时属于两个集合。</p>
+    <p>在 K 内每次挑一个不在已选向量张成中的向量，直到能张成 K；因为选出的组无关、且在 W 里，最多挑 dim W 个便会停止。零子空间用空组。接着在 W 的一组基中逐个挑入尚未被张成的向量，将 K 的基补成 W 的基。把补入的向量记 v<sub>1</sub>, …, v<sub>l</sub>，则 Av<sub>1</sub>, …, Av<sub>l</sub> 张成 A(W)，因为 K 中的基向量经 A 全成零。若它们有非零系数的零组合，对应的 v 的组合便在 K 中，因而等于 K 的基的某个组合，这会破坏整组基的无关性。因此这些输出无关。</p>
+    <p>由此 rank(AB)＝rank B−dim(Im B∩ker A)。又因为 A(W) 在 Im A 内，秩不超过 rank A；交集在 ker A 内，维数不超过 n−rank A，故得到上下界：</p>
+    <p>max(0, rank A＋rank B−n) ≤ rank(AB) ≤ min(rank A, rank B)。</p>
+    <p>n 是中间坐标数。令 A＝[1, 0, 0；0, 1, 0；0, 0, 0]，B＝[0, 0, 0；0, 1, 0；0, 0, 1]，二者的秩都为 2；B 的输出 (0, y, z) 再经 A 得 (0, y, 0)，故乘积秩是 1。若 B 改为 A，二者秩仍为 2，但复合作用保持 (x, y, 0)，乘积秩变成 2。同样的两项秩会给出相同的界，却不能决定交集大小。</p>
+  </section>
+
+  <section class="lesson-exercises" id="d29-02-2-q">
+    <h3>独立练习</h3>
+    <p>以下为自拟题。先写所用条件，再展开核对解答；四题均可用主线及三种矩阵关系解决，不需要延伸公式。</p>
+    <ol>
+      <li>
+        <p><strong>奇异参数与非零核向量。</strong>A(t)＝[0, 1, 2；1, t, 0；2, 3, t−1]。哪些实数 t 使 A(t) 不可逆？在这些取值处确定秩，并给出一个非零向量 h 使 A(t)h＝0。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>首行有一个 0，按它展开，贡献依次为 0、−(t−1)、2(3−2t)，合计 7−5t。只有 t＝7/5 时不可逆。左上二阶子式为 −1，与 t 无关，所以 rank A≥2；在 t＝7/5 时三阶行列式为 0，秩恰是 2。</p>
+          <p>齐次方程首行给 y＝−2z，第二行给 x＝14z/5，取 z＝5 得 h＝(14, −10, 5)。第三行回代 2×14＋3×(−10)＋(2/5)×5＝0，首两行也满足。不能先除以 7−5t 再考察等于零的情形；此处要回到原方程求核向量。</p>
+        </details>
+      </li>
+      <li>
+        <p><strong>多余方程会不会改成矛盾。</strong>令 A＝[1, −1；0, 2；1, 1；2, 0]、b＝(1, 4, 5, k)。对每个实数 k 判断 Ax＝b 的解，并给出系数秩、增广秩。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>不对长方阵算 det。系数的前两行构成非零子式，值为 2，所以两列无关、秩为 2。第3行减第1、2行各一次，右端变为 5−1−4＝0；第4行减第1行两次和第2行一次，右端变为 k−2−4＝k−6。这两个新行的系数都是 0。</p>
+          <p>若 k≠6，增广秩为 3，最后一行矛盾。若 k＝6，增广秩为 2，未知量仅两个，因此解唯一；前两式给 y＝2、x＝1＋y＝3。原四行依次输出 1、4、5、6。多出来的是方程，不是自由变量。</p>
+        </details>
+      </li>
+      <li>
+        <p><strong>同一次坐标替换的三种读法。</strong>取 H＝[1, 0；0, 2]，P＝[1, 1；0, 1]。计算 P<sup>−1</sup>HP、P<sup>ᵀ</sup>HP 和 HP。若旧坐标＝P×新坐标，哪张表能在新坐标中计算原来的二次型 x<sup>ᵀ</sup>Hx？用新坐标 (0, 1) 检验。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>先算 HP＝[1, 1；0, 2]。再左乘 P<sup>−1</sup>＝[1, −1；0, 1]，得 [1, −1；0, 2]；左乘 P<sup>ᵀ</sup>＝[1, 0；1, 1] 则得 [1, 1；1, 3]。HP 对应只换输入基，P<sup>−1</sup>HP 对应输入输出同换基，P<sup>ᵀ</sup>HP 对应保持配对取值。</p>
+          <p>原二次型在旧坐标 (1, 1) 的值为 1＋2＝3；新坐标 (0, 1) 乘 P 正好回到 (1, 1)。用合同矩阵计算 (0, 1) 的二次型值，取其第2行第2列的 3，吻合；另外两张表该位置都是 2。不能把转置和逆矩阵当作同一操作。</p>
+        </details>
+      </li>
+      <li>
+        <p><strong>让两个非零矩阵复合成零。</strong>给定 A＝[1, 0, −1；0, 1, 0]，找出所有使 AB＝0 的 3×2 矩阵 B，说明 rank B 至多为多少，并举出一个非零 B。请先写出复合为零对 B 的输出有什么要求。</p>
+        <details>
+          <summary>核对解答</summary>
+          <p>若 AB＝0，任意输入 x 经 B 得 Bx，继续经 A 得 0，所以 Im B 包含于 ker A。反过来，若 B 的每个输出都落在 ker A，复合对每个输入都给 0，因此 AB 是零矩阵。只需检查 B 的每一列：它们是单位输入的像，也张成全部输出。</p>
+          <p>A(x, y, z)＝(x−z, y)，故核是所有 (s, 0, s)。令 B 的两列各取这种形式，得 B＝[u, v；0, 0；u, v]，u、v 为任意实数。两列在同一条直线上，rank B≤1；若 u、v 不全为零，秩为 1。取 u＝1、v＝−2，则两列非零，而乘 A 后第1输出是 B 的第1、3行之差、第2输出是 B 的第2行，均为零。复合为零不要求某个因子为零。</p>
+        </details>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <h3>用条件选方法，接到空间语言</h3>
+    <p>连做两次作用，先核中间尺寸和次序。要求求逆或使用克拉默，先核方阵与非零行列式；若不可逆，或系数本来就是长方阵，比较系数秩与增广秩，再看自由变量。要找原输出方向，从原矩阵取主元列所指的列；要找被压掉的输入方向，解齐次方程。遇到改基，先判题目保持的是同一个变换、同一个配对，还是只许可两端独立改变。</p>
+    <p>下一章从本章已见的列空间与齐次解空间出发，系统讨论空间、基和维数：有限约束怎样限定独立方向，为什么同一个空间的不同基能给出同样的维数，以及如何把一组无关方向补为一组基。</p>
+  </footer>
+<figure class="math-lab" id="lab-book-02-ch2" data-model="kernel" aria-labelledby="lab-title-book-02-ch2"><figcaption id="lab-title-book-02-ch2"><strong>线性变换的核与退化</strong>：改变变换参数，观察单位方形是否被压成线段。</figcaption><svg class="math-lab-fallback" viewBox="0 0 560 320" role="img" aria-label="线性变换的核与退化静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#48545C" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#48545C" stroke-width="1"/><path d="M 120 100 L 430 100 L 430 220 L 120 220 Z M 120 160 L 430 160" fill="none" stroke="#175D9C" stroke-width="4" stroke-linejoin="round"/><text x="58" y="36" fill="#243631" font-size="16">线性变换的核与退化</text></svg><div class="plot27" data-model="kernel" aria-label="线性变换的核与退化互动图"></div><p class="math-lab-note">操作：拖动参数，读下方反馈，再回到正文核对条件。无脚本时保留静态图。界限：二维示意只表达核的几何现象，不代替秩的证明。</p></figure></section><section class="book" id="book-02" data-title="数学中册 线性与空间"><article class="chapter" id="book-02-ch2" data-title="第2章 矩阵记录作用，行列式记录塌缩"><header class="chapter-head"><div class="kicker">数学中册 线性与空间</div><h2 id="book-02-l49" data-searchable="">第2章 矩阵记录作用，行列式记录塌缩</h2><div class="reading-actions20"><a href="book-02-ch2.html#math20-02-2">本章动手练习</a><a href="book-02-ch2.html#example20-02-90">本章例题</a></div></header><section class="prerequisite24" id="book-02-ch2-prerequisite24"><h3 id="book-02-ch2-anchor25-1">回顾前章与本章问题</h3><p id="book-02-ch2-prerequisite24-p1">第1章把寻找线性组合系数变成逐坐标解方程。例如把(5,4)写成s(1,2)＋t(2,1)，得到s＋2t＝5、2s＋t＝4，解出s＝1、t＝2。把目标换成任意(a,b)，前章又算出t＝(2a−b)/3、s＝(2b−a)/3，每个目标都有唯一表示。本章将固定的两个方向按列放在一张数表里，让这张表一次记录全部输入与输出，而不只解决一个目标。<span id="book-02-ch2-prerequisite24-p4"></span></p><p id="book-02-ch2-prerequisite24-p2">第1章证明了三种方程操作可以撤销：交换两式、将一式乘非零常数、在一式上加另一式的倍数，所以共同解不变。对x＋2y＝8、3x＋4y＝18，第二式减第一式3倍得到−2y＝−6，再回代得到y＝3、x＝2；在新第二式上加第一式3倍就能恢复原第二式。本章将这些操作表示成矩阵乘法，并用同一套可逆步骤说明求逆算法。注意，保持方程解集不等于保持矩阵的数值，也不等于保持行列式的数值。</p><!--V27:BEGIN point-book-02-ch2-point-3-->
 <section class="visual26" id="v26-book-02-ch2-point-3" data-kind="concept" aria-labelledby="v26-title-book-02-ch2-point-3"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-02-ch2-point-3">逆矩阵与恢复</h4><p class="v26-intro" data-searchable id="v26-intro-book-02-ch2-point-3">A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="逆矩阵与恢复"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-02-ch2","kind":"concept","after":"book-02-ch2-prerequisite24-p2","title":"逆矩阵与恢复","intro":"A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"逆矩阵与恢复\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003eA可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003e剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003e缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。","nodes":[{"label":"概念","note":"A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。"},{"label":"例子","note":"剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。"},{"label":"条件","note":"缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。","nodes":[{"label":"概念","note":"A可逆意为存在双侧逆，使任意输入都能恢复。行化简(A｜I)，左侧化为I时右侧即逆。"},{"label":"例子","note":"剪切S两行(1,1)、(0,1)，输出(u,v)=(x+y,y)，还原x=u−v、y=v，故S⁻¹两行(1,−1)、(0,1)。"},{"label":"条件","note":"判断时先核对：缺主元有非零核方向，输入无法唯一恢复；元素逐项取倒数不是矩阵求逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>
 <!--V27:END point-book-02-ch2-point-3--><p id="book-02-ch2-prerequisite24-p3">第1章还区分了矛盾、唯一解和自由方向：x−y＝1、2x−2y＝c消元后给0＝c−2，c＝2时有全部解(1＋t,t)，c≠2时无解；齐次式x＋2y−z＝0的全部解为s(−2,1,0)＋t(1,0,1)，两个方向的零组合只有全零系数。本章用这些结论提出三个新问题：连续两次作用怎样合成，何时能从输出恢复输入，怎样数出没有被压掉的独立方向。专升本主线先掌握尺寸、行乘列、消元求逆、行列式及秩；高阶分组展开、乘积秩下界与分块推导继续保留，但都从已经解释的对象出发。</p><!--V27:BEGIN point-book-02-ch2-point-7-->
 <section class="visual26" id="v26-book-02-ch2-point-7" data-kind="concept" aria-labelledby="v26-title-book-02-ch2-point-7"><p class="v26-kicker">动手看图</p><h4 id="v26-title-book-02-ch2-point-7">乘积公式与分块</h4><p class="v26-intro" data-searchable id="v26-intro-book-02-ch2-point-7">det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。</p><div class="v26-stage"><div class="unit27-point" role="group" aria-label="乘积公式与分块"><div class="unit27-point-node unit27-point-concept"><strong>概念</strong><p>det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。</p></div><div class="unit27-point-edge unit27-point-explains"><span>用例子解释</span><span aria-hidden="true">→</span></div><div class="unit27-point-node unit27-point-example"><strong>例子</strong><p>M两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。</p></div><div class="unit27-point-edge unit27-point-checks"><span>核对适用条件</span><span aria-hidden="true">←</span></div><div class="unit27-point-node unit27-point-condition"><strong>适用条件</strong><p>det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。</p></div></div></div><div class="v26-controls"></div><p class="v26-live" aria-live="polite" aria-atomic="true">启用 JavaScript 后可操作图形；上图与下方说明可直接阅读。</p><details class="v26-explain"><summary>怎样操作，怎样从图中得出结论</summary><ol><li>先核对图中对象和条件。</li><li>切换到例子，对照定义判断。</li><li>检查结论是否超出适用边界。</li></ol><p>det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。</p></details><p class="v26-source">本图依本章讲解编绘；数值与情境为教学示例，不替代证明或考试原题。</p><script type="application/json" class="v26-spec">{"chapter_id":"book-02-ch2","kind":"concept","after":"book-02-ch2-prerequisite24-p3","title":"乘积公式与分块","intro":"det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。","guide":["先核对图中对象和条件。","切换到例子，对照定义判断。","检查结论是否超出适用边界。"],"why":"det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。","fallback":"\u003cdiv class=\"unit27-point\" role=\"group\" aria-label=\"乘积公式与分块\"\u003e\u003cdiv class=\"unit27-point-node unit27-point-concept\"\u003e\u003cstrong\u003e概念\u003c/strong\u003e\u003cp\u003edet(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-explains\"\u003e\u003cspan\u003e用例子解释\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e→\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-example\"\u003e\u003cstrong\u003e例子\u003c/strong\u003e\u003cp\u003eM两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。\u003c/p\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-edge unit27-point-checks\"\u003e\u003cspan\u003e核对适用条件\u003c/span\u003e\u003cspan aria-hidden=\"true\"\u003e←\u003c/span\u003e\u003c/div\u003e\u003cdiv class=\"unit27-point-node unit27-point-condition\"\u003e\u003cstrong\u003e适用条件\u003c/strong\u003e\u003cp\u003edet(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","states":[{"label":"概念与对象","description":"先把图中对象与上方定义对应。","nodes":[{"label":"概念","note":"det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。"},{"label":"例子","note":"先把图中对象与上方定义对应。"},{"label":"条件","note":"det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"例子与应用","description":"M两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。","nodes":[{"label":"概念","note":"det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。"},{"label":"例子","note":"M两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。"},{"label":"条件","note":"det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]},{"label":"成立条件与边界","description":"M两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。","nodes":[{"label":"概念","note":"det(AB)=det A det B；长方阵可用方子式和Cauchy—Binet公式。分块消元先核尺寸。"},{"label":"例子","note":"M两行(2,1)、(3,2)，Schur补S=2−3·(1除以2)·1=1除以2，故det M=2·1除以2=1。"},{"label":"条件","note":"判断时先核对：det(A+B)通常不等于det A+det B；Schur补公式要求所消块可逆。"}],"edges":[{"from":0,"to":1,"label":"用例子解释"},{"from":2,"to":1,"label":"核对适用条件"}]}]}</script></section>
