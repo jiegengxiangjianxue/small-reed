@@ -1,0 +1,15 @@
+/* 例题与真题伴读图：同一层级、单一强调色、无脚本保留静态图。 */
+.interactive-figure-shell{margin:1.4rem 0;padding:1rem;border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--wash)}
+.interactive-figure-shell figcaption{margin:0 0 .6rem;font-weight:650;color:var(--ink)}
+.interactive-figure-context{margin:.3rem 0 .8rem;color:var(--muted);font-size:.92em}
+.interactive-figure{min-height:18rem;padding:.25rem;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.interactive-figure-fallback,.interactive-figure-svg{display:block;width:100%;height:auto;min-height:12rem;color:var(--ink)}
+.interactive-figure-control{display:grid;grid-template-columns:minmax(9rem,auto) 1fr;gap:.7rem;align-items:center;margin-top:.7rem}
+.interactive-figure-control label{display:contents;font-weight:600}
+.interactive-figure-control input{width:100%;min-height:44px;accent-color:var(--accent)}
+.interactive-figure-value{min-width:4rem;padding:.2rem .45rem;border:1px solid var(--line);background:var(--wash);font-variant-numeric:tabular-nums;text-align:center}
+.interactive-figure-live{margin:.6rem 0 0;color:var(--ink);font-size:.94em}
+.interactive-figure-note,.interactive-figure-fallback-note{margin:.55rem 0 0;color:var(--muted);font-size:.88em}
+.interactive-figure-shell[data-visual-source="exam"]{border-left-color:var(--alt,#9a4a14)}
+@media (max-width:40rem){.interactive-figure-shell{padding:.7rem}.interactive-figure-control{grid-template-columns:1fr}.interactive-figure{min-height:15rem}}
+@media (prefers-reduced-motion:reduce){.interactive-figure *{scroll-behavior:auto}}
