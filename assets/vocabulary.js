@@ -49,12 +49,19 @@
   }
 
   function cleanIds(values) {
-    if (!Array.isArray(values)) return [];
-    return [...new Set(values.filter((id) => typeof id === 'string' && wordById.has(id)))];
+    if (!Array.isArray(values)) throw new Error('词条 ID 列表格式错误');
+    if (values.some((id) => typeof id !== 'string' || !wordById.has(id))) {
+      throw new Error('词条 ID 不存在');
+    }
+    if (new Set(values).size !== values.length) throw new Error('词条 ID 重复');
+    return values;
   }
 
   function normaliseState(value) {
-    if (!value || value.version !== 1 || !value.progress) throw new Error('进度版本不支持');
+    if (!value || value.version !== 1 || !value.progress
+        || typeof value.progress !== 'object' || Array.isArray(value.progress)) {
+      throw new Error('进度版本不支持');
+    }
     const progress = value.progress;
     const session = value.session;
     const next = {
