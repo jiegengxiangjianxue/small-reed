@@ -156,9 +156,26 @@ body.site [hidden] { display: none !important; }
 .practice-feedback[data-result="wrong"] { border-left-color: var(--site-focus); background: #fff4e9; }
 .practice-reference p, .practice-explanation p { white-space: pre-wrap; }
 .practice-sheet button:disabled { cursor: not-allowed; opacity: .55; }
+.vocabulary-sheet { width: min(100% - 32px, 42rem); }
+.vocabulary-notice { padding: .8rem 1rem; border-left: 4px solid var(--site-focus); background: #fff4e9; }
+.vocab-setup, .vocab-card { margin-top: 1.25rem; padding: 1rem; border: 1px solid var(--site-line); background: #fff; }
+.vocab-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.vocab-controls label { display: grid; gap: .35rem; color: var(--site-muted); font-size: .85em; }
+.vocab-controls select { width: 100%; color: var(--site-ink); background: var(--site-paper); }
+.vocab-card { min-height: 20rem; }
+.vocab-prompt, .vocab-meta, .vocab-source { color: var(--site-muted); }
+#vocab-word { min-height: 3.2em; margin: 1.5rem 0 .5rem; overflow-wrap: anywhere; font-size: 1.8em; line-height: 1.25; }
+.vocab-meaning { margin-top: 1rem; padding: .8rem 1rem; border-left: 4px solid var(--site-accent); background: var(--site-wash); }
+.vocab-meaning p { margin-bottom: 0; white-space: pre-wrap; }
+.vocab-answer-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: end; margin-top: 1rem; }
+.vocab-answer-form label { grid-column: 1 / -1; color: var(--site-muted); font-size: .9em; }
+.vocab-answer-form input { width: 100%; min-width: 0; }
+.vocab-source { margin-top: 1.2rem; font-size: .78em; line-height: 1.55; overflow-wrap: anywhere; }
 @media (max-width: 720px) {
-  .practice-sheet { width: min(100% - 24px, 42rem); }
-  .practice-controls { grid-template-columns: 1fr; }
+  .practice-sheet, .vocabulary-sheet { width: min(100% - 24px, 42rem); }
+  .practice-controls, .vocab-controls { grid-template-columns: 1fr; }
+  .vocab-answer-form { grid-template-columns: 1fr; }
+  .vocab-answer-form button { width: 100%; }
 }
 
 @media print {
