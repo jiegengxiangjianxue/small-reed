@@ -19,7 +19,7 @@
 
     <section class="lesson-example" id="d29-02-9-e1">
       <h4>例题1：由一组斜基求对偶基与测量坐标</h4>
-      <p>在R²中取b<sub>1</sub>＝(1,1)、b<sub>2</sub>＝(2,3)，求其对偶基，并把φ(x,y)＝2x−y写成对偶基的线性组合。</p>
+      <p>在R²中取b<sub>1</sub>＝(1,1)、b<sub>2</sub>＝(2,3)，求其对偶基，并把φ(x,y)＝2x−y写成对偶基的线性组合。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题1：由一组斜基求对偶基与测量坐标（基与坐标变化）</figcaption><p class="interactive-figure-context">题目摘录：例题1：由一组斜基求对偶基与测量坐标。在R²中取b 1 ＝(1,1)、b 2 ＝(2,3)，求其对偶基，并把φ(x,y)＝2x−y写成对偶基的线性组合。</p><div class="interactive-figure" data-visual-kind="basis" data-visual-source="example" data-visual-title="例题1：由一组斜基求对偶基与测量坐标"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题1：由一组斜基求对偶基与测量坐标静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 80 235 L 210 235 M 80 235 L 210 130 M 80 235 L 340 130 L 210 130 L 80 235 Z" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">基与坐标变化</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：对偶基负责提取新坐标，所以先解向量的基展开，不把b<sub>i</sub>的坐标直接抄成函数系数。</p>
       <ol>
         <li>设(x,y)＝z<sub>1</sub>b<sub>1</sub>＋z<sub>2</sub>b<sub>2</sub>，则x＝z<sub>1</sub>＋2z<sub>2</sub>，y＝z<sub>1</sub>＋3z<sub>2</sub>。相减得到z<sub>2</sub>＝y−x，再代回得到z<sub>1</sub>＝3x−2y。</li>
@@ -45,7 +45,7 @@
 
     <section class="lesson-example" id="d29-02-9-e2">
       <h4>例题2：拉回测量，并找出核上消失的全部测量</h4>
-      <p>给T:R³→R²，T(x,y,z)＝(x＋2y,y＋z)，以及ψ(a,b)＝3a−2b。求T<sup>∨</sup>ψ、Ker T及(Ker T)<sup>0</sup>。</p>
+      <p>给T:R³→R²，T(x,y,z)＝(x＋2y,y＋z)，以及ψ(a,b)＝3a−2b。求T<sup>∨</sup>ψ、Ker T及(Ker T)<sup>0</sup>。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题2：拉回测量，并找出核上消失的全部测量（线性变换与面积）</figcaption><p class="interactive-figure-context">题目摘录：例题2：拉回测量，并找出核上消失的全部测量。给T:R³→R²，T(x,y,z)＝(x＋2y,y＋z)，以及ψ(a,b)＝3a−2b。求T ∨ ψ、Ker T及(Ker T) 0 。</p><div class="interactive-figure" data-visual-kind="matrix" data-visual-source="example" data-visual-title="例题2：拉回测量，并找出核上消失的全部测量"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题2：拉回测量，并找出核上消失的全部测量静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 130 80 L 420 80 L 420 230 L 130 230 Z M 130 80 L 300 80 L 300 230 L 130 230 Z" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">线性变换与面积</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：拉回用函数复合；核用齐次方程；零化子用“在核的基上为0”，三步分别处理不同对象。</p>
       <ol>
         <li>(T<sup>∨</sup>ψ)(x,y,z)＝3(x＋2y)−2(y＋z)＝3x＋4y−2z。T的矩阵两行为(1,2,0)、(0,1,1)，其转置乘(3,−2)ᵀ也得到(3,4,−2)ᵀ。</li>
@@ -67,7 +67,7 @@
 
     <section class="lesson-example" id="d29-02-9-e3">
       <h4>例题3：同样的旧单位阵，为何换出两种答案</h4>
-      <p>R²上给定普通点积，取新基b<sub>1</sub>＝(2,0)、b<sub>2</sub>＝(1,1)。求点积的新矩阵，并与恒等算子的换基作比较。</p>
+      <p>R²上给定普通点积，取新基b<sub>1</sub>＝(2,0)、b<sub>2</sub>＝(1,1)。求点积的新矩阵，并与恒等算子的换基作比较。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题3：同样的旧单位阵，为何换出两种答案（线性变换与面积）</figcaption><p class="interactive-figure-context">题目摘录：例题3：同样的旧单位阵，为何换出两种答案。R²上给定普通点积，取新基b 1 ＝(2,0)、b 2 ＝(1,1)。求点积的新矩阵，并与恒等算子的换基作比较。</p><div class="interactive-figure" data-visual-kind="matrix" data-visual-source="example" data-visual-title="例题3：同样的旧单位阵，为何换出两种答案"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题3：同样的旧单位阵，为何换出两种答案静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 130 80 L 420 80 L 420 230 L 130 230 Z M 130 80 L 300 80 L 300 230 L 130 230 Z" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">线性变换与面积</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：先认清单位阵代表的是配对还是算子，再选择合同或相似。</p>
       <ol>
         <li>P的两行为(2,1)、(0,1)。点积旧矩阵为I，新矩阵G＝PᵀP，其两行为(4,2)、(2,2)。也可直接用G<sub>ij</sub>＝b<sub>i</sub>·b<sub>j</sub>得到同一结果；这种记录基向量内积的矩阵称为Gram矩阵。</li>
@@ -118,7 +118,7 @@
 
     <section class="lesson-example" id="d29-02-9-e4">
       <h4>例题4：完成平方，读出标准形与退化方向</h4>
-      <p>实对称形式的矩阵A三行依次为(2,2,0)、(2,1,0)、(0,0,0)。求合同标准形、惯性与根空间。</p>
+      <p>实对称形式的矩阵A三行依次为(2,2,0)、(2,1,0)、(0,0,0)。求合同标准形、惯性与根空间。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题4：完成平方，读出标准形与退化方向（线性变换与面积）</figcaption><p class="interactive-figure-context">题目摘录：例题4：完成平方，读出标准形与退化方向。实对称形式的矩阵A三行依次为(2,2,0)、(2,1,0)、(0,0,0)。求合同标准形、惯性与根空间。</p><div class="interactive-figure" data-visual-kind="matrix" data-visual-source="example" data-visual-title="例题4：完成平方，读出标准形与退化方向"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题4：完成平方，读出标准形与退化方向静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 130 80 L 420 80 L 420 230 L 130 230 Z M 130 80 L 300 80 L 300 230 L 130 230 Z" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">线性变换与面积</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：第三方向已不参与配对；前两个变量含交叉项，完成平方能够同时给出标准形和实际过渡矩阵。</p>
       <ol>
         <li>二次值Q(x,y,z)＝2x²＋4xy＋y²＝2(x＋y)²−y²。令r＝√2(x＋y)、s＝y、t＝z，得到Q＝r²−s²。</li>
@@ -151,7 +151,7 @@
 
     <section class="lesson-example" id="d29-02-9-e5">
       <h4>例题5：四个方向互相耦合时，实际造出辛基</h4>
-      <p>在R⁴上给出ω(u,v)＝2(u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>)＋(u<sub>1</sub>v<sub>3</sub>−u<sub>3</sub>v<sub>1</sub>)＋(u<sub>2</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>2</sub>)＋3(u<sub>3</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>3</sub>)。构造辛基，并计算u＝(1,2,3,4)、v＝(2,1,0,3)的配对。</p>
+      <p>在R⁴上给出ω(u,v)＝2(u<sub>1</sub>v<sub>2</sub>−u<sub>2</sub>v<sub>1</sub>)＋(u<sub>1</sub>v<sub>3</sub>−u<sub>3</sub>v<sub>1</sub>)＋(u<sub>2</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>2</sub>)＋3(u<sub>3</sub>v<sub>4</sub>−u<sub>4</sub>v<sub>3</sub>)。构造辛基，并计算u＝(1,2,3,4)、v＝(2,1,0,3)的配对。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题5：四个方向互相耦合时，实际造出辛基（线性变换与面积）</figcaption><p class="interactive-figure-context">题目摘录：例题5：四个方向互相耦合时，实际造出辛基。在R⁴上给出ω(u,v)＝2(u 1 v 2 −u 2 v 1 )＋(u 1 v 3 −u 3 v 1 )＋(u 2 v 4 −u 4 v 2 )＋3(u 3 v 4 −u 4 v 3 )。构造辛基，并计算u＝(1,2,3,4)、v＝(2…</p><div class="interactive-figure" data-visual-kind="matrix" data-visual-source="example" data-visual-title="例题5：四个方向互相耦合时，实际造出辛基"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题5：四个方向互相耦合时，实际造出辛基静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 130 80 L 420 80 L 420 230 L 130 230 Z M 130 80 L 300 80 L 300 230 L 130 230 Z" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">线性变换与面积</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：先确认非退化，再选一对配对方向、求其辛正交补。原式有交叉耦合，不能只把每个标准基向量各缩放一次就结束。</p>
       <ol>
         <li>形式的矩阵A四行依次为(0,2,1,0)、(−2,0,0,1)、(−1,0,0,3)、(0,−1,−3,0)，故反对称。若Az＝0，第二式给z<sub>4</sub>＝2z<sub>1</sub>，第三式再给5z<sub>1</sub>＝0；第一式给z<sub>3</sub>＝−2z<sub>2</sub>，第四式再给5z<sub>2</sub>＝0。所有坐标为0，故非退化。</li>
@@ -172,7 +172,7 @@
 
     <section class="lesson-example" id="d29-02-9-e6">
       <h4>例题6：二维辛变换判别与不保长度的剪切</h4>
-      <p>在标准平面面积下，设S(x,y)＝(ax＋by,cx＋dy)。求保持面积配对的充要条件，并检验S(x,y)＝(x＋2y,y)。</p>
+      <p>在标准平面面积下，设S(x,y)＝(ax＋by,cx＋dy)。求保持面积配对的充要条件，并检验S(x,y)＝(x＋2y,y)。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题6：二维辛变换判别与不保长度的剪切（分割逼近积分）</figcaption><p class="interactive-figure-context">题目摘录：例题6：二维辛变换判别与不保长度的剪切。在标准平面面积下，设S(x,y)＝(ax＋by,cx＋dy)。求保持面积配对的充要条件，并检验S(x,y)＝(x＋2y,y)。</p><div class="interactive-figure" data-visual-kind="integral" data-visual-source="example" data-visual-title="例题6：二维辛变换判别与不保长度的剪切"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题6：二维辛变换判别与不保长度的剪切静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 80 245 C 180 230 300 160 480 70 M 180 245 V 190 H 260 V 160 H 340 V 120 H 420 V 90" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">分割逼近积分</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：保配对是关于两个任意输入的恒等式，展开后比较系数，不能只看一个向量的自身配对。</p>
       <ol>
         <li>对u、v展开ω(Su,Sv)：第一项为(au<sub>1</sub>＋bu<sub>2</sub>)(cv<sub>1</sub>＋dv<sub>2</sub>)，减去(cu<sub>1</sub>＋du<sub>2</sub>)(av<sub>1</sub>＋bv<sub>2</sub>)。</li>
@@ -204,7 +204,7 @@
 
     <section class="lesson-example" id="d29-02-9-e7">
       <h4>例题7：一条退化直线上的映射，怎样补成辛变换</h4>
-      <p>在标准四维辛基(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)下，令U＝span{p<sub>1</sub>}，规定f(p<sub>1</sub>)＝p<sub>1</sub>＋2p<sub>2</sub>。构造全空间辛延拓。</p>
+      <p>在标准四维辛基(p<sub>1</sub>,p<sub>2</sub>,q<sub>1</sub>,q<sub>2</sub>)下，令U＝span{p<sub>1</sub>}，规定f(p<sub>1</sub>)＝p<sub>1</sub>＋2p<sub>2</sub>。构造全空间辛延拓。</p><figure class="interactive-figure-shell" data-visual-source="example"><figcaption><strong>例题伴读图（同类模型）</strong>：例题7：一条退化直线上的映射，怎样补成辛变换（距离与几何位置）</figcaption><p class="interactive-figure-context">题目摘录：例题7：一条退化直线上的映射，怎样补成辛变换。在标准四维辛基(p 1 ,p 2 ,q 1 ,q 2 )下，令U＝span{p 1 }，规定f(p 1 )＝p 1 ＋2p 2 。构造全空间辛延拓。</p><div class="interactive-figure" data-visual-kind="geometry" data-visual-source="example" data-visual-title="例题7：一条退化直线上的映射，怎样补成辛变换"><svg class="interactive-figure-fallback" viewBox="0 0 560 320" role="img" aria-label="例题7：一条退化直线上的映射，怎样补成辛变换静态图"><line x1="54" y1="268" x2="520" y2="268" stroke="#728278" stroke-width="1"/><line x1="54" y1="56" x2="54" y2="268" stroke="#728278" stroke-width="1"/><path d="M 80 210 H 480 M 300 70 V 210" fill="none" stroke="#176854" stroke-width="4" stroke-linejoin="round"/><text x="70" y="40" fill="#243631" font-size="16">距离与几何位置</text></svg></div><p class="interactive-figure-fallback-note">无脚本时显示默认参数静态图；启用 JavaScript 后可拖动参数。</p><p class="interactive-figure-note">本图把题目涉及的同类结构参数化，帮助看懂变化；关键条件与完整作答仍以题干、正文和题解为准。</p></figure>
       <p>择法：U与像都是一条直线，限制配对恒0，f又把非零基向量送到非零向量，故确是保配对双射。用p组作用与q组逆转置配套的构造，可以亲手补全。</p>
       <ol>
         <li>取T(p<sub>2</sub>)＝p<sub>2</sub>，p组矩阵P的两行为(1,0)、(2,1)，其逆转置两行为(1,−2)、(0,1)。故令T(q<sub>1</sub>)＝q<sub>1</sub>，T(q<sub>2</sub>)＝−2q<sub>1</sub>＋q<sub>2</sub>。</li>

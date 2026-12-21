@@ -12,6 +12,8 @@
     integral: {label: '分割数 n', min: 2, max: 20, step: 1, value: 6},
     series: {label: '部分和项数 n', min: 1, max: 30, step: 1, value: 8},
     matrix: {label: '伸缩系数 a', min: 0.4, max: 2.5, step: 0.1, value: 1.5},
+    'linear-map': {label: '核向量倍数 t', min: -2, max: 2, step: 0.1, value: 1},
+    basis: {label: '剪切参数 k', min: 0, max: 1.5, step: 0.1, value: 0.5},
     geometry: {label: '点的纵坐标 t', min: -2, max: 2, step: 0.1, value: 1},
     linear: {label: '斜率 m', min: -2, max: 2, step: 0.1, value: 1},
     quadratic: {label: '系数 a', min: 0.2, max: 2, step: 0.1, value: 1},
@@ -114,12 +116,58 @@
         points.forEach(([x, y]) => g.point(x, y));
         text(svg, 70, 42, 'Σₖ₌₁ⁿ1/k²，极限 π²/6');
       },
+      'linear-map': () => {
+        const origin = {x: 140, y: 210};
+        const point = {x: origin.x, y: origin.y - 32 * value};
+        const drawLine = (x1, y1, x2, y2, color = AXIS, width = 2, dash = '') => {
+          const attrs = {x1, y1, x2, y2, stroke: color, 'stroke-width': width};
+          if (dash) attrs['stroke-dasharray'] = dash;
+          svg.appendChild(create('line', attrs));
+        };
+        drawLine(origin.x, origin.y, 202, 241);
+        drawLine(origin.x, origin.y, 140, 136);
+        drawLine(origin.x, origin.y, 78, 241);
+        drawLine(origin.x, 135, origin.x, 285, ALT, 2, '6 5');
+        drawLine(origin.x, origin.y, point.x, point.y, ACCENT, 4);
+        svg.appendChild(create('circle', {cx: point.x, cy: point.y, r: 6, fill: ACCENT}));
+        text(svg, 92, 290, `p=t(-1,1,-1), t=${number(value)}`, 13);
+        text(svg, 92, 126, '输入空间 R³', 14);
+        text(svg, 93, 240, 'x', 12);
+        text(svg, 144, 140, 'y', 12);
+        text(svg, 73, 240, 'z', 12);
+        drawLine(origin.x + 72, 164, 326, 164, ALT, 2);
+        text(svg, 278, 153, 'T', 14);
+        const imageOrigin = {x: 420, y: 220};
+        drawLine(imageOrigin.x, imageOrigin.y, 480, imageOrigin.y);
+        drawLine(imageOrigin.x, imageOrigin.y, imageOrigin.x, 160);
+        drawLine(imageOrigin.x, imageOrigin.y, 468, imageOrigin.y, ACCENT, 3);
+        drawLine(imageOrigin.x, imageOrigin.y, 468, 172, ALT, 3);
+        drawLine(imageOrigin.x, imageOrigin.y, imageOrigin.x, 172, INK, 3);
+        svg.appendChild(create('circle', {cx: imageOrigin.x, cy: imageOrigin.y, r: 5, fill: '#fff', stroke: INK, 'stroke-width': 2}));
+        text(svg, 377, 150, '陪域 R²', 14);
+        text(svg, 350, 290, 'T(p)=(0,0)；Im T=R²', 13);
+        text(svg, 70, 42, 'T(x,y,z)=(x+y,y+z)');
+      },
       matrix: () => {
         const g = frame(svg, [-0.2, 2.8, -0.2, 2.8]);
         const square = [[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]];
         g.polyline(square, ALT, 2, '7 5');
         g.polyline(square.map(([x, y]) => [value * x, y / value]));
         text(svg, 70, 42, `diag(a,1/a)，det=1，a=${number(value)}`);
+      },
+      basis: () => {
+        const g = frame(svg, [-0.4, 2.8, -0.3, 1.7]);
+        const u = [1, 0];
+        const v = [value, 1];
+        const point = [2, 1];
+        g.polyline([[0, 0], u, point, v, [0, 0]], ALT, 1.5, '7 5');
+        g.line(0, 0, u[0], u[1], ALT, 3);
+        g.line(0, 0, v[0], v[1], ACCENT, 3);
+        g.line(0, 0, point[0], point[1], INK, 3);
+        g.point(u[0], u[1], ALT);
+        g.point(v[0], v[1]);
+        g.point(point[0], point[1], INK);
+        text(svg, 70, 42, `u=(1,0)，v=(${number(value)},1)，p=(2,1)`);
       },
       geometry: () => {
         const g = frame(svg, [-1, 3, -2.5, 2.5]);
@@ -185,6 +233,8 @@
         return `n=${value}；部分和约 ${number(sum)}，目标极限 π²/6≈${number(Math.PI * Math.PI / 6)}；有限项不等于极限。`;
       }
       case 'matrix': return `a=${number(value)}；两个方向分别乘 a 与 1/a，行列式为 1，单位正方形面积保持。`;
+      case 'linear-map': return `t=${number(value)}；p=t(−1,1,−1)∈ker T，T(p)=(0,0)；两个标准向量的像张成 R²。`;
+      case 'basis': return `k=${number(value)}；u=(1,0)、v=(k,1)、p=(2,1)，p=(2−k)u+v，因此基下坐标为 (${number(2 - value)},1)。`;
       case 'geometry': return `t=${number(value)}；垂足为 (2,0)，距离为 ${number(Math.abs(value))}。`;
       case 'linear': return `m=${number(value)}；在 x=1 处 y=${number(value + 0.5)}，改变斜率会改变直线方向。`;
       case 'quadratic': return `a=${number(value)}；顶点仍在原点，a 越大，曲线越窄。`;
