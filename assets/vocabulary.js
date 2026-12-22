@@ -3,9 +3,13 @@
 
   const words = Array.isArray(window.REED_VOCABULARY) ? window.REED_VOCABULARY : [];
   const storageKey = 'reed-vocabulary-v1';
-  const stageLabels = { all: '全部词表', entry: '入学 2,100 词', core: '基础 500 词', extend: '拓展 400 词' };
+  const stageLabels = { all: '全部词表', entry: '入学 2,100 词', core: '基础 500 词', extend: '拓展 400 词', exam: '真题补充词' };
   const elements = {
     setup: document.getElementById('vocab-setup'),
+    scope: document.getElementById('vocab-scope'),
+    frequency: document.getElementById('vocab-frequency'),
+    frequencyInfo: document.getElementById('vocab-frequency-info'),
+    details: document.getElementById('vocab-details'),
     stage: document.getElementById('vocab-stage'),
     mode: document.getElementById('vocab-mode'),
     count: document.getElementById('vocab-count'),
@@ -75,8 +79,10 @@
       session: null,
     };
     if (session !== null && session !== undefined) {
-      if (!session || !['all', 'entry', 'core', 'extend'].includes(session.stage)
+      if (!session || !['all', 'entry', 'core', 'extend', 'exam'].includes(session.stage)
           || !['card', 'spelling'].includes(session.mode)
+          || (session.scope !== undefined && !['all', 'exam'].includes(session.scope))
+          || (session.frequency !== undefined && !['all', 'high', 'medium', 'low', 'unseen'].includes(session.frequency))
           || !Array.isArray(session.ids) || !Number.isInteger(session.index)) {
         throw new Error('续做记录格式错误');
       }
@@ -88,6 +94,8 @@
         stage: session.stage,
         mode: session.mode,
         count: session.count === 'all' ? 'all' : Number(session.count) || ids.length,
+        scope: session.scope || 'all',
+        frequency: session.frequency || 'all',
         wrongOnly: Boolean(session.wrongOnly),
         ids,
         index: session.index,
@@ -121,18 +129,19 @@
     elements.stats.textContent = `${words.length} 词；已练 ${progress.attempts} 次；记住/拼写正确 ${progress.correct}；错词 ${progress.wrong.length}。`;
   }
 
-  function shuffled(items) {
-    const result = [...items];
-    for (let index = result.length - 1; index > 0; index -= 1) {
-      const swap = Math.floor(Math.random() * (index + 1));
-      [result[index], result[swap]] = [result[swap], result[index]];
-    }
-    return result;
-  }
-
-  function eligible(stage, wrongOnly) {
+  function eligible(stage, scope, frequency, wrongOnly) {
     return words.filter((item) => (stage === 'all' || item.stage === stage)
-      && (!wrongOnly || state.progress.wrong.includes(item.id)));
+      && (scope !== 'exam' || item.frequency.papers > 0)
+      && (frequency === 'all' || item.frequency.band === frequency)
+      && (!wrongOnly || state.progress.wrong.includes(item.id)))
+      .sort((left, right) => {
+        const leftMastered = state.progress.mastered.includes(left.id);
+        const rightMastered = state.progress.mastered.includes(right.id);
+        return Number(leftMastered) - Number(rightMastered)
+          || right.frequency.papers - left.frequency.papers
+          || right.frequency.hits - left.frequency.hits
+          || left.order - right.order;
+      });
   }
 
   function selectedCount(value, length) {
@@ -141,9 +150,10 @@
 
   function start(wrongOnly = false) {
     const stage = elements.stage.value;
-    const source = shuffled(eligible(stage, wrongOnly));
+    const scope = elements.scope.value;
+    const frequency = elements.frequency.value;
+    const source = eligible(stage, scope, frequency, wrongOnly);
     if (!source.length) {
-      elements.card.hidden = true;
       setStatus(wrongOnly ? '当前词表没有错词；先做一组并标记“还不熟”。' : '当前词表没有可用词条。');
       return;
     }
@@ -152,6 +162,8 @@
       stage,
       mode: elements.mode.value,
       count: elements.count.value,
+      scope,
+      frequency,
       wrongOnly,
       ids: queue.map((item) => item.id),
       index: 0,
@@ -175,7 +187,10 @@
       return;
     }
     elements.stage.value = state.session.stage;
+    elements.scope.value = state.session.scope;
+    elements.frequency.value = state.session.frequency;
     elements.mode.value = state.session.mode;
+    elements.count.value = String(state.session.count);
     render();
   }
 
@@ -193,14 +208,22 @@
     meaningShown = false;
     elements.card.hidden = false;
     elements.questionNumber.textContent = `第 ${currentIndex() + 1} / ${queue.length} 词`;
-    elements.meta.textContent = `${stageLabels[current.stage]} · 词表第 ${current.order} 词`;
+    elements.meta.textContent = `${stageLabels[current.stage] || '真题补充词'} · ${state.session.mode === 'spelling' ? '看义拼写' : current.word}`;
+    const bandLabels = { high: '样本高频', medium: '样本中频', low: '样本低频', unseen: '样本未见' };
+    const paperTotal = window.REED_VOCABULARY_META.papers.length;
+    elements.frequencyInfo.textContent = `${bandLabels[current.frequency.band]} · ${current.frequency.papers}/${paperTotal} 份已收资料出现；资料内词次 ${current.frequency.hits}。这不是官方考频或未来预测。`;
+    elements.details.hidden = true;
+    elements.details.replaceChildren();
     elements.meaningText.textContent = current.meaning || '词义待补';
     elements.meaning.hidden = true;
     elements.feedback.hidden = true;
+    elements.details.hidden = true;
     elements.mastered.hidden = true;
     elements.unfamiliar.hidden = true;
     elements.next.hidden = true;
     elements.answer.value = '';
+    elements.answer.disabled = false;
+    elements.answerForm.querySelector('button').disabled = false;
     elements.answerForm.hidden = state.session.mode !== 'spelling';
     elements.showMeaning.hidden = state.session.mode !== 'card';
     elements.prompt.setAttribute('tabindex', '-1');
@@ -220,10 +243,58 @@
     save();
   }
 
+  function renderLearningDetails() {
+    const groups = [
+      ['构词线索', current.root ? [current.root] : []],
+      ['近义词', current.synonyms.map((item) => `${item.word}：${item.meaning}；${item.note}`)],
+      ['反义词', current.antonyms.map((item) => `${item.word}：${item.meaning}；${item.note}`)],
+      ['易混辨析', current.confusions.map((item) => `${item.word}：${item.meaning}；${item.note}`)],
+      ['拓展', current.extensions.map((item) => `${item.word}：${item.meaning}；${item.note}`)],
+      ['双语例句', current.examples.map((item) => `${item.en}\n${item.zh}（${item.source}）`)],
+    ];
+    elements.details.replaceChildren();
+    for (const [title, lines] of groups) {
+      if (!lines.length) continue;
+      const section = document.createElement('section');
+      const heading = document.createElement('h4');
+      heading.textContent = title;
+      const list = document.createElement('ul');
+      for (const line of lines) {
+        const row = document.createElement('li');
+        row.textContent = line;
+        list.appendChild(row);
+      }
+      section.append(heading, list);
+      elements.details.appendChild(section);
+    }
+    const references = current.frequency.refs;
+    if (references.length) {
+      const section = document.createElement('section');
+      const heading = document.createElement('h4');
+      heading.textContent = '真题资料出处';
+      const list = document.createElement('ul');
+      for (const reference of references) {
+        const paper = window.REED_VOCABULARY_META.papers.find((item) => item.id === reference.paperId);
+        if (!paper) continue;
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = paper.url;
+        link.textContent = `${reference.year} 年，${reference.locations.join('、')}`;
+        link.rel = 'noreferrer';
+        row.append(link, document.createTextNode(`；原词形：${reference.forms.join('、')}`));
+        list.appendChild(row);
+      }
+      section.append(heading, list);
+      elements.details.appendChild(section);
+    }
+    elements.details.hidden = false;
+  }
+
   function showMeaning() {
     if (!current || judged) return;
     meaningShown = true;
     elements.meaning.hidden = false;
+    renderLearningDetails();
     elements.showMeaning.hidden = true;
     elements.mastered.hidden = false;
     elements.unfamiliar.hidden = false;
@@ -284,6 +355,7 @@
     elements.word.textContent = current.display || current.word;
     elements.word.lang = 'en';
     elements.meaning.hidden = false;
+    renderLearningDetails();
     elements.answer.disabled = true;
     elements.answerForm.querySelector('button').disabled = true;
     elements.next.hidden = false;
@@ -356,6 +428,9 @@
     }
     load();
     updateStats();
+    elements.stage.addEventListener('change', () => setStatus('词表筛选已更改；下组生效，当前组不变。'));
+    elements.scope.addEventListener('change', () => setStatus('学习范围已更改；下组生效，当前组不变。'));
+    elements.frequency.addEventListener('change', () => setStatus('词频筛选已更改；下组生效，当前组不变。'));
     elements.setup.addEventListener('submit', (event) => { event.preventDefault(); start(false); });
     elements.resume.addEventListener('click', resume);
     elements.wrong.addEventListener('click', () => start(true));

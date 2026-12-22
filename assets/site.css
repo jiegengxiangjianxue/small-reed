@@ -170,6 +170,11 @@ body.site [hidden] { display: none !important; }
 .vocab-answer-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: end; margin-top: 1rem; }
 .vocab-answer-form label { grid-column: 1 / -1; color: var(--site-muted); font-size: .9em; }
 .vocab-answer-form input { width: 100%; min-width: 0; }
+.vocab-meta, .vocab-frequency-info { color: var(--site-muted); }
+.vocab-details { margin-top: 1rem; }
+.vocab-details section { margin-top: .8rem; }
+.vocab-details h4 { margin-bottom: .3rem; }
+.vocab-details li { overflow-wrap: anywhere; white-space: pre-wrap; }
 .vocab-source { margin-top: 1.2rem; font-size: .78em; line-height: 1.55; overflow-wrap: anywhere; }
 @media (max-width: 720px) {
   .practice-sheet, .vocabulary-sheet { width: min(100% - 24px, 42rem); }
