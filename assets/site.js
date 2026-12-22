@@ -17,6 +17,7 @@
   const resumeLink = document.getElementById('resume-link');
   const imageDialog = document.getElementById('site-image-dialog');
   let searchDataPromise = null;
+  let searchGeneration = 0;
   let searchTimer = 0;
   let scrollTimer = 0;
   let lastImageTrigger = null;
@@ -62,47 +63,99 @@
   if (resumeLink && saved && validPagePath(saved.page) && saved.page !== getPagePath()) {
     const destination = new URL(root + saved.page, location.href);
     if (Number.isFinite(saved.y) && saved.y >= 0) destination.searchParams.set('resume', String(saved.y));
+    if (typeof saved.anchor === 'string' && /^[A-Za-z0-9_-]+$/.test(saved.anchor)) {
+      destination.searchParams.set('resumeAnchor', saved.anchor);
+    }
     resumeLink.href = destination.href;
     resumeLink.hidden = false;
   }
 
-  if (location.hash) {
-    try {
-      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-      if (target) {
-        for (let parent = target; parent; parent = parent.parentElement) {
-          if (parent instanceof HTMLDetailsElement) parent.open = true;
-        }
-      }
-    } catch (_) {
-      // Ignore malformed fragment identifiers and keep the page available.
+  function reveal(target) {
+    for (let parent = target; parent; parent = parent.parentElement) {
+      if (parent instanceof HTMLDetailsElement) parent.open = true;
     }
+  }
+
+  function focusTarget(target) {
+    if (!target.matches('a,button,input,select,textarea,[tabindex]')) target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+  }
+
+  function restoreFragment(hash = location.hash) {
+    if (!hash) return false;
+    try {
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (!target) return false;
+      reveal(target);
+      target.scrollIntoView({ block: 'start' });
+      focusTarget(target);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function restoreAfterLayout(hash = location.hash) {
+    const restore = () => window.requestAnimationFrame(() => restoreFragment(hash));
+    if (document.readyState === 'complete') restore();
+    else window.addEventListener('load', restore, { once: true });
+  }
+
+  if (location.hash) {
+    restoreAfterLayout();
   } else {
-    const resume = new URL(location.href).searchParams.get('resume');
-    const y = resume === null ? NaN : Number(resume);
-    if (Number.isFinite(y) && y >= 0) {
+    const params = new URL(location.href).searchParams;
+    const savedHere = saved && saved.page === getPagePath() && saved.pageId === pageId;
+    const anchor = params.get('resumeAnchor') || (savedHere ? saved.anchor : '');
+    const target = typeof anchor === 'string' && /^[A-Za-z0-9_-]+$/.test(anchor)
+      ? document.getElementById(anchor) : null;
+    const resume = params.get('resume');
+    const y = resume === null ? (savedHere ? saved.y : NaN) : Number(resume);
+    if (target) {
+      const resumeAtAnchor = () => {
+        reveal(target);
+        if (Number.isFinite(y) && y >= 0) window.scrollTo(0, y);
+        else target.scrollIntoView({ block: 'start' });
+        focusTarget(target);
+      };
+      if (document.readyState === 'complete') resumeAtAnchor();
+      else window.addEventListener('load', resumeAtAnchor, { once: true });
+    } else if (Number.isFinite(y) && y >= 0) {
       window.addEventListener('load', () => window.scrollTo(0, y), { once: true });
     }
   }
 
-  if (typeof window.jumpTo !== 'function') {
-    window.jumpTo = function jumpTo(id) {
-      const target = typeof id === 'string' ? document.getElementById(id) : id;
-      if (!target) return false;
-      for (let parent = target.parentElement; parent; parent = parent.parentElement) {
-        if (parent instanceof HTMLDetailsElement) parent.open = true;
-      }
-      target.scrollIntoView({ block: 'start' });
-      if (target.matches('h1,h2,h3,h4,h5,h6,[tabindex]')) target.focus({ preventScroll: true });
-      return true;
-    };
+  window.addEventListener('hashchange', () => restoreFragment());
+  document.addEventListener('click', event => {
+    const link = event.target instanceof Element ? event.target.closest('a[href*="#"]') : null;
+    if (!link || link.origin !== location.origin || link.pathname !== location.pathname) return;
+    const hash = new URL(link.href).hash;
+    if (hash && hash === location.hash) {
+      restoreFragment(hash);
+      event.preventDefault();
+    }
+  });
+
+  window.jumpTo = function jumpTo(id) {
+    const target = typeof id === 'string' ? document.getElementById(id) : id;
+    if (!target) return false;
+    reveal(target);
+    target.scrollIntoView({ block: 'start' });
+    focusTarget(target);
+    return true;
+  };
+
+  function catalogFocusables() {
+    return [...catalog.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')]
+      .filter(node => node.getClientRects().length && getComputedStyle(node).visibility !== 'hidden');
   }
 
   function setCatalogOpen(open, returnFocus) {
     if (!catalog || !catalogToggle) return;
     body.classList.toggle('catalog-open', open);
     catalogToggle.setAttribute('aria-expanded', String(open));
-    if (returnFocus) catalogToggle.focus();
+    if (open && matchMedia('(max-width: 800px)').matches) catalogClose?.focus();
+    if (!open && returnFocus) catalogToggle.focus();
   }
 
   catalogToggle?.addEventListener('click', () => {
@@ -111,6 +164,20 @@
   catalogClose?.addEventListener('click', () => setCatalogOpen(false, true));
   catalog?.addEventListener('click', event => {
     if (event.target.closest('a') && matchMedia('(max-width: 800px)').matches) setCatalogOpen(false, false);
+  });
+  catalog?.addEventListener('keydown', event => {
+    if (event.key !== 'Tab' || !body.classList.contains('catalog-open') || !matchMedia('(max-width: 800px)').matches) return;
+    const focusables = catalogFocusables();
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables.at(-1);
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && body.classList.contains('catalog-open')) setCatalogOpen(false, true);
@@ -124,7 +191,8 @@
 
   function savePosition() {
     if (!pageId || pageId === 'index') return;
-    const headings = [...document.querySelectorAll('#reading h1[id], #reading h2[id], #reading h3[id], #reading h4[id], #reading [data-resume-anchor][id]')];
+    const headings = [...document.querySelectorAll('#reading h1[id], #reading h2[id], #reading h3[id], #reading h4[id], #reading [data-resume-anchor][id]')]
+      .filter(node => !node.closest('details:not([open])'));
     const anchor = headings.filter(node => node.getBoundingClientRect().top <= 120).at(-1);
     const current = readState() || {};
     writeState({ ...current, page: getPagePath(), pageId, anchor: anchor ? anchor.id : '', y: Math.max(0, window.scrollY), font: fontSelect?.value || '20' });
@@ -135,6 +203,20 @@
     scrollTimer = setTimeout(savePosition, 250);
   }, { passive: true });
   window.addEventListener('pagehide', savePosition);
+
+  let printDetails = null;
+  if (/^book-0[123]-ch/.test(pageId)) {
+    window.addEventListener('beforeprint', () => {
+      if (printDetails) return;
+      printDetails = [...document.querySelectorAll('#reading details')].map(detail => [detail, detail.open]);
+      for (const [detail] of printDetails) detail.open = true;
+    });
+    window.addEventListener('afterprint', () => {
+      if (!printDetails) return;
+      for (const [detail, open] of printDetails) detail.open = open;
+      printDetails = null;
+    });
+  }
 
   function loadSearchData() {
     if (!searchDataPromise) {
@@ -206,6 +288,7 @@
   }
 
   async function runSearch() {
+    const generation = ++searchGeneration;
     const query = searchInput?.value.trim() || '';
     if (!searchPanel) return;
     searchPanel.hidden = false;
@@ -217,9 +300,10 @@
     showSearchStatus('正在读取全文索引…');
     try {
       const data = await loadSearchData();
+      if (generation !== searchGeneration || (searchInput?.value.trim() || '') !== query) return;
       renderResults(data, query);
     } catch (_) {
-      showSearchStatus('全文索引读取失败；再次搜索可重试。');
+      if (generation === searchGeneration) showSearchStatus('全文索引读取失败；再次搜索可重试。');
     }
   }
 
@@ -229,6 +313,7 @@
     runSearch();
   });
   searchInput?.addEventListener('input', () => {
+    searchGeneration += 1;
     clearTimeout(searchTimer);
     searchTimer = setTimeout(runSearch, 300);
   });
